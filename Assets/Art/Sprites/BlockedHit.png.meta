@@ -1,0 +1,3081 @@
+fileFormatVersion: 2
+guid: 519bb06b8b23abe40af2edb0048bea04
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8212687396886945230
+    second: BlockedHit_0
+  - first:
+      213: 6218001707309073356
+    second: BlockedHit_1
+  - first:
+      213: -1018121622679599896
+    second: BlockedHit_2
+  - first:
+      213: -4850850194668879310
+    second: BlockedHit_3
+  - first:
+      213: -619977690120877120
+    second: BlockedHit_4
+  - first:
+      213: 7842022517651402452
+    second: BlockedHit_5
+  - first:
+      213: 5880987250657364755
+    second: BlockedHit_6
+  - first:
+      213: 5883893092628443737
+    second: BlockedHit_7
+  - first:
+      213: 2482620002066011209
+    second: BlockedHit_8
+  - first:
+      213: 3418496730012199371
+    second: BlockedHit_9
+  - first:
+      213: 2010397189240129328
+    second: BlockedHit_10
+  - first:
+      213: -4469159658428768362
+    second: BlockedHit_11
+  - first:
+      213: 7030641737099799045
+    second: BlockedHit_12
+  - first:
+      213: 5144618957696081612
+    second: BlockedHit_13
+  - first:
+      213: -6154349090052987135
+    second: BlockedHit_14
+  - first:
+      213: -5824163307462827875
+    second: BlockedHit_15
+  - first:
+      213: -6242854732844831334
+    second: BlockedHit_16
+  - first:
+      213: 9042762124805755397
+    second: BlockedHit_17
+  - first:
+      213: -7148900689700873759
+    second: BlockedHit_18
+  - first:
+      213: 4135788153096384316
+    second: BlockedHit_19
+  - first:
+      213: 317819436567130103
+    second: BlockedHit_20
+  - first:
+      213: -4970426941997586851
+    second: BlockedHit_21
+  - first:
+      213: -960195820070614398
+    second: BlockedHit_22
+  - first:
+      213: -7499007131631125733
+    second: BlockedHit_23
+  - first:
+      213: -8445720066659666613
+    second: BlockedHit_24
+  - first:
+      213: 8214331485440732071
+    second: BlockedHit_25
+  - first:
+      213: 7277548088757795763
+    second: BlockedHit_26
+  - first:
+      213: 1392641731682437380
+    second: BlockedHit_27
+  - first:
+      213: 7815215513398477591
+    second: BlockedHit_28
+  - first:
+      213: -6198536362146592666
+    second: BlockedHit_29
+  - first:
+      213: 5732999192804901491
+    second: BlockedHit_30
+  - first:
+      213: 5104716592411471525
+    second: BlockedHit_31
+  - first:
+      213: 7536130025019929546
+    second: BlockedHit_32
+  - first:
+      213: 4312940300526135720
+    second: BlockedHit_33
+  - first:
+      213: -2661404382122181622
+    second: BlockedHit_34
+  - first:
+      213: 6516692599290043807
+    second: BlockedHit_35
+  - first:
+      213: -6705520428675578254
+    second: BlockedHit_36
+  - first:
+      213: -1025571919338884547
+    second: BlockedHit_37
+  - first:
+      213: 6315287198627845932
+    second: BlockedHit_38
+  - first:
+      213: -433974908003208379
+    second: BlockedHit_39
+  - first:
+      213: 8484392183066446130
+    second: BlockedHit_40
+  - first:
+      213: -4792067079681769015
+    second: BlockedHit_41
+  - first:
+      213: 4578255596655539505
+    second: BlockedHit_42
+  - first:
+      213: 4032784683596077819
+    second: BlockedHit_43
+  - first:
+      213: 1457782129963460243
+    second: BlockedHit_44
+  - first:
+      213: 1980169749515399434
+    second: BlockedHit_45
+  - first:
+      213: -2300545088799631077
+    second: BlockedHit_46
+  - first:
+      213: 7022756105890405699
+    second: BlockedHit_47
+  - first:
+      213: -1591254341905810489
+    second: BlockedHit_48
+  - first:
+      213: 1248667547296466105
+    second: BlockedHit_49
+  - first:
+      213: 6015113022437420859
+    second: BlockedHit_50
+  - first:
+      213: -5582122624966968614
+    second: BlockedHit_51
+  - first:
+      213: -8659657259637615362
+    second: BlockedHit_52
+  - first:
+      213: -7002780922081882906
+    second: BlockedHit_53
+  - first:
+      213: -5661420215149941510
+    second: BlockedHit_54
+  - first:
+      213: -2890466013315493781
+    second: BlockedHit_55
+  - first:
+      213: -1955143670551989658
+    second: BlockedHit_56
+  - first:
+      213: 1832543067661136901
+    second: BlockedHit_57
+  - first:
+      213: -4196319211776030316
+    second: BlockedHit_58
+  - first:
+      213: -8827860117603886559
+    second: BlockedHit_59
+  - first:
+      213: -3133318923071344776
+    second: BlockedHit_60
+  - first:
+      213: 2893004407233753880
+    second: BlockedHit_61
+  - first:
+      213: 7610910736200245300
+    second: BlockedHit_62
+  - first:
+      213: 389605620708524932
+    second: BlockedHit_63
+  - first:
+      213: 4757317631279757157
+    second: BlockedHit_64
+  - first:
+      213: 4854479503195719552
+    second: BlockedHit_65
+  - first:
+      213: -7578260157897086656
+    second: BlockedHit_66
+  - first:
+      213: 8136926158939148583
+    second: BlockedHit_67
+  - first:
+      213: -1035215785510184144
+    second: BlockedHit_68
+  - first:
+      213: 2623517885793783558
+    second: BlockedHit_69
+  - first:
+      213: 3763186146375017171
+    second: BlockedHit_70
+  - first:
+      213: -7835437145598308962
+    second: BlockedHit_71
+  - first:
+      213: 4276410206992415432
+    second: BlockedHit_72
+  - first:
+      213: -1999244051241617804
+    second: BlockedHit_73
+  - first:
+      213: 7562174145791879501
+    second: BlockedHit_74
+  - first:
+      213: 490065097629132768
+    second: BlockedHit_75
+  - first:
+      213: 7726113895750570756
+    second: BlockedHit_76
+  - first:
+      213: -6308017687712926793
+    second: BlockedHit_77
+  - first:
+      213: 1420108081172356360
+    second: BlockedHit_78
+  - first:
+      213: 8957915622600594668
+    second: BlockedHit_79
+  - first:
+      213: 4555073850557002882
+    second: BlockedHit_80
+  - first:
+      213: 1783581594820459133
+    second: BlockedHit_81
+  - first:
+      213: 4210030170151813757
+    second: BlockedHit_82
+  - first:
+      213: -3747469992477143113
+    second: BlockedHit_83
+  - first:
+      213: 4613948612529826448
+    second: BlockedHit_84
+  - first:
+      213: 8878364632153502125
+    second: BlockedHit_85
+  - first:
+      213: -5809708837223429856
+    second: BlockedHit_86
+  - first:
+      213: -6048710009042123906
+    second: BlockedHit_87
+  - first:
+      213: -4501642753857259138
+    second: BlockedHit_88
+  - first:
+      213: -7187676473069312386
+    second: BlockedHit_89
+  - first:
+      213: 702552828649093571
+    second: BlockedHit_90
+  - first:
+      213: 7821841018516576812
+    second: BlockedHit_91
+  - first:
+      213: 7101147020937376623
+    second: BlockedHit_92
+  - first:
+      213: -2017302857480113402
+    second: BlockedHit_93
+  - first:
+      213: 1281377526367113359
+    second: BlockedHit_94
+  - first:
+      213: 6444028784806787872
+    second: BlockedHit_95
+  - first:
+      213: -1363144854928645991
+    second: BlockedHit_96
+  - first:
+      213: 962700402849232445
+    second: BlockedHit_97
+  - first:
+      213: 5238408644369776384
+    second: BlockedHit_98
+  - first:
+      213: -4809191449531105033
+    second: BlockedHit_99
+  - first:
+      213: -4924881060941427901
+    second: BlockedHit_100
+  - first:
+      213: 3370289734582099112
+    second: BlockedHit_101
+  - first:
+      213: -4104227889679449778
+    second: BlockedHit_102
+  - first:
+      213: -8498163141075580449
+    second: BlockedHit_103
+  - first:
+      213: 5832195814121928206
+    second: BlockedHit_104
+  - first:
+      213: 174241151276677882
+    second: BlockedHit_105
+  - first:
+      213: 8363553766727207744
+    second: BlockedHit_106
+  - first:
+      213: 2376323915033960299
+    second: BlockedHit_107
+  - first:
+      213: -6300732118248136
+    second: BlockedHit_108
+  - first:
+      213: -2409828997770873722
+    second: BlockedHit_109
+  - first:
+      213: 2595307178979282660
+    second: BlockedHit_110
+  - first:
+      213: 6055515830686365344
+    second: BlockedHit_111
+  - first:
+      213: 4563833696335913789
+    second: BlockedHit_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlockedHit_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 678
+        width: 574
+        height: 544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd16cebca359f170800000000000000
+      internalID: 8212687396886945230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_1
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1118
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc30ee0cb97ca4650800000000000000
+      internalID: 6218001707309073356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_2
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1120
+        width: 142
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4c90647c7eed1f0800000000000000
+      internalID: -1018121622679599896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_3
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 0
+        width: 648
+        height: 1197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2328028e2715eacb0800000000000000
+      internalID: -4850850194668879310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_4
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1124
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb8dab53956567f0800000000000000
+      internalID: -619977690120877120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_5
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1076
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dee9355ee574dc60800000000000000
+      internalID: 7842022517651402452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_6
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1054
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b8804eeb67d9150800000000000000
+      internalID: 5880987250657364755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_7
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1044
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9523e72f799c7a150800000000000000
+      internalID: 5883893092628443737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_8
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1026
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9449c670db9047220800000000000000
+      internalID: 2482620002066011209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_9
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1004
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9263af9a0f07f20800000000000000
+      internalID: 3418496730012199371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_10
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1022
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0370a12979d56eb10800000000000000
+      internalID: 2010397189240129328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_11
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1002
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fd8d228fa5af1c0800000000000000
+      internalID: -4469159658428768362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_12
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 994
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a6ed2f86bd19160800000000000000
+      internalID: 7030641737099799045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_13
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 803
+        width: 81
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce17364fab556740800000000000000
+      internalID: 5144618957696081612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_14
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 937
+        width: 35
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107a4a71c1c579aa0800000000000000
+      internalID: -6154349090052987135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_15
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 995
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9060d0645a6c2fa0800000000000000
+      internalID: -5824163307462827875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_16
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 931
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dea6052bcec59a0800000000000000
+      internalID: -6242854732844831334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_17
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 891
+        width: 35
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502576ded385e7d70800000000000000
+      internalID: 9042762124805755397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_18
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 963
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e995dff2b00acc90800000000000000
+      internalID: -7148900689700873759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_19
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 937
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f2493b965456930800000000000000
+      internalID: 4135788153096384316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_20
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 935
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff6c4bf71f196400800000000000000
+      internalID: 317819436567130103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_21
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 931
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56e33cd70f750bb0800000000000000
+      internalID: -4970426941997586851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_22
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 925
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a40ed2df2bca2f0800000000000000
+      internalID: -960195820070614398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_23
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 923
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b7107cebc2ee790800000000000000
+      internalID: -7499007131631125733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_24
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 915
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45bc52c856caca80800000000000000
+      internalID: -8445720066659666613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_25
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 899
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab6001f6fa2ff170800000000000000
+      internalID: 8214331485440732071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_26
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 907
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb3b3abd6b0ff460800000000000000
+      internalID: 7277548088757795763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_27
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 887
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4090154c648a35310800000000000000
+      internalID: 1392641731682437380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_28
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 898
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7130d374a19357c60800000000000000
+      internalID: 7815215513398477591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_29
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 867
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66809e615006af9a0800000000000000
+      internalID: -6198536362146592666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_30
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 861
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372ccb02464bf8f40800000000000000
+      internalID: 5732999192804901491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_31
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 859
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae6ab1e1b897d640800000000000000
+      internalID: 5104716592411471525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_32
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 869
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3f7726456b59860800000000000000
+      internalID: 7536130025019929546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_33
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 869
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9a3563a54aadb30800000000000000
+      internalID: 4312940300526135720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_34
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 821
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c70ffa0dac01bd0800000000000000
+      internalID: -2661404382122181622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_35
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 843
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d99136461ff6a50800000000000000
+      internalID: 6516692599290043807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_36
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 757
+        width: 57
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276caae82b431f2a0800000000000000
+      internalID: -6705520428675578254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_37
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 809
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32b038e5cf64c1f0800000000000000
+      internalID: -1025571919338884547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_38
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 811
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27d8c05f3864a750800000000000000
+      internalID: 6315287198627845932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_39
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 761
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5433907de163af9f0800000000000000
+      internalID: -433974908003208379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_40
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 761
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239c6cefcbd9eb570800000000000000
+      internalID: 8484392183066446130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_41
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 786
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c189b761682f7db0800000000000000
+      internalID: -4792067079681769015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_42
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 749
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135f891653b398f30800000000000000
+      internalID: 4578255596655539505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_43
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 755
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa51699d4457f730800000000000000
+      internalID: 4032784683596077819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_44
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 423
+        width: 417
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3966260af151b3410800000000000000
+      internalID: 1457782129963460243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_45
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 755
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01f6d255e9fa7b10800000000000000
+      internalID: 1980169749515399434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_46
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 761
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1914583e62d210e0800000000000000
+      internalID: -2300545088799631077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_47
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 467
+        height: 754
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d9dcb5877d57160800000000000000
+      internalID: 7022756105890405699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_48
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 742
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbf76b5b9abae9e0800000000000000
+      internalID: -1591254341905810489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_49
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 664
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b40a2fb488245110800000000000000
+      internalID: 1248667547296466105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_50
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 706
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f653aac69f97350800000000000000
+      internalID: 6015113022437420859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_51
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 695
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada3c264c015882b0800000000000000
+      internalID: -5582122624966968614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_52
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 690
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4daaa6a97b2d780800000000000000
+      internalID: -8659657259637615362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_53
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 650
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec4d6b8adf11de90800000000000000
+      internalID: -7002780922081882906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_54
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 664
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afca5cf4f489e61b0800000000000000
+      internalID: -5661420215149941510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_55
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 616
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b609df8a97003e7d0800000000000000
+      internalID: -2890466013315493781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_56
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 616
+        width: 72
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66235efb03fedd4e0800000000000000
+      internalID: -1955143670551989658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_57
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 626
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504fb87f5308e6910800000000000000
+      internalID: 1832543067661136901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_58
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 560
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49941f1f8eda3c5c0800000000000000
+      internalID: -4196319211776030316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_59
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 544
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ad16bbef32d7580800000000000000
+      internalID: -8827860117603886559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_60
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 584
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fa25e5a073484d0800000000000000
+      internalID: -3133318923071344776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_61
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 578
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813beca3e24062820800000000000000
+      internalID: 2893004407233753880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_62
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 554
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4302c608df26f9960800000000000000
+      internalID: 7610910736200245300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_63
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 553
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483c3d07f38286500800000000000000
+      internalID: 389605620708524932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_64
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 537
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567f1282e23650240800000000000000
+      internalID: 4757317631279757157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_65
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 497
+        width: 66
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087456553639e5340800000000000000
+      internalID: 4854479503195719552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_66
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0496c09a98c94d690800000000000000
+      internalID: -7578260157897086656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_67
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 517
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721d623fa3b2ce070800000000000000
+      internalID: 8136926158939148583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_68
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 533
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bd9c65abc22a1f0800000000000000
+      internalID: -1035215785510184144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_69
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 31
+        width: 345
+        height: 491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f4f9cfd9b986420800000000000000
+      internalID: 2623517885793783558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_70
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 509
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2aa56acd5893430800000000000000
+      internalID: 3763186146375017171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_71
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 515
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d46b41e6fe24390800000000000000
+      internalID: -7835437145598308962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_72
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 519
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca33a50d6cd85b30800000000000000
+      internalID: 4276410206992415432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_73
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 467
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4763e6ab0224144e0800000000000000
+      internalID: -1999244051241617804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_74
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 461
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d496199c15d32f860800000000000000
+      internalID: 7562174145791879501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_75
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 467
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7600d1c9f0dc600800000000000000
+      internalID: 490065097629132768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_76
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 114
+        width: 315
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4031c6a47aba83b60800000000000000
+      internalID: 7726113895750570756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_77
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 451
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b37df6955b6578a0800000000000000
+      internalID: -6308017687712926793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_78
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 431
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d90f896cc35b310800000000000000
+      internalID: 1420108081172356360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_79
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 433
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4d7053cc8e05c70800000000000000
+      internalID: 8957915622600594668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_80
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 383
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284fe14888fd63f30800000000000000
+      internalID: 4555073850557002882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_81
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 375
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ab23bb20e80c810800000000000000
+      internalID: 1783581594820459133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_82
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 356
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72839152280d6a30800000000000000
+      internalID: 4210030170151813757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_83
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 359
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfc6f395ef4efbc0800000000000000
+      internalID: -3747469992477143113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_84
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a2fbd31d9080040800000000000000
+      internalID: 4613948612529826448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_85
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 312
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1b6e5e799463b70800000000000000
+      internalID: 8878364632153502125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_86
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 304
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02989dcf794cf5fa0800000000000000
+      internalID: -5809708837223429856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_87
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 286
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73c1b15b4aae0ca0800000000000000
+      internalID: -6048710009042123906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_88
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 300
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7970ae14c3f681c0800000000000000
+      internalID: -4501642753857259138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_89
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 256
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e766546645e304c90800000000000000
+      internalID: -7187676473069312386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_90
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 252
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9339b4318ffb900800000000000000
+      internalID: 702552828649093571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_91
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 258
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a9246e6f2cc8c60800000000000000
+      internalID: 7821841018516576812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_92
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 200
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63bbc097975c8260800000000000000
+      internalID: 7101147020937376623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_93
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 214
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603748f3db91104e0800000000000000
+      internalID: -2017302857480113402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_94
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 214
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80d74a321e58c110800000000000000
+      internalID: 1281377526367113359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_95
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 178
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02bfcc0b90acd6950800000000000000
+      internalID: 6444028784806787872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_96
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 188
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990a3980af2251de0800000000000000
+      internalID: -1363144854928645991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_97
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 164
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3634f07ae23c5d00800000000000000
+      internalID: 962700402849232445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_98
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 160
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ffef368e092b840800000000000000
+      internalID: 5238408644369776384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_99
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 119
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f04ad95bd1524db0800000000000000
+      internalID: -4809191449531105033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_100
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 122
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b8989a4ce47abb0800000000000000
+      internalID: -4924881060941427901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_101
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 130
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac59e338aca5ce20800000000000000
+      internalID: 3370289734582099112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_102
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 95
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41c76eba7ada07c0800000000000000
+      internalID: -4104227889679449778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_103
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 119
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd94fdcf5a5701a80800000000000000
+      internalID: -8498163141075580449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_104
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 87
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06f141513f10f050800000000000000
+      internalID: 5832195814121928206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_105
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 95
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaf91767670b6200800000000000000
+      internalID: 174241151276677882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_106
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bc7adb6df411470800000000000000
+      internalID: 8363553766727207744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_107
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f5ddaa2066af020800000000000000
+      internalID: 2376323915033960299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_108
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 50
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835544c748d99eff0800000000000000
+      internalID: -6300732118248136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_109
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 50
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6847e6a5b419e8ed0800000000000000
+      internalID: -2409828997770873722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_110
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 47
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eec416f022640420800000000000000
+      internalID: 2595307178979282660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_111
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6b0d38093890450800000000000000
+      internalID: 6055515830686365344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlockedHit_112
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 34
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d336f0c019ef55f30800000000000000
+      internalID: 4563833696335913789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlockedHit_0: 8212687396886945230
+      BlockedHit_1: 6218001707309073356
+      BlockedHit_10: 2010397189240129328
+      BlockedHit_100: -4924881060941427901
+      BlockedHit_101: 3370289734582099112
+      BlockedHit_102: -4104227889679449778
+      BlockedHit_103: -8498163141075580449
+      BlockedHit_104: 5832195814121928206
+      BlockedHit_105: 174241151276677882
+      BlockedHit_106: 8363553766727207744
+      BlockedHit_107: 2376323915033960299
+      BlockedHit_108: -6300732118248136
+      BlockedHit_109: -2409828997770873722
+      BlockedHit_11: -4469159658428768362
+      BlockedHit_110: 2595307178979282660
+      BlockedHit_111: 6055515830686365344
+      BlockedHit_112: 4563833696335913789
+      BlockedHit_12: 7030641737099799045
+      BlockedHit_13: 5144618957696081612
+      BlockedHit_14: -6154349090052987135
+      BlockedHit_15: -5824163307462827875
+      BlockedHit_16: -6242854732844831334
+      BlockedHit_17: 9042762124805755397
+      BlockedHit_18: -7148900689700873759
+      BlockedHit_19: 4135788153096384316
+      BlockedHit_2: -1018121622679599896
+      BlockedHit_20: 317819436567130103
+      BlockedHit_21: -4970426941997586851
+      BlockedHit_22: -960195820070614398
+      BlockedHit_23: -7499007131631125733
+      BlockedHit_24: -8445720066659666613
+      BlockedHit_25: 8214331485440732071
+      BlockedHit_26: 7277548088757795763
+      BlockedHit_27: 1392641731682437380
+      BlockedHit_28: 7815215513398477591
+      BlockedHit_29: -6198536362146592666
+      BlockedHit_3: -4850850194668879310
+      BlockedHit_30: 5732999192804901491
+      BlockedHit_31: 5104716592411471525
+      BlockedHit_32: 7536130025019929546
+      BlockedHit_33: 4312940300526135720
+      BlockedHit_34: -2661404382122181622
+      BlockedHit_35: 6516692599290043807
+      BlockedHit_36: -6705520428675578254
+      BlockedHit_37: -1025571919338884547
+      BlockedHit_38: 6315287198627845932
+      BlockedHit_39: -433974908003208379
+      BlockedHit_4: -619977690120877120
+      BlockedHit_40: 8484392183066446130
+      BlockedHit_41: -4792067079681769015
+      BlockedHit_42: 4578255596655539505
+      BlockedHit_43: 4032784683596077819
+      BlockedHit_44: 1457782129963460243
+      BlockedHit_45: 1980169749515399434
+      BlockedHit_46: -2300545088799631077
+      BlockedHit_47: 7022756105890405699
+      BlockedHit_48: -1591254341905810489
+      BlockedHit_49: 1248667547296466105
+      BlockedHit_5: 7842022517651402452
+      BlockedHit_50: 6015113022437420859
+      BlockedHit_51: -5582122624966968614
+      BlockedHit_52: -8659657259637615362
+      BlockedHit_53: -7002780922081882906
+      BlockedHit_54: -5661420215149941510
+      BlockedHit_55: -2890466013315493781
+      BlockedHit_56: -1955143670551989658
+      BlockedHit_57: 1832543067661136901
+      BlockedHit_58: -4196319211776030316
+      BlockedHit_59: -8827860117603886559
+      BlockedHit_6: 5880987250657364755
+      BlockedHit_60: -3133318923071344776
+      BlockedHit_61: 2893004407233753880
+      BlockedHit_62: 7610910736200245300
+      BlockedHit_63: 389605620708524932
+      BlockedHit_64: 4757317631279757157
+      BlockedHit_65: 4854479503195719552
+      BlockedHit_66: -7578260157897086656
+      BlockedHit_67: 8136926158939148583
+      BlockedHit_68: -1035215785510184144
+      BlockedHit_69: 2623517885793783558
+      BlockedHit_7: 5883893092628443737
+      BlockedHit_70: 3763186146375017171
+      BlockedHit_71: -7835437145598308962
+      BlockedHit_72: 4276410206992415432
+      BlockedHit_73: -1999244051241617804
+      BlockedHit_74: 7562174145791879501
+      BlockedHit_75: 490065097629132768
+      BlockedHit_76: 7726113895750570756
+      BlockedHit_77: -6308017687712926793
+      BlockedHit_78: 1420108081172356360
+      BlockedHit_79: 8957915622600594668
+      BlockedHit_8: 2482620002066011209
+      BlockedHit_80: 4555073850557002882
+      BlockedHit_81: 1783581594820459133
+      BlockedHit_82: 4210030170151813757
+      BlockedHit_83: -3747469992477143113
+      BlockedHit_84: 4613948612529826448
+      BlockedHit_85: 8878364632153502125
+      BlockedHit_86: -5809708837223429856
+      BlockedHit_87: -6048710009042123906
+      BlockedHit_88: -4501642753857259138
+      BlockedHit_89: -7187676473069312386
+      BlockedHit_9: 3418496730012199371
+      BlockedHit_90: 702552828649093571
+      BlockedHit_91: 7821841018516576812
+      BlockedHit_92: 7101147020937376623
+      BlockedHit_93: -2017302857480113402
+      BlockedHit_94: 1281377526367113359
+      BlockedHit_95: 6444028784806787872
+      BlockedHit_96: -1363144854928645991
+      BlockedHit_97: 962700402849232445
+      BlockedHit_98: 5238408644369776384
+      BlockedHit_99: -4809191449531105033
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

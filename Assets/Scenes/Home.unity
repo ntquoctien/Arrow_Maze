@@ -748,6 +748,16 @@ MonoBehaviour:
   status: {fileID: 660195505}
   navigationButton: {fileID: 1348623003}
   loadingFill: {fileID: 0}
+  gameplay: {fileID: 0}
+  replayButton: {fileID: 0}
+  hearts: []
+  result: {fileID: 0}
+  heading: {fileID: 0}
+  actionLabel: {fileID: 312888998}
+  hint: {fileID: 0}
+  actionButton: {fileID: 0}
+  resultHome: {fileID: 0}
+  marker: {fileID: 0}
 --- !u!4 &1397654988
 Transform:
   m_ObjectHideFlags: 0

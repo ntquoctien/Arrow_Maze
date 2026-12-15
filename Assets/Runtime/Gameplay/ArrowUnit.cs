@@ -21,14 +21,16 @@ namespace ArrowMaze.Gameplay
         private Vector2Int direction;
         private const float TailLag=.25f; // cells the tail clears before its dot shows
         public bool IsMoving { get; private set; }
+        public int Index { get; private set; } // position in LevelData.arrows
         public bool WasBlocked { get; private set; }
         public IReadOnlyList<Vector2Int> Cells => cells;
         public Vector2Int Direction => direction;
         public event Action<ArrowUnit,bool> MotionFinished;
         public event Action<Vector2Int,Vector2Int> TailLeftCell;
 
-        public bool Initialize(ArrowDefinition definition, GridSystem board)
+        public bool Initialize(ArrowDefinition definition, GridSystem board, int index, bool wasBlocked)
         {
+            Index=index;WasBlocked=wasBlocked;
             if(!body||!head||definition==null||definition.occupiedPositions==null||definition.occupiedPositions.Count<2)return false;
             cells.Clear(); cells.AddRange(definition.occupiedPositions);
             for (int i = 1; i < cells.Count; i++)

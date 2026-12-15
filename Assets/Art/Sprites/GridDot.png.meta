@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: caf71ac175b09874daa70e9b9456b7ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8018210153037374339
+    second: GridDot_0
+  - first:
+      213: -3168261467414721241
+    second: GridDot_1
+  - first:
+      213: -8057077018842467863
+    second: GridDot_2
+  - first:
+      213: 4280372107458572378
+    second: GridDot_3
+  - first:
+      213: -2625724626632037615
+    second: GridDot_4
+  - first:
+      213: 5309290561787975220
+    second: GridDot_5
+  - first:
+      213: -1096995465504451268
+    second: GridDot_6
+  - first:
+      213: -3500773545326793436
+    second: GridDot_7
+  - first:
+      213: -5199064927332306423
+    second: GridDot_8
+  - first:
+      213: -4655957040526965713
+    second: GridDot_9
+  - first:
+      213: 5359115072745224978
+    second: GridDot_10
+  - first:
+      213: 6130965791863209050
+    second: GridDot_11
+  - first:
+      213: -1943756688589740677
+    second: GridDot_12
+  - first:
+      213: 3006412478257673882
+    second: GridDot_13
+  - first:
+      213: 2155554410810089309
+    second: GridDot_14
+  - first:
+      213: 3831655135508931748
+    second: GridDot_15
+  - first:
+      213: -6962399576778721124
+    second: GridDot_16
+  - first:
+      213: -2506035918067872871
+    second: GridDot_17
+  - first:
+      213: 2189988286681252260
+    second: GridDot_18
+  - first:
+      213: 6445547562461547142
+    second: GridDot_19
+  - first:
+      213: 681395470800649103
+    second: GridDot_20
+  - first:
+      213: -4630632803216102741
+    second: GridDot_21
+  - first:
+      213: -8301022550417552217
+    second: GridDot_22
+  - first:
+      213: -3563137412104563809
+    second: GridDot_23
+  - first:
+      213: -7302867076750449423
+    second: GridDot_24
+  - first:
+      213: -3191959349746924219
+    second: GridDot_25
+  - first:
+      213: -937388492534133498
+    second: GridDot_26
+  - first:
+      213: 3570515519518174630
+    second: GridDot_27
+  - first:
+      213: -787628387681548431
+    second: GridDot_28
+  - first:
+      213: 1554064066368832268
+    second: GridDot_29
+  - first:
+      213: 5140393218193443013
+    second: GridDot_30
+  - first:
+      213: 8930350245030792689
+    second: GridDot_31
+  - first:
+      213: -3986837755812088592
+    second: GridDot_32
+  - first:
+      213: -8214930753558737879
+    second: GridDot_33
+  - first:
+      213: -2139606610063847668
+    second: GridDot_34
+  - first:
+      213: 3823647769990674980
+    second: GridDot_35
+  - first:
+      213: -5495559407996897890
+    second: GridDot_36
+  - first:
+      213: -3128940519966347383
+    second: GridDot_37
+  - first:
+      213: -7989739297890602558
+    second: GridDot_38
+  - first:
+      213: -3226563102319485360
+    second: GridDot_39
+  - first:
+      213: 7902409241413828960
+    second: GridDot_40
+  - first:
+      213: 2920832509255728915
+    second: GridDot_41
+  - first:
+      213: 6396661605271649361
+    second: GridDot_42
+  - first:
+      213: 6774179128746569627
+    second: GridDot_43
+  - first:
+      213: -5252274674687821493
+    second: GridDot_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GridDot_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1237
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cd6cd195899b090800000000000000
+      internalID: -8018210153037374339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_1
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1229
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d00374bf21804d0800000000000000
+      internalID: -3168261467414721241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_2
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1035
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e17eebb3238f2090800000000000000
+      internalID: -8057077018842467863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_3
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 996
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50fe8bd0cfe66b30800000000000000
+      internalID: 4280372107458572378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_4
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 867
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b2a9f1d5d8f8bd0800000000000000
+      internalID: -2625724626632037615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 819
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436d4b8d2a36ea940800000000000000
+      internalID: 5309290561787975220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_6
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 796
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35946eaf60b6c0f0800000000000000
+      internalID: -1096995465504451268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_7
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 781
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d26b72201ca6fc0800000000000000
+      internalID: -3500773545326793436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_8
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 772
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9027a229ef539d7b0800000000000000
+      internalID: -5199064927332306423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_9
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 746
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2449ed6db7b26fb0800000000000000
+      internalID: -4655957040526965713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 635
+        width: 95
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bbb6dc3c66f5a40800000000000000
+      internalID: 5359115072745224978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_11
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 720
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cf31a87e0951550800000000000000
+      internalID: 6130965791863209050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_12
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 724
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75a1d617936605e0800000000000000
+      internalID: -1943756688589740677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_13
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 708
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96b9d6683ce8b920800000000000000
+      internalID: 3006412478257673882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_14
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 648
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f9c56e0511aed10800000000000000
+      internalID: 2155554410810089309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_15
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 674
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4afc57b06cc2530800000000000000
+      internalID: 3831655135508931748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_16
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 644
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9836c92976906f90800000000000000
+      internalID: -6962399576778721124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_17
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 638
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bc13d2c95c83dd0800000000000000
+      internalID: -2506035918067872871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_18
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 620
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a107e16eb6646e10800000000000000
+      internalID: 2189988286681252260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_19
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 626
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ac76bab5f237950800000000000000
+      internalID: 6445547562461547142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_20
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 632
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bf1ac029dc47900800000000000000
+      internalID: 681395470800649103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_21
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 626
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa6807efffacbfb0800000000000000
+      internalID: -4630632803216102741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_22
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 616
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7accad998f7dccc80800000000000000
+      internalID: -8301022550417552217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_23
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 570
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f935a99e6613d8ec0800000000000000
+      internalID: -3563137412104563809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_24
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 600
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4e460061107aa90800000000000000
+      internalID: -7302867076750449423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_25
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 588
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54509d412e1e3b3d0800000000000000
+      internalID: -3191959349746924219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_26
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 564
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dc6fde12abdf2f0800000000000000
+      internalID: -937388492534133498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_27
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 560
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad66e592f40d8130800000000000000
+      internalID: 3570515519518174630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_28
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 568
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1774a398728c115f0800000000000000
+      internalID: -787628387681548431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_29
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 540
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c030d1ad805219510800000000000000
+      internalID: 1554064066368832268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_30
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 534
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c84f30a568565740800000000000000
+      internalID: 5140393218193443013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_31
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 539
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd02ea9b3afeeb70800000000000000
+      internalID: 8930350245030792689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_32
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 521
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f474bb2f28eba8c0800000000000000
+      internalID: -3986837755812088592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_33
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 497
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c03b31104befd80800000000000000
+      internalID: -8214930753558737879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_34
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 480
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f0110df179e42e0800000000000000
+      internalID: -2139606610063847668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_35
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 454
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a32846363501530800000000000000
+      internalID: 3823647769990674980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_36
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 464
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95f94cc5d9dbb3b0800000000000000
+      internalID: -5495559407996897890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_37
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 455
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f6418cc25c394d0800000000000000
+      internalID: -3128940519966347383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_38
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 455
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c17045a07ebe1190800000000000000
+      internalID: -7989739297890602558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_39
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 441
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e5dd814f1f833d0800000000000000
+      internalID: -3226563102319485360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_40
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 353
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0614c38165ffaad60800000000000000
+      internalID: 7902409241413828960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_41
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 61
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fb99221b1e88820800000000000000
+      internalID: 2920832509255728915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_42
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 62
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cb89ac6d185c850800000000000000
+      internalID: 6396661605271649361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_43
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 45
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fedc5c608b20e50800000000000000
+      internalID: 6774179128746569627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GridDot_44
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 23
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49b378d20c2c17b0800000000000000
+      internalID: -5252274674687821493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GridDot_0: -8018210153037374339
+      GridDot_1: -3168261467414721241
+      GridDot_10: 5359115072745224978
+      GridDot_11: 6130965791863209050
+      GridDot_12: -1943756688589740677
+      GridDot_13: 3006412478257673882
+      GridDot_14: 2155554410810089309
+      GridDot_15: 3831655135508931748
+      GridDot_16: -6962399576778721124
+      GridDot_17: -2506035918067872871
+      GridDot_18: 2189988286681252260
+      GridDot_19: 6445547562461547142
+      GridDot_2: -8057077018842467863
+      GridDot_20: 681395470800649103
+      GridDot_21: -4630632803216102741
+      GridDot_22: -8301022550417552217
+      GridDot_23: -3563137412104563809
+      GridDot_24: -7302867076750449423
+      GridDot_25: -3191959349746924219
+      GridDot_26: -937388492534133498
+      GridDot_27: 3570515519518174630
+      GridDot_28: -787628387681548431
+      GridDot_29: 1554064066368832268
+      GridDot_3: 4280372107458572378
+      GridDot_30: 5140393218193443013
+      GridDot_31: 8930350245030792689
+      GridDot_32: -3986837755812088592
+      GridDot_33: -8214930753558737879
+      GridDot_34: -2139606610063847668
+      GridDot_35: 3823647769990674980
+      GridDot_36: -5495559407996897890
+      GridDot_37: -3128940519966347383
+      GridDot_38: -7989739297890602558
+      GridDot_39: -3226563102319485360
+      GridDot_4: -2625724626632037615
+      GridDot_40: 7902409241413828960
+      GridDot_41: 2920832509255728915
+      GridDot_42: 6396661605271649361
+      GridDot_43: 6774179128746569627
+      GridDot_44: -5252274674687821493
+      GridDot_5: 5309290561787975220
+      GridDot_6: -1096995465504451268
+      GridDot_7: -3500773545326793436
+      GridDot_8: -5199064927332306423
+      GridDot_9: -4655957040526965713
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

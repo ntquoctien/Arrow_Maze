@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 71a0d375483b6d842b6d84abc433fc5e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8431304983137749941
+    second: CountdownRing_0
+  - first:
+      213: -7500180141186932897
+    second: CountdownRing_1
+  - first:
+      213: -4867923449451318328
+    second: CountdownRing_2
+  - first:
+      213: 2855850196020298093
+    second: CountdownRing_3
+  - first:
+      213: 7878893745794347413
+    second: CountdownRing_4
+  - first:
+      213: -9152991768168498632
+    second: CountdownRing_5
+  - first:
+      213: 3867153279342555421
+    second: CountdownRing_6
+  - first:
+      213: 4906211418194736854
+    second: CountdownRing_7
+  - first:
+      213: -4002521595907024950
+    second: CountdownRing_8
+  - first:
+      213: -2259048764329335171
+    second: CountdownRing_9
+  - first:
+      213: -3594985824349172146
+    second: CountdownRing_10
+  - first:
+      213: -3816426192218701552
+    second: CountdownRing_11
+  - first:
+      213: 6827027618757209741
+    second: CountdownRing_12
+  - first:
+      213: 8399805504514151055
+    second: CountdownRing_13
+  - first:
+      213: -3740835420553246314
+    second: CountdownRing_14
+  - first:
+      213: 5981598835016824487
+    second: CountdownRing_15
+  - first:
+      213: 3006491569280421621
+    second: CountdownRing_16
+  - first:
+      213: 8201339949625870264
+    second: CountdownRing_17
+  - first:
+      213: 6555626868891188500
+    second: CountdownRing_18
+  - first:
+      213: 6419847692502354350
+    second: CountdownRing_19
+  - first:
+      213: 4038571298418959116
+    second: CountdownRing_20
+  - first:
+      213: -1281041816941123041
+    second: CountdownRing_21
+  - first:
+      213: 2907390320641286368
+    second: CountdownRing_22
+  - first:
+      213: 6275614714906054784
+    second: CountdownRing_23
+  - first:
+      213: -7230820390961457108
+    second: CountdownRing_24
+  - first:
+      213: -5927140319487547574
+    second: CountdownRing_25
+  - first:
+      213: -2842783115784303173
+    second: CountdownRing_26
+  - first:
+      213: 997327588103569719
+    second: CountdownRing_27
+  - first:
+      213: 343931009367944963
+    second: CountdownRing_28
+  - first:
+      213: -6607508673306759620
+    second: CountdownRing_29
+  - first:
+      213: 3036824743580878046
+    second: CountdownRing_30
+  - first:
+      213: -4154834338514969561
+    second: CountdownRing_31
+  - first:
+      213: 1008821553330022223
+    second: CountdownRing_32
+  - first:
+      213: -1189874648975398527
+    second: CountdownRing_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CountdownRing_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 1227
+        height: 1220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44f71fe9ccfdfa80800000000000000
+      internalID: -8431304983137749941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1216
+        width: 54
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f1d1536e10ae790800000000000000
+      internalID: -7500180141186932897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_2
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1188
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3f8a10a69a17cb0800000000000000
+      internalID: -4867923449451318328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_3
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1211
+        width: 67
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6105815f9402a720800000000000000
+      internalID: 2855850196020298093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_4
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1201
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5917e1d1e14775d60800000000000000
+      internalID: 7878893745794347413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_5
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1215
+        width: 62
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83afd324b7a0af080800000000000000
+      internalID: -9152991768168498632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_6
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1204
+        width: 99
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1133332b63eaa530800000000000000
+      internalID: 3867153279342555421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_7
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1213
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d676766a4d561440800000000000000
+      internalID: 4906211418194736854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_8
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1214
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7d12690df2478c0800000000000000
+      internalID: -4002521595907024950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_9
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1197
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d766dd72e1f36a0e0800000000000000
+      internalID: -2259048764329335171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_10
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1197
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e4a17907b0c1ec0800000000000000
+      internalID: -3594985824349172146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_11
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1179
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011ce453994590bc0800000000000000
+      internalID: -3816426192218701552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_12
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 891
+        width: 120
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8eedc7b2797ebe50800000000000000
+      internalID: 6827027618757209741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_13
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1018
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82dfee2a9a129470800000000000000
+      internalID: 8399805504514151055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_14
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 862
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69989ba3102e51cc0800000000000000
+      internalID: -3740835420553246314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_15
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 873
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a67116d278e20350800000000000000
+      internalID: 5981598835016824487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_16
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 879
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe8a27372439b920800000000000000
+      internalID: 3006491569280421621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_17
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 857
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b78bab4b3301d170800000000000000
+      internalID: 8201339949625870264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_18
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 834
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41df34077e34afa50800000000000000
+      internalID: 6555626868891188500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_19
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 785
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9c6b76671e71950800000000000000
+      internalID: 6419847692502354350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_20
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 562
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03a95ad233eb0830800000000000000
+      internalID: 4038571298418959116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_21
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 389
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1aadc63143d83ee0800000000000000
+      internalID: -1281041816941123041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_22
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 361
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0ab35b710295820800000000000000
+      internalID: 2907390320641286368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_23
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 207
+        width: 100
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08090356556771750800000000000000
+      internalID: 6275614714906054784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_24
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 25
+        width: 106
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28571a3a27f6ab90800000000000000
+      internalID: -7230820390961457108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_25
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 81
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47ac0368419ebda0800000000000000
+      internalID: -5927140319487547574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_26
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 51
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdc23261d76c88d0800000000000000
+      internalID: -2842783115784303173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_27
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 59
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7314c95482837dd00800000000000000
+      internalID: 997327588103569719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_28
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 25
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f2e984e63e5c400800000000000000
+      internalID: 343931009367944963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_29
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 33
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3eec35aed96d44a0800000000000000
+      internalID: -6607508673306759620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_30
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 13
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed44146b308f42a20800000000000000
+      internalID: 3036824743580878046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_31
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 14
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c5830be201756c0800000000000000
+      internalID: -4154834338514969561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_32
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 7
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f476ef79bdd000e00800000000000000
+      internalID: 1008821553330022223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CountdownRing_33
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 0
+        width: 65
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189249c9f47bc7fe0800000000000000
+      internalID: -1189874648975398527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CountdownRing_0: -8431304983137749941
+      CountdownRing_1: -7500180141186932897
+      CountdownRing_10: -3594985824349172146
+      CountdownRing_11: -3816426192218701552
+      CountdownRing_12: 6827027618757209741
+      CountdownRing_13: 8399805504514151055
+      CountdownRing_14: -3740835420553246314
+      CountdownRing_15: 5981598835016824487
+      CountdownRing_16: 3006491569280421621
+      CountdownRing_17: 8201339949625870264
+      CountdownRing_18: 6555626868891188500
+      CountdownRing_19: 6419847692502354350
+      CountdownRing_2: -4867923449451318328
+      CountdownRing_20: 4038571298418959116
+      CountdownRing_21: -1281041816941123041
+      CountdownRing_22: 2907390320641286368
+      CountdownRing_23: 6275614714906054784
+      CountdownRing_24: -7230820390961457108
+      CountdownRing_25: -5927140319487547574
+      CountdownRing_26: -2842783115784303173
+      CountdownRing_27: 997327588103569719
+      CountdownRing_28: 343931009367944963
+      CountdownRing_29: -6607508673306759620
+      CountdownRing_3: 2855850196020298093
+      CountdownRing_30: 3036824743580878046
+      CountdownRing_31: -4154834338514969561
+      CountdownRing_32: 1008821553330022223
+      CountdownRing_33: -1189874648975398527
+      CountdownRing_4: 7878893745794347413
+      CountdownRing_5: -9152991768168498632
+      CountdownRing_6: 3867153279342555421
+      CountdownRing_7: 4906211418194736854
+      CountdownRing_8: -4002521595907024950
+      CountdownRing_9: -2259048764329335171
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

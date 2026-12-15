@@ -19,6 +19,7 @@ namespace ArrowMaze.Foundation
         [SerializeField] private Image loadingFill;
         [SerializeField] private LevelManager gameplay;
         [SerializeField] private Button replayButton;
+        private static bool booted;
         private bool transitioning;
         [SerializeField] private Image[] hearts;
         [SerializeField] private GameObject result;
@@ -28,8 +29,6 @@ namespace ArrowMaze.Foundation
 
         private void Awake()
         {
-            if (screen == ScreenKind.Gameplay && levelService && config && config.LevelCount > 0)
-                levelService.LoadLevel(Progress.IsCampaignComplete ? 0 : Progress.GetIndex(config.LevelCount));
             if (navigationButton)
                 navigationButton.onClick.AddListener(screen == ScreenKind.Home ? Play : GoHome);
             if (replayButton && gameplay)
@@ -44,7 +43,7 @@ namespace ArrowMaze.Foundation
             gameplay.HeartsChanged += UpdateHearts;
             gameplay.ArrowBlocked += OnBlocked;
             gameplay.ArrowFreed += OnFreed;
-            levelService.LevelLoaded += OnLoaded;
+            gameplay.BoardReady += OnLoaded;
             gameplay.LevelWon += OnWon;
             gameplay.LevelLost += OnLost;
         }
@@ -55,7 +54,7 @@ namespace ArrowMaze.Foundation
             gameplay.HeartsChanged -= UpdateHearts;
             gameplay.ArrowBlocked -= OnBlocked;
             gameplay.ArrowFreed -= OnFreed;
-            levelService.LevelLoaded -= OnLoaded;
+            gameplay.BoardReady -= OnLoaded;
             gameplay.LevelWon -= OnWon;
             gameplay.LevelLost -= OnLost;
         }
@@ -71,8 +70,9 @@ namespace ArrowMaze.Foundation
             result.SetActive(false);
             status.text = "LEVEL  " + (index+1) + " / " + config.LevelCount;
             UpdateHearts(gameplay.Hearts);
-            hint.gameObject.SetActive(index==0);
-            marker.gameObject.SetActive(index==0);
+            bool tutorial=index==0 && !gameplay.TutorialDone;
+            hint.gameObject.SetActive(tutorial);
+            marker.gameObject.SetActive(tutorial);
         }
 
         private void LateUpdate()
@@ -120,7 +120,9 @@ namespace ArrowMaze.Foundation
             if(gameplay.State==GameplayState.Lost) gameplay.Replay();
             else if(levelService.IsCampaignComplete)
             {
-                if(levelService.LoadLevel(0)) Progress.RestartCampaign();
+                // Clear first: loading level 1 writes its new board save.
+                Progress.RestartCampaign();
+                levelService.LoadLevel(0);
             }
             else if(levelService.IsLevelComplete) levelService.NextLevel();
         }
@@ -131,19 +133,34 @@ namespace ArrowMaze.Foundation
                 Debug.LogError("Scene UI or level configuration is missing.", this);
                 yield break;
             }
-            int index = Progress.GetIndex(config.LevelCount);
+            if (screen != ScreenKind.Loading && !booted)
+            {
+                // Scene opened directly in the Editor: go through Loading and Home first.
+                Navigate("Loading");
+                yield break;
+            }
+            if (screen == ScreenKind.Loading) Progress.Initialize(config);
+            int index = Progress.GetIndex(config);
             if (screen == ScreenKind.Loading)
+            {
+                Application.targetFrameRate = 60; // Android defaults to 30
+                booted = true;
                 yield return SceneLoader.LoadRoutine("Home", onProgress: p =>
                 {
                     status.text = "Loading  " + Mathf.RoundToInt(p * 100) + "%";
                     if (loadingFill) loadingFill.fillAmount = p;
                 });
+            }
             else if (screen == ScreenKind.Home)
+            {
                 status.text = Progress.IsCampaignComplete ? "CAMPAIGN COMPLETE" : "LEVEL  " + (index + 1) + " / " + config.LevelCount;
-            else if (!levelService || !levelService.CurrentLevel)
+                var level = config.GetLevelByIndex(index).levelDefinition;
+                bool started = !Progress.IsCampaignComplete && level && Progress.LoadBoard(level) is { HasMoves: true };
+                if (actionLabel) actionLabel.text = started ? "CONTINUE" : "PLAY";
+            }
+            // The board is built here, once every listener subscribed in OnEnable.
+            else if (!levelService || !levelService.LoadLevel(Progress.IsCampaignComplete ? 0 : index) || gameplay.State == GameplayState.Loading)
                 status.text = "Unable to load level";
-            else if (gameplay)
-                OnLoaded(levelService.CurrentLevelIndex,levelService.CurrentLevel);
         }
 
         public void Play()

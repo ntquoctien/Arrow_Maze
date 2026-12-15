@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: 3c98c5de70ce83549863151d0cece820
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7436059540446521961
+    second: MusicOff_0
+  - first:
+      213: 4160707624719492110
+    second: MusicOff_1
+  - first:
+      213: 7701411613585675266
+    second: MusicOff_2
+  - first:
+      213: 501436026770825271
+    second: MusicOff_3
+  - first:
+      213: -3007913622399503630
+    second: MusicOff_4
+  - first:
+      213: -905339407646103801
+    second: MusicOff_5
+  - first:
+      213: 204414626072764757
+    second: MusicOff_6
+  - first:
+      213: 7103685466671771838
+    second: MusicOff_7
+  - first:
+      213: 2742520405146807830
+    second: MusicOff_8
+  - first:
+      213: 7279196223812133437
+    second: MusicOff_9
+  - first:
+      213: -7207178459741710086
+    second: MusicOff_10
+  - first:
+      213: 4107599989893973430
+    second: MusicOff_11
+  - first:
+      213: 2170782384965413621
+    second: MusicOff_12
+  - first:
+      213: 2481502117505963585
+    second: MusicOff_13
+  - first:
+      213: -1359751498651098783
+    second: MusicOff_14
+  - first:
+      213: -8066129492559554873
+    second: MusicOff_15
+  - first:
+      213: -5442805366458663265
+    second: MusicOff_16
+  - first:
+      213: -8034959292150608246
+    second: MusicOff_17
+  - first:
+      213: 5939215885388885762
+    second: MusicOff_18
+  - first:
+      213: -518622042635130550
+    second: MusicOff_19
+  - first:
+      213: 8725962979368754336
+    second: MusicOff_20
+  - first:
+      213: 1611015346084287203
+    second: MusicOff_21
+  - first:
+      213: 3574852147985221294
+    second: MusicOff_22
+  - first:
+      213: 7702218642603838500
+    second: MusicOff_23
+  - first:
+      213: 1448353019222404508
+    second: MusicOff_24
+  - first:
+      213: 1263851043445882344
+    second: MusicOff_25
+  - first:
+      213: -4259167716419377308
+    second: MusicOff_26
+  - first:
+      213: 7411418737150975957
+    second: MusicOff_27
+  - first:
+      213: -8821870386264153006
+    second: MusicOff_28
+  - first:
+      213: -3290214019703932717
+    second: MusicOff_29
+  - first:
+      213: -252303227047291300
+    second: MusicOff_30
+  - first:
+      213: -835999696386327927
+    second: MusicOff_31
+  - first:
+      213: 6026152778685863253
+    second: MusicOff_32
+  - first:
+      213: -5119177279187360485
+    second: MusicOff_33
+  - first:
+      213: 5129781127021090658
+    second: MusicOff_34
+  - first:
+      213: -8463758252679850273
+    second: MusicOff_35
+  - first:
+      213: -1296123063499474786
+    second: MusicOff_36
+  - first:
+      213: 5898658412711286281
+    second: MusicOff_37
+  - first:
+      213: -8578665692364537003
+    second: MusicOff_38
+  - first:
+      213: -8499298459417183798
+    second: MusicOff_39
+  - first:
+      213: 6064980054098525695
+    second: MusicOff_40
+  - first:
+      213: -4333119842476230669
+    second: MusicOff_41
+  - first:
+      213: -1649524668465816999
+    second: MusicOff_42
+  - first:
+      213: -3416896480474212763
+    second: MusicOff_43
+  - first:
+      213: 8093397731678529305
+    second: MusicOff_44
+  - first:
+      213: 8132381701628900603
+    second: MusicOff_45
+  - first:
+      213: -7202572971548575972
+    second: MusicOff_46
+  - first:
+      213: -6100684650276705890
+    second: MusicOff_47
+  - first:
+      213: 6439647855688170277
+    second: MusicOff_48
+  - first:
+      213: 5405826569316175664
+    second: MusicOff_49
+  - first:
+      213: -5148508013176154971
+    second: MusicOff_50
+  - first:
+      213: -5701417090034562794
+    second: MusicOff_51
+  - first:
+      213: 6984413586244765214
+    second: MusicOff_52
+  - first:
+      213: -2791020558505640309
+    second: MusicOff_53
+  - first:
+      213: 3303990167477551142
+    second: MusicOff_54
+  - first:
+      213: -4806079416760385123
+    second: MusicOff_55
+  - first:
+      213: 4160728386503864346
+    second: MusicOff_56
+  - first:
+      213: -228850531850407567
+    second: MusicOff_57
+  - first:
+      213: 9200807592457231023
+    second: MusicOff_58
+  - first:
+      213: -1030233620323483492
+    second: MusicOff_59
+  - first:
+      213: -4255222338012931858
+    second: MusicOff_60
+  - first:
+      213: 8893090432703582919
+    second: MusicOff_61
+  - first:
+      213: -8215395994843173235
+    second: MusicOff_62
+  - first:
+      213: 1722593370079006427
+    second: MusicOff_63
+  - first:
+      213: 3705885728830689566
+    second: MusicOff_64
+  - first:
+      213: -2204902546786208966
+    second: MusicOff_65
+  - first:
+      213: 6574825420489835829
+    second: MusicOff_66
+  - first:
+      213: -5649398657996110874
+    second: MusicOff_67
+  - first:
+      213: 3706083233687004241
+    second: MusicOff_68
+  - first:
+      213: 6359432825615818652
+    second: MusicOff_69
+  - first:
+      213: 6991666946147041229
+    second: MusicOff_70
+  - first:
+      213: 1269771564065973494
+    second: MusicOff_71
+  - first:
+      213: 3718298311525243313
+    second: MusicOff_72
+  - first:
+      213: 1918183784237044510
+    second: MusicOff_73
+  - first:
+      213: 245116895960842254
+    second: MusicOff_74
+  - first:
+      213: -6960212068753307240
+    second: MusicOff_75
+  - first:
+      213: 2669913139009905685
+    second: MusicOff_76
+  - first:
+      213: -6322143749444333974
+    second: MusicOff_77
+  - first:
+      213: 7415174694932458284
+    second: MusicOff_78
+  - first:
+      213: -8167375784378337483
+    second: MusicOff_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MusicOff_0
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 1189
+        width: 94
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795d703fe3fcdc890800000000000000
+      internalID: -7436059540446521961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_1
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1205
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e042aa15a8dcdb930800000000000000
+      internalID: 4160707624719492110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_2
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1112
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20497d80f09e0ea60800000000000000
+      internalID: 7701411613585675266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_3
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1109
+        width: 134
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730224dd86575f600800000000000000
+      internalID: 501436026770825271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_4
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1172
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2b1dd3f7eb146d0800000000000000
+      internalID: -3007913622399503630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_5
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 996
+        width: 82
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707671efa969f63f0800000000000000
+      internalID: -905339407646103801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_6
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1140
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55126f5f40a36d200800000000000000
+      internalID: 204414626072764757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_7
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1123
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb073158b4c559260800000000000000
+      internalID: 7103685466671771838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_8
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1116
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e290a27c36f0620800000000000000
+      internalID: 2742520405146807830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_9
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1111
+        width: 79
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32efa21666e40560800000000000000
+      internalID: 7279196223812133437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_10
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 1217
+        height: 1115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af89f3a4065fafb90800000000000000
+      internalID: -7207178459741710086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_11
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1092
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b547058d60210930800000000000000
+      internalID: 4107599989893973430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_12
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1100
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fae98ce31b202e10800000000000000
+      internalID: 2170782384965413621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_13
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1099
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146925f3701107220800000000000000
+      internalID: 2481502117505963585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_14
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1099
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161a81c5731312de0800000000000000
+      internalID: -1359751498651098783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_15
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 972
+        width: 183
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c69fa376f95f0090800000000000000
+      internalID: -8066129492559554873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_16
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1076
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e34ae3b554774b0800000000000000
+      internalID: -5442805366458663265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_17
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1048
+        width: 20
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e83a648171e7090800000000000000
+      internalID: -8034959292150608246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_18
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1068
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f26f461655c6250800000000000000
+      internalID: 5939215885388885762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_19
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1040
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49ab00000c7dc8f0800000000000000
+      internalID: -518622042635130550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_20
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1010
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acdb7cf819d81970800000000000000
+      internalID: 8725962979368754336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_21
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 996
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e29e07fbe97b5610800000000000000
+      internalID: 1611015346084287203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_22
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 964
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea68335961d6c9130800000000000000
+      internalID: 3574852147985221294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_23
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 982
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c0bce1c07c3ea60800000000000000
+      internalID: 7702218642603838500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_24
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 857
+        width: 102
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9dad14b565991410800000000000000
+      internalID: 1448353019222404508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_25
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 877
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed399de3d91a8110800000000000000
+      internalID: 1263851043445882344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_26
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 873
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467e208278564e4c0800000000000000
+      internalID: -4259167716419377308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_27
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 875
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfde85f216aad660800000000000000
+      internalID: 7411418737150975957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_28
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 821
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254ef2cbf9b629580800000000000000
+      internalID: -8821870386264153006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_29
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 839
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8798808cfc652d0800000000000000
+      internalID: -3290214019703932717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_30
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 833
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5659204d83af7cf0800000000000000
+      internalID: -252303227047291300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_31
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 810
+        width: 78
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98afe8894bee564f0800000000000000
+      internalID: -835999696386327927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_32
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 755
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555ddc7360231a350800000000000000
+      internalID: 6026152778685863253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_33
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 755
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1569cb136705f8b0800000000000000
+      internalID: -5119177279187360485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_34
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 756
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267589b91c4a03740800000000000000
+      internalID: 5129781127021090658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_35
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 769
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd69c3c46b0ba8a80800000000000000
+      internalID: -8463758252679850273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_36
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 692
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e983ceed0fe330ee0800000000000000
+      internalID: -1296123063499474786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_37
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 738
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906960de29e3cd150800000000000000
+      internalID: 5898658412711286281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_38
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 704
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55308c7210572f880800000000000000
+      internalID: -8578665692364537003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_39
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 694
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9f966151d6c0a80800000000000000
+      internalID: -8499298459417183798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_40
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 684
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd3f5eb9332b2450800000000000000
+      internalID: 6064980054098525695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_41
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 658
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7f10c067aadd3c0800000000000000
+      internalID: -4333119842476230669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_42
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 527
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ad9d7bd06bb19e0800000000000000
+      internalID: -1649524668465816999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_43
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 536
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5665d0721ceb490d0800000000000000
+      internalID: -3416896480474212763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_44
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 491
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917a6a63b56815070800000000000000
+      internalID: 8093397731678529305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_45
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 521
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf43a7702160cd070800000000000000
+      internalID: 8132381701628900603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_46
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 516
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1774021b025b0c90800000000000000
+      internalID: -7202572971548575972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_47
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 334
+        width: 159
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99249522a3065ba0800000000000000
+      internalID: -6100684650276705890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_48
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 479
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b36e42b993e5950800000000000000
+      internalID: 6439647855688170277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_49
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 496
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f857d9f9a550b40800000000000000
+      internalID: 5405826569316175664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_50
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 498
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4126f6d33dc88b0800000000000000
+      internalID: -5148508013176154971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_51
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 481
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61906203d5f70e0b0800000000000000
+      internalID: -5701417090034562794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_52
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 475
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e160884d62f9de060800000000000000
+      internalID: 6984413586244765214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 367
+        width: 120
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e7579e69d4449d0800000000000000
+      internalID: -2791020558505640309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_54
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 429
+        width: 30
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62002e15d812add20800000000000000
+      internalID: 3303990167477551142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_55
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 433
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d914ea1fb306d4db0800000000000000
+      internalID: -4806079416760385123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_56
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 406
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10727c4c60edb930800000000000000
+      internalID: 4160728386503864346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_57
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 377
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171b56e57a5f2dcf0800000000000000
+      internalID: -228850531850407567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_58
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 278
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa5123e1c5dfaf70800000000000000
+      internalID: 9200807592457231023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_59
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 248
+        width: 49
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9044f01bffd3b1f0800000000000000
+      internalID: -1030233620323483492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_60
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 219
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee89e6624d962f4c0800000000000000
+      internalID: -4255222338012931858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_61
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 218
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2d8b481aa9a6b70800000000000000
+      internalID: 8893090432703582919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_62
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 226
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ea436aedc0dfd80800000000000000
+      internalID: -8215395994843173235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_63
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 216
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde800c1b81e7e710800000000000000
+      internalID: 1722593370079006427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_64
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 144
+        width: 47
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11942d8f63fd6330800000000000000
+      internalID: 3705885728830689566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_65
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 206
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a333476d0dc9661e0800000000000000
+      internalID: -2204902546786208966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_66
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 207
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535418092e87e3b50800000000000000
+      internalID: 6574825420489835829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_67
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 128
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3c2933add4991b0800000000000000
+      internalID: -5649398657996110874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_68
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 117
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154e1fbb017ae6330800000000000000
+      internalID: 3706083233687004241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_69
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 109
+        width: 53
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f1acf067e314850800000000000000
+      internalID: 6359432825615818652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_70
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 79
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf3fe84b04670160800000000000000
+      internalID: 6991666946147041229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_71
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 101
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f46b0e82822f9110800000000000000
+      internalID: 1269771564065973494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_72
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 90
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9956b2d9c0a9330800000000000000
+      internalID: 3718298311525243313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_73
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 93
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e131d512df1ce9a10800000000000000
+      internalID: 1918183784237044510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_74
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 93
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e004138a484d66300800000000000000
+      internalID: 245116895960842254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_75
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 77
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8998290100c586f90800000000000000
+      internalID: -6960212068753307240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_76
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 63
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51465d7aadf6d0520800000000000000
+      internalID: 2669913139009905685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_77
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 31
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e0a6b81cb3348a0800000000000000
+      internalID: -6322143749444333974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_78
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 0
+        width: 59
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b2ae6091ef7e660800000000000000
+      internalID: 7415174694932458284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicOff_79
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 15
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53770092ff6a7ae80800000000000000
+      internalID: -8167375784378337483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MusicOff_0: -7436059540446521961
+      MusicOff_1: 4160707624719492110
+      MusicOff_10: -7207178459741710086
+      MusicOff_11: 4107599989893973430
+      MusicOff_12: 2170782384965413621
+      MusicOff_13: 2481502117505963585
+      MusicOff_14: -1359751498651098783
+      MusicOff_15: -8066129492559554873
+      MusicOff_16: -5442805366458663265
+      MusicOff_17: -8034959292150608246
+      MusicOff_18: 5939215885388885762
+      MusicOff_19: -518622042635130550
+      MusicOff_2: 7701411613585675266
+      MusicOff_20: 8725962979368754336
+      MusicOff_21: 1611015346084287203
+      MusicOff_22: 3574852147985221294
+      MusicOff_23: 7702218642603838500
+      MusicOff_24: 1448353019222404508
+      MusicOff_25: 1263851043445882344
+      MusicOff_26: -4259167716419377308
+      MusicOff_27: 7411418737150975957
+      MusicOff_28: -8821870386264153006
+      MusicOff_29: -3290214019703932717
+      MusicOff_3: 501436026770825271
+      MusicOff_30: -252303227047291300
+      MusicOff_31: -835999696386327927
+      MusicOff_32: 6026152778685863253
+      MusicOff_33: -5119177279187360485
+      MusicOff_34: 5129781127021090658
+      MusicOff_35: -8463758252679850273
+      MusicOff_36: -1296123063499474786
+      MusicOff_37: 5898658412711286281
+      MusicOff_38: -8578665692364537003
+      MusicOff_39: -8499298459417183798
+      MusicOff_4: -3007913622399503630
+      MusicOff_40: 6064980054098525695
+      MusicOff_41: -4333119842476230669
+      MusicOff_42: -1649524668465816999
+      MusicOff_43: -3416896480474212763
+      MusicOff_44: 8093397731678529305
+      MusicOff_45: 8132381701628900603
+      MusicOff_46: -7202572971548575972
+      MusicOff_47: -6100684650276705890
+      MusicOff_48: 6439647855688170277
+      MusicOff_49: 5405826569316175664
+      MusicOff_5: -905339407646103801
+      MusicOff_50: -5148508013176154971
+      MusicOff_51: -5701417090034562794
+      MusicOff_52: 6984413586244765214
+      MusicOff_53: -2791020558505640309
+      MusicOff_54: 3303990167477551142
+      MusicOff_55: -4806079416760385123
+      MusicOff_56: 4160728386503864346
+      MusicOff_57: -228850531850407567
+      MusicOff_58: 9200807592457231023
+      MusicOff_59: -1030233620323483492
+      MusicOff_6: 204414626072764757
+      MusicOff_60: -4255222338012931858
+      MusicOff_61: 8893090432703582919
+      MusicOff_62: -8215395994843173235
+      MusicOff_63: 1722593370079006427
+      MusicOff_64: 3705885728830689566
+      MusicOff_65: -2204902546786208966
+      MusicOff_66: 6574825420489835829
+      MusicOff_67: -5649398657996110874
+      MusicOff_68: 3706083233687004241
+      MusicOff_69: 6359432825615818652
+      MusicOff_7: 7103685466671771838
+      MusicOff_70: 6991666946147041229
+      MusicOff_71: 1269771564065973494
+      MusicOff_72: 3718298311525243313
+      MusicOff_73: 1918183784237044510
+      MusicOff_74: 245116895960842254
+      MusicOff_75: -6960212068753307240
+      MusicOff_76: 2669913139009905685
+      MusicOff_77: -6322143749444333974
+      MusicOff_78: 7415174694932458284
+      MusicOff_79: -8167375784378337483
+      MusicOff_8: 2742520405146807830
+      MusicOff_9: 7279196223812133437
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

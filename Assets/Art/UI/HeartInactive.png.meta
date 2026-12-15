@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 947ca90c9f7789e4e9ee39e6a65d3168
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4706954548868304865
+    second: HeartInactive_0
+  - first:
+      213: 7157520428929055480
+    second: HeartInactive_1
+  - first:
+      213: -4188416141000004185
+    second: HeartInactive_2
+  - first:
+      213: 8830573510788760396
+    second: HeartInactive_3
+  - first:
+      213: -4027203724685577114
+    second: HeartInactive_4
+  - first:
+      213: -8163962526086126935
+    second: HeartInactive_5
+  - first:
+      213: 7791487223702054381
+    second: HeartInactive_6
+  - first:
+      213: 176016602803132361
+    second: HeartInactive_7
+  - first:
+      213: -4895331561733310116
+    second: HeartInactive_8
+  - first:
+      213: 1245697544113846316
+    second: HeartInactive_9
+  - first:
+      213: 1363230875079007775
+    second: HeartInactive_10
+  - first:
+      213: -2249406545225176078
+    second: HeartInactive_11
+  - first:
+      213: -66131777308472031
+    second: HeartInactive_12
+  - first:
+      213: -5676910838933051742
+    second: HeartInactive_13
+  - first:
+      213: -5547379996829504776
+    second: HeartInactive_14
+  - first:
+      213: 6337434698715717323
+    second: HeartInactive_15
+  - first:
+      213: -3689938105772826948
+    second: HeartInactive_16
+  - first:
+      213: -5584343565166359000
+    second: HeartInactive_17
+  - first:
+      213: 4674919127171383834
+    second: HeartInactive_18
+  - first:
+      213: 4115616788445712280
+    second: HeartInactive_19
+  - first:
+      213: 4231339165572699193
+    second: HeartInactive_20
+  - first:
+      213: -5563559796739606280
+    second: HeartInactive_21
+  - first:
+      213: 3684145051397241763
+    second: HeartInactive_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HeartInactive_0
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1223
+        width: 69
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10bbccb6c98daeb0800000000000000
+      internalID: -4706954548868304865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_1
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1221
+        width: 63
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fafaee68ee945360800000000000000
+      internalID: 7157520428929055480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adae2006b1cfd5c0800000000000000
+      internalID: -4188416141000004185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_3
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1165
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43c98952df7c8a70800000000000000
+      internalID: 8830573510788760396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_4
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1146
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6647cf7ac8f7c18c0800000000000000
+      internalID: -4027203724685577114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_5
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1106
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a229094657c3be80800000000000000
+      internalID: -8163962526086126935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_6
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1100
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de561c0595ce02c60800000000000000
+      internalID: 7791487223702054381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_7
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1034
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7d6acea26517200800000000000000
+      internalID: 176016602803132361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_8
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1058
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59b02591e9401cb0800000000000000
+      internalID: -4895331561733310116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_9
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 999
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c287b7ef05b994110800000000000000
+      internalID: 1245697544113846316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_10
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1010
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1edde7124b2be210800000000000000
+      internalID: 1363230875079007775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_11
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 972
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb2a6c3aa088c0e0800000000000000
+      internalID: -2249406545225176078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_12
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 936
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12dc929bf7d051ff0800000000000000
+      internalID: -66131777308472031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_13
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 933
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6a4d76baf8731b0800000000000000
+      internalID: -5676910838933051742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_14
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 513
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8faaedeb84fb303b0800000000000000
+      internalID: -5547379996829504776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_15
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 453
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce5f24084713f750800000000000000
+      internalID: 6337434698715717323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_16
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 433
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe9b3ac7d4baccc0800000000000000
+      internalID: -3689938105772826948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_17
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 371
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e45865d1d6082b0800000000000000
+      internalID: -5584343565166359000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_18
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 374
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12cab86d26a0e040800000000000000
+      internalID: 4674919127171383834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_19
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 79
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fc0f2e9ab9d1930800000000000000
+      internalID: 4115616788445712280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_20
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 27
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93498207d8cb8ba30800000000000000
+      internalID: 4231339165572699193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_21
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 25
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8f0b487d34ac2b0800000000000000
+      internalID: -5563559796739606280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartInactive_22
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 21
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abbb81a766b02330800000000000000
+      internalID: 3684145051397241763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HeartInactive_0: -4706954548868304865
+      HeartInactive_1: 7157520428929055480
+      HeartInactive_10: 1363230875079007775
+      HeartInactive_11: -2249406545225176078
+      HeartInactive_12: -66131777308472031
+      HeartInactive_13: -5676910838933051742
+      HeartInactive_14: -5547379996829504776
+      HeartInactive_15: 6337434698715717323
+      HeartInactive_16: -3689938105772826948
+      HeartInactive_17: -5584343565166359000
+      HeartInactive_18: 4674919127171383834
+      HeartInactive_19: 4115616788445712280
+      HeartInactive_2: -4188416141000004185
+      HeartInactive_20: 4231339165572699193
+      HeartInactive_21: -5563559796739606280
+      HeartInactive_22: 3684145051397241763
+      HeartInactive_3: 8830573510788760396
+      HeartInactive_4: -4027203724685577114
+      HeartInactive_5: -8163962526086126935
+      HeartInactive_6: 7791487223702054381
+      HeartInactive_7: 176016602803132361
+      HeartInactive_8: -4895331561733310116
+      HeartInactive_9: 1245697544113846316
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -11,13 +11,8 @@ namespace ArrowMaze.Levels
         public LevelData CurrentLevel { get; private set; }
         public bool IsLevelComplete { get; private set; }
         public bool IsCampaignComplete => IsLevelComplete && CurrentLevelIndex == levelConfig.LevelCount - 1;
+        public LevelData NextLevelData => levelConfig.GetLevelByIndex(CurrentLevelIndex + 1)?.levelDefinition;
         public event Action<int, LevelData> LevelLoaded;
-
-        private void Start()
-        {
-            if (CurrentLevelIndex < 0 && !LoadLevel(0))
-                Debug.LogError("Assign a Level Config with a valid first level.", this);
-        }
 
         public bool LoadLevel(int index)
         {

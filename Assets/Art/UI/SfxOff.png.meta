@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: 3ed128965fee6f24e82e1ae5c9ebd778
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6285646714604572279
+    second: SfxOff_0
+  - first:
+      213: 716640780840097171
+    second: SfxOff_1
+  - first:
+      213: 208285126941316370
+    second: SfxOff_2
+  - first:
+      213: 3160266079598366700
+    second: SfxOff_3
+  - first:
+      213: 6577683147476949576
+    second: SfxOff_4
+  - first:
+      213: 8334624272439901122
+    second: SfxOff_5
+  - first:
+      213: -5843109830175045802
+    second: SfxOff_6
+  - first:
+      213: -6109877201884924946
+    second: SfxOff_7
+  - first:
+      213: -4297657591700198502
+    second: SfxOff_8
+  - first:
+      213: -6598393729646544761
+    second: SfxOff_9
+  - first:
+      213: -6581500442466179020
+    second: SfxOff_10
+  - first:
+      213: 8371078143739970992
+    second: SfxOff_11
+  - first:
+      213: -482853499413346361
+    second: SfxOff_12
+  - first:
+      213: -6564943745873268406
+    second: SfxOff_13
+  - first:
+      213: 2744131274326565107
+    second: SfxOff_14
+  - first:
+      213: 3136036789381270344
+    second: SfxOff_15
+  - first:
+      213: 4391771922330224327
+    second: SfxOff_16
+  - first:
+      213: -1787475827048722590
+    second: SfxOff_17
+  - first:
+      213: -1056934765668945946
+    second: SfxOff_18
+  - first:
+      213: 5600943240463041991
+    second: SfxOff_19
+  - first:
+      213: 453447452573309082
+    second: SfxOff_20
+  - first:
+      213: -4283976776669105994
+    second: SfxOff_21
+  - first:
+      213: -7823640216737641943
+    second: SfxOff_22
+  - first:
+      213: 7982163603531521774
+    second: SfxOff_23
+  - first:
+      213: 1391071005581596910
+    second: SfxOff_24
+  - first:
+      213: 2290548854200517146
+    second: SfxOff_25
+  - first:
+      213: -3752820329198827638
+    second: SfxOff_26
+  - first:
+      213: -2105024267554237160
+    second: SfxOff_27
+  - first:
+      213: -5108098813161688097
+    second: SfxOff_28
+  - first:
+      213: 3425860921232889680
+    second: SfxOff_29
+  - first:
+      213: -3041749454033422760
+    second: SfxOff_30
+  - first:
+      213: -3674312613197262882
+    second: SfxOff_31
+  - first:
+      213: 3570355653229745841
+    second: SfxOff_32
+  - first:
+      213: 601643229468323078
+    second: SfxOff_33
+  - first:
+      213: 8793115616048712550
+    second: SfxOff_34
+  - first:
+      213: -8018736585476269786
+    second: SfxOff_35
+  - first:
+      213: -8848359476685138477
+    second: SfxOff_36
+  - first:
+      213: 5521141546754667189
+    second: SfxOff_37
+  - first:
+      213: 2080018294666822815
+    second: SfxOff_38
+  - first:
+      213: 5753966012256614958
+    second: SfxOff_39
+  - first:
+      213: 1232031463149127108
+    second: SfxOff_40
+  - first:
+      213: -6561847733113102459
+    second: SfxOff_41
+  - first:
+      213: -7766494368630256583
+    second: SfxOff_42
+  - first:
+      213: -4605604169152843869
+    second: SfxOff_43
+  - first:
+      213: 3291151442600320521
+    second: SfxOff_44
+  - first:
+      213: -2957030559626357859
+    second: SfxOff_45
+  - first:
+      213: -715087668873697198
+    second: SfxOff_46
+  - first:
+      213: 5509458626412240538
+    second: SfxOff_47
+  - first:
+      213: 6694619952876600189
+    second: SfxOff_48
+  - first:
+      213: -378992347838542984
+    second: SfxOff_49
+  - first:
+      213: 7661223542827651332
+    second: SfxOff_50
+  - first:
+      213: 2039407137167177336
+    second: SfxOff_51
+  - first:
+      213: -3871281026423475357
+    second: SfxOff_52
+  - first:
+      213: -2901083574092086960
+    second: SfxOff_53
+  - first:
+      213: -5951616250608213080
+    second: SfxOff_54
+  - first:
+      213: -3131734693573543306
+    second: SfxOff_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SfxOff_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1058
+        width: 144
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981b468ad95e4c8a0800000000000000
+      internalID: -6285646714604572279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_1
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1068
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39558854ef402f900800000000000000
+      internalID: 716640780840097171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_2
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1044
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215955b283af3e200800000000000000
+      internalID: 208285126941316370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_3
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 966
+        width: 62
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef4d2e61458bdb20800000000000000
+      internalID: 3160266079598366700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_4
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1084
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84adf6af8ff984b50800000000000000
+      internalID: 6577683147476949576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_5
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1124
+        width: 162
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbf027fd988aa370800000000000000
+      internalID: 8334624272439901122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_6
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1066
+        width: 146
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657c2dc419a19eea0800000000000000
+      internalID: -5843109830175045802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_7
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1027
+        width: 96
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee334607e0b553ba0800000000000000
+      internalID: -6109877201884924946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_8
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 877
+        width: 170
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9be278b037ab54c0800000000000000
+      internalID: -4297657591700198502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1235
+        height: 1059
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788b048dcdbcd64a0800000000000000
+      internalID: -6598393729646544761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_10
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1034
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4382ab5c730d9a4a0800000000000000
+      internalID: -6581500442466179020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_11
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1018
+        width: 50
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b548a8483b0c2470800000000000000
+      internalID: 8371078143739970992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_12
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1016
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7c9e0fc4f8c49f0800000000000000
+      internalID: -482853499413346361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_13
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 994
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a413dc81272a4e4a0800000000000000
+      internalID: -6564943745873268406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_14
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1006
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0664fdadc151620800000000000000
+      internalID: 2744131274326565107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_15
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 913
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b80a138d0758b20800000000000000
+      internalID: 3136036789381270344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_16
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 831
+        width: 40
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c607057b45b2fc30800000000000000
+      internalID: 4391771922330224327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_17
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 877
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fc92ca43c9137e0800000000000000
+      internalID: -1787475827048722590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_18
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 865
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efaa853e630551f0800000000000000
+      internalID: -1056934765668945946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_19
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 857
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5cceeb33c8abd40800000000000000
+      internalID: 5600943240463041991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_20
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 839
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9810fe3e08fa4600800000000000000
+      internalID: 453447452573309082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_21
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 835
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b07d90b1d14c84c0800000000000000
+      internalID: -4283976776669105994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_22
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 809
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a84ee9ca8dc6390800000000000000
+      internalID: -7823640216737641943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_23
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 833
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee5c8f818756ce60800000000000000
+      internalID: 7982163603531521774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_24
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 767
+        width: 59
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8590995b31e4310800000000000000
+      internalID: 1391071005581596910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_25
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 809
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12cc4b0c0aa9cf10800000000000000
+      internalID: 2290548854200517146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_26
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 775
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a874d3c3bcd4bebc0800000000000000
+      internalID: -3752820329198827638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_27
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 718
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8155ad0e49379c2e0800000000000000
+      internalID: -2105024267554237160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_28
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 489
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd337eb71336c19b0800000000000000
+      internalID: -5108098813161688097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_29
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 496
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0579afb5b5a1b8f20800000000000000
+      internalID: 3425860921232889680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_30
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 425
+        width: 27
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8567998ccf889c5d0800000000000000
+      internalID: -3041749454033422760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_31
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 473
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfc3a84528320dc0800000000000000
+      internalID: -3674312613197262882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_32
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 473
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b61190dc837c8130800000000000000
+      internalID: 3570355653229745841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_33
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 467
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d6afd5457795800800000000000000
+      internalID: 601643229468323078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_34
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 446
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b068b901c670a70800000000000000
+      internalID: 8793115616048712550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_35
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 451
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62912438f89b7b090800000000000000
+      internalID: -8018736585476269786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_36
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 381
+        width: 28
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d59833cfef443580800000000000000
+      internalID: -8848359476685138477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_37
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 419
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b276f80cf80f9c40800000000000000
+      internalID: 5521141546754667189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_38
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 421
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f940eeb5e95bddc10800000000000000
+      internalID: 2080018294666822815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_39
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 425
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2af9323a913adf40800000000000000
+      internalID: 5753966012256614958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_40
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 361
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5cb11961e091110800000000000000
+      internalID: 1232031463149127108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_41
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 337
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f579db042afe4a0800000000000000
+      internalID: -6561847733113102459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_42
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 343
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cc8b7358ed73490800000000000000
+      internalID: -7766494368630256583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_43
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 316
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af2691e86b9510c0800000000000000
+      internalID: -4605604169152843869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_44
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 325
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ed43ebcc48cad20800000000000000
+      internalID: 3291151442600320521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_45
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 315
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d931f7f7f5486f6d0800000000000000
+      internalID: -2957030559626357859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_46
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2586589cd8f7316f0800000000000000
+      internalID: -715087668873697198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_47
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 312
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e530c2e67857c40800000000000000
+      internalID: 5509458626412240538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_48
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 159
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bb375a06118ec50800000000000000
+      internalID: 6694619952876600189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_49
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 133
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b0e76b77c8dbaf0800000000000000
+      internalID: -378992347838542984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_50
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 122
+        width: 88
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4011a17a832225a60800000000000000
+      internalID: 7661223542827651332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_51
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 124
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876fe3b6cfd6d4c10800000000000000
+      internalID: 2039407137167177336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_52
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 136
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363b15ada62764ac0800000000000000
+      internalID: -3871281026423475357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_53
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 111
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05145862cd74db7d0800000000000000
+      internalID: -2901083574092086960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_54
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 47
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a32e079d8c976da0800000000000000
+      internalID: -5951616250608213080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SfxOff_55
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 15
+        width: 33
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a38ca83e7d984d0800000000000000
+      internalID: -3131734693573543306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SfxOff_0: -6285646714604572279
+      SfxOff_1: 716640780840097171
+      SfxOff_10: -6581500442466179020
+      SfxOff_11: 8371078143739970992
+      SfxOff_12: -482853499413346361
+      SfxOff_13: -6564943745873268406
+      SfxOff_14: 2744131274326565107
+      SfxOff_15: 3136036789381270344
+      SfxOff_16: 4391771922330224327
+      SfxOff_17: -1787475827048722590
+      SfxOff_18: -1056934765668945946
+      SfxOff_19: 5600943240463041991
+      SfxOff_2: 208285126941316370
+      SfxOff_20: 453447452573309082
+      SfxOff_21: -4283976776669105994
+      SfxOff_22: -7823640216737641943
+      SfxOff_23: 7982163603531521774
+      SfxOff_24: 1391071005581596910
+      SfxOff_25: 2290548854200517146
+      SfxOff_26: -3752820329198827638
+      SfxOff_27: -2105024267554237160
+      SfxOff_28: -5108098813161688097
+      SfxOff_29: 3425860921232889680
+      SfxOff_3: 3160266079598366700
+      SfxOff_30: -3041749454033422760
+      SfxOff_31: -3674312613197262882
+      SfxOff_32: 3570355653229745841
+      SfxOff_33: 601643229468323078
+      SfxOff_34: 8793115616048712550
+      SfxOff_35: -8018736585476269786
+      SfxOff_36: -8848359476685138477
+      SfxOff_37: 5521141546754667189
+      SfxOff_38: 2080018294666822815
+      SfxOff_39: 5753966012256614958
+      SfxOff_4: 6577683147476949576
+      SfxOff_40: 1232031463149127108
+      SfxOff_41: -6561847733113102459
+      SfxOff_42: -7766494368630256583
+      SfxOff_43: -4605604169152843869
+      SfxOff_44: 3291151442600320521
+      SfxOff_45: -2957030559626357859
+      SfxOff_46: -715087668873697198
+      SfxOff_47: 5509458626412240538
+      SfxOff_48: 6694619952876600189
+      SfxOff_49: -378992347838542984
+      SfxOff_5: 8334624272439901122
+      SfxOff_50: 7661223542827651332
+      SfxOff_51: 2039407137167177336
+      SfxOff_52: -3871281026423475357
+      SfxOff_53: -2901083574092086960
+      SfxOff_54: -5951616250608213080
+      SfxOff_55: -3131734693573543306
+      SfxOff_6: -5843109830175045802
+      SfxOff_7: -6109877201884924946
+      SfxOff_8: -4297657591700198502
+      SfxOff_9: -6598393729646544761
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

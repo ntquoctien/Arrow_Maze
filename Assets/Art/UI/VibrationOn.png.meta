@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: f3a4a8e2bf436ab46a972452c93220e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7964921099017933271
+    second: VibrationOn_0
+  - first:
+      213: -3446832127996756781
+    second: VibrationOn_1
+  - first:
+      213: 7408699418894001854
+    second: VibrationOn_2
+  - first:
+      213: -6858345231260649865
+    second: VibrationOn_3
+  - first:
+      213: -7796825953095004274
+    second: VibrationOn_4
+  - first:
+      213: -9027293937199627203
+    second: VibrationOn_5
+  - first:
+      213: -8983628657988572123
+    second: VibrationOn_6
+  - first:
+      213: 2899105444330974699
+    second: VibrationOn_7
+  - first:
+      213: -4663924970408662714
+    second: VibrationOn_8
+  - first:
+      213: -2401185238729768990
+    second: VibrationOn_9
+  - first:
+      213: -4068727755892076140
+    second: VibrationOn_10
+  - first:
+      213: -9025322372313832720
+    second: VibrationOn_11
+  - first:
+      213: 239250945952629059
+    second: VibrationOn_12
+  - first:
+      213: 3120461847707295575
+    second: VibrationOn_13
+  - first:
+      213: -4993710871818205377
+    second: VibrationOn_14
+  - first:
+      213: -4466922618556658963
+    second: VibrationOn_15
+  - first:
+      213: -2314123242616906087
+    second: VibrationOn_16
+  - first:
+      213: 6596480684833273299
+    second: VibrationOn_17
+  - first:
+      213: 5759465360218624088
+    second: VibrationOn_18
+  - first:
+      213: 402398431216410697
+    second: VibrationOn_19
+  - first:
+      213: 9188182274332801629
+    second: VibrationOn_20
+  - first:
+      213: 7334636460941156777
+    second: VibrationOn_21
+  - first:
+      213: -688255553239429812
+    second: VibrationOn_22
+  - first:
+      213: -8309613286492127027
+    second: VibrationOn_23
+  - first:
+      213: 8991262302701985343
+    second: VibrationOn_24
+  - first:
+      213: -8070167214465228715
+    second: VibrationOn_25
+  - first:
+      213: -4419528826241899852
+    second: VibrationOn_26
+  - first:
+      213: -1360124505824359001
+    second: VibrationOn_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VibrationOn_0
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1189
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d15af22a85198e60800000000000000
+      internalID: 7964921099017933271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_1
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1223
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc795211746a20d0800000000000000
+      internalID: -3446832127996756781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1137
+        height: 1200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6e1d65edcf0d660800000000000000
+      internalID: 7408699418894001854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_3
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1132
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776f6b7695342d0a0800000000000000
+      internalID: -6858345231260649865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_4
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1132
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fc932ea1c1cc390800000000000000
+      internalID: -7796825953095004274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_5
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1143
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34cd262efb98b280800000000000000
+      internalID: -9027293937199627203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_6
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1118
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c6296355db35380800000000000000
+      internalID: -8983628657988572123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_7
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1116
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedafbf9a01bb3820800000000000000
+      internalID: 2899105444330974699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_8
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1115
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649a7bf23f8664fb0800000000000000
+      internalID: -4663924970408662714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_9
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1114
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efb9955fb64daed0800000000000000
+      internalID: -2401185238729768990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_10
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1062
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491d74eb9a9f887c0800000000000000
+      internalID: -4068727755892076140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_11
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 980
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f229dede1d9fb280800000000000000
+      internalID: -9025322372313832720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_12
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 939
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341ceadb77df15300800000000000000
+      internalID: 239250945952629059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_13
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 924
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f90cf748b1e4b20800000000000000
+      internalID: 3120461847707295575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_14
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 905
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37054e7b66c2bab0800000000000000
+      internalID: -4993710871818205377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_15
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 906
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deac5c19b8d4202c0800000000000000
+      internalID: -4466922618556658963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_16
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 851
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e185deb2592efd0800000000000000
+      internalID: -2314123242616906087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_17
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 875
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d57633bb386b8b50800000000000000
+      internalID: 6596480684833273299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_18
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 851
+        width: 68
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8509ffbea3bbdef40800000000000000
+      internalID: 5759465360218624088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_19
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 827
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94024debd3b959500800000000000000
+      internalID: 402398431216410697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_20
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 389
+        width: 214
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ab521f81bf28f70800000000000000
+      internalID: 9188182274332801629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_21
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 389
+        width: 207
+        height: 449
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1a60b200dd9c560800000000000000
+      internalID: 7334636460941156777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_22
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 835
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d497a8833d276f0800000000000000
+      internalID: -688255553239429812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_23
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 819
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc045cdfdb25eac80800000000000000
+      internalID: -8309613286492127027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_24
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 509
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e99e23d6167cc70800000000000000
+      internalID: 8991262302701985343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_25
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 272
+        width: 50
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550ebcf0da1010090800000000000000
+      internalID: -8070167214465228715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_26
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 163
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2a04db2fdaaa2c0800000000000000
+      internalID: -4419528826241899852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VibrationOn_27
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 49
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad090cd7fddf1de0800000000000000
+      internalID: -1360124505824359001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VibrationOn_0: 7964921099017933271
+      VibrationOn_1: -3446832127996756781
+      VibrationOn_10: -4068727755892076140
+      VibrationOn_11: -9025322372313832720
+      VibrationOn_12: 239250945952629059
+      VibrationOn_13: 3120461847707295575
+      VibrationOn_14: -4993710871818205377
+      VibrationOn_15: -4466922618556658963
+      VibrationOn_16: -2314123242616906087
+      VibrationOn_17: 6596480684833273299
+      VibrationOn_18: 5759465360218624088
+      VibrationOn_19: 402398431216410697
+      VibrationOn_2: 7408699418894001854
+      VibrationOn_20: 9188182274332801629
+      VibrationOn_21: 7334636460941156777
+      VibrationOn_22: -688255553239429812
+      VibrationOn_23: -8309613286492127027
+      VibrationOn_24: 8991262302701985343
+      VibrationOn_25: -8070167214465228715
+      VibrationOn_26: -4419528826241899852
+      VibrationOn_27: -1360124505824359001
+      VibrationOn_3: -6858345231260649865
+      VibrationOn_4: -7796825953095004274
+      VibrationOn_5: -9027293937199627203
+      VibrationOn_6: -8983628657988572123
+      VibrationOn_7: 2899105444330974699
+      VibrationOn_8: -4663924970408662714
+      VibrationOn_9: -2401185238729768990
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
