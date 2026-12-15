@@ -20,9 +20,9 @@ namespace ArrowMaze.Foundation
         [SerializeField] private Image loadingFill;
         [SerializeField] private RectTransform loadingHead;
         [SerializeField, Min(.1f), Tooltip("Fastest time the bar may take from 0 to 100%.")] private float fillSeconds = .8f;
+        [SerializeField, Min(0), Tooltip("Blue fill left showing behind the arrow at 0%, in canvas units.")] private float startTail = 44;
         private float shownProgress;
         [SerializeField] private LevelManager gameplay;
-        [SerializeField] private HomeSpiral homeSpiral;
         private static bool booted;
         private bool transitioning;
         [SerializeField] private Text actionLabel;
@@ -255,7 +255,8 @@ namespace ArrowMaze.Foundation
             if (!loadingFill || !loadingHead) return;
             // Inset by half the head, so the head stays on the track at both ends.
             float inset = loadingHead.rect.width / 2 / loadingFill.rectTransform.rect.width;
-            float edge = Mathf.Lerp(inset, 1 - inset, shownProgress);
+            float start = inset + startTail / loadingFill.rectTransform.rect.width;
+            float edge = Mathf.Lerp(start, 1 - inset, shownProgress);
             loadingFill.fillAmount = edge;
             loadingHead.anchorMin = new Vector2(edge, .5f);
             loadingHead.anchorMax = new Vector2(edge, .5f);
@@ -263,15 +264,8 @@ namespace ArrowMaze.Foundation
 
         public void Play()
         {
-            if (transitioning) return;
             if(Progress.IsCampaignComplete) Progress.RestartCampaign();
-            if (!homeSpiral)
-            {
-                Navigate("Gameplay");
-                return;
-            }
-            transitioning = true;
-            homeSpiral.Launch(() => SceneLoader.Load("Gameplay"));
+            Navigate("Gameplay");
         }
         public void GoHome() => Navigate("Home");
 
