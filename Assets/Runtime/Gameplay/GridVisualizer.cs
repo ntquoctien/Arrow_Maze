@@ -9,6 +9,12 @@ namespace ArrowMaze.Gameplay
     {
         [SerializeField] private Transform dotsRoot;
         [SerializeField] private bool showGrid=true;
+        [Header("Board card")]
+        [Tooltip("Sliced sprites resized to the board. The last one is the card, the others show around it as frame and shadow.")]
+        [SerializeField] private Transform cardRoot;
+        [SerializeField] private SpriteRenderer[] cards;
+        [SerializeField, Min(0f)] private float cardPadding=.7f;
+        [SerializeField, Min(0f)] private float frameWidth=.08f;
         [Header("Dot")]
         [SerializeField] private Sprite dotSprite;
         [SerializeField] private Material dotMaterial;
@@ -33,6 +39,9 @@ namespace ArrowMaze.Gameplay
             Clear();
             if(!dotsRoot||!dotSprite){Debug.LogError("Grid visualizer references missing",this);return;}
             size=dimensions;
+            for(int i=0;i<cards.Length;i++)
+                cards[i].size=size+Vector2.one*(cardPadding+(i<cards.Length-1 ? frameWidth*2 : 0));
+            if(cardRoot)cardRoot.localPosition=(Vector2)(size-Vector2Int.one)*.5f;
             for(int i=0;i<size.x*size.y;i++)
             {
                 if(i==dots.Count)

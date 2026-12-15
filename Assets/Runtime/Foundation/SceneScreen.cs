@@ -1,4 +1,5 @@
 using System.Collections;
+using DG.Tweening;
 using ArrowMaze.Levels;
 using ArrowMaze.Gameplay;
 using RippleGame.Scenes;
@@ -17,33 +18,39 @@ namespace ArrowMaze.Foundation
         [SerializeField] private Text status;
         [SerializeField] private Button navigationButton;
         [SerializeField] private Image loadingFill;
+        [SerializeField] private RectTransform loadingHead;
+        [SerializeField, Min(.1f), Tooltip("Fastest time the bar may take from 0 to 100%.")] private float fillSeconds = .8f;
+        private float shownProgress;
         [SerializeField] private LevelManager gameplay;
-        [SerializeField] private Button replayButton;
         private static bool booted;
         private bool transitioning;
+        [SerializeField] private Text actionLabel;
         [SerializeField] private Image[] hearts;
-        [SerializeField] private GameObject result;
-        [SerializeField] private Text heading, actionLabel, hint;
-        [SerializeField] private Button actionButton, resultHome;
+        [SerializeField] private Sprite heartFull, heartEmpty, heartBroken;
+        private int shownHearts;
+        [Header("Tutorial")]
+        [SerializeField] private GameObject hint;
         [SerializeField] private RectTransform marker;
+        [Header("Popups")]
+        [SerializeField] private GameObject settingsPopup;
+        [SerializeField] private GameObject revivePopup, losePopup, winPopup, campaignPopup;
+        [SerializeField] private Image reviveRing;
+        [SerializeField] private Text reviveSeconds, reviveLabel, campaignSubtitle;
 
         private void Awake()
         {
             if (navigationButton)
                 navigationButton.onClick.AddListener(screen == ScreenKind.Home ? Play : GoHome);
-            if (replayButton && gameplay)
-                replayButton.onClick.AddListener(gameplay.Replay);
-            if(actionButton) actionButton.onClick.AddListener(Continue);
-            if(resultHome) resultHome.onClick.AddListener(GoHome);
         }
 
         private void OnEnable()
         {
             if (!gameplay) return;
             gameplay.HeartsChanged += UpdateHearts;
-            gameplay.ArrowBlocked += OnBlocked;
             gameplay.ArrowFreed += OnFreed;
             gameplay.BoardReady += OnLoaded;
+            gameplay.ReviveOffered += OnReviveOffered;
+            gameplay.Revived += HidePopups;
             gameplay.LevelWon += OnWon;
             gameplay.LevelLost += OnLost;
         }
@@ -52,80 +59,131 @@ namespace ArrowMaze.Foundation
         {
             if (!gameplay) return;
             gameplay.HeartsChanged -= UpdateHearts;
-            gameplay.ArrowBlocked -= OnBlocked;
             gameplay.ArrowFreed -= OnFreed;
             gameplay.BoardReady -= OnLoaded;
+            gameplay.ReviveOffered -= OnReviveOffered;
+            gameplay.Revived -= HidePopups;
             gameplay.LevelWon -= OnWon;
             gameplay.LevelLost -= OnLost;
         }
 
+        private void ShowHearts(int count)
+        {
+            shownHearts = count;
+            for (int i = 0; i < hearts.Length; i++)
+            {
+                hearts[i].DOKill();
+                hearts[i].transform.localScale = Vector3.one;
+                hearts[i].sprite = i < count ? heartFull : heartEmpty;
+            }
+        }
+
         private void UpdateHearts(int count)
         {
-            for(int i=0;i<hearts.Length;i++)
-                hearts[i].color=i<count ? new Color32(255,48,66,255) : new Color32(111,123,148,105);
+            int before = shownHearts;
+            ShowHearts(count);
+            for (int i = Mathf.Min(before, count); i < Mathf.Max(before, count); i++)
+            {
+                var heart = hearts[i];
+                bool lost = count < before;
+                if (lost) heart.sprite = heartBroken;
+                DOTween.Sequence()
+                    .Append(heart.transform.DOPunchScale(Vector3.one * .35f, .35f, 6))
+                    .AppendCallback(() => { if (lost) heart.sprite = heartEmpty; })
+                    .SetTarget(heart).SetUpdate(true).SetLink(heart.gameObject);
+            }
         }
 
         private void OnLoaded(int index, LevelData data)
         {
-            result.SetActive(false);
-            status.text = "LEVEL  " + (index+1) + " / " + config.LevelCount;
-            UpdateHearts(gameplay.Hearts);
-            bool tutorial=index==0 && !gameplay.TutorialDone;
-            hint.gameObject.SetActive(tutorial);
-            marker.gameObject.SetActive(tutorial);
+            HidePopups();
+            status.text = "LEVEL " + (index + 1);
+            ShowHearts(gameplay.Hearts);
+            ShowTutorial(index == 0 && !gameplay.TutorialDone);
+        }
+
+        private void ShowTutorial(bool on)
+        {
+            hint.SetActive(on);
+            marker.gameObject.SetActive(on);
+        }
+
+        private void OnFreed(ArrowUnit unit) => ShowTutorial(false);
+
+        private void Update()
+        {
+            // Android Back closes Settings only. Revive and result popups need a real choice.
+            if (settingsPopup && settingsPopup.activeSelf && Input.GetKeyDown(KeyCode.Escape)) settingsPopup.SetActive(false);
+            if (gameplay && gameplay.State == GameplayState.ReviveOffer) ShowCountdown();
         }
 
         private void LateUpdate()
         {
-            if(!gameplay || !hint.gameObject.activeSelf)return;
-            bool visible=gameplay.TryHint(out var point);
+            if (!gameplay || !hint.activeSelf) return;
+            bool visible = gameplay.TryHint(out var point);
             marker.gameObject.SetActive(visible);
-            if(!visible)return;
-            marker.position=point;
-            marker.localScale=Vector3.one*(1+.065f*Mathf.Sin(Time.unscaledTime*5));
+            if (!visible) return;
+            marker.position = point;
+            marker.localScale = Vector3.one * (1 + .065f * Mathf.Sin(Time.unscaledTime * 5));
         }
 
-        private void OnBlocked(ArrowUnit unit)
+        private void ShowCountdown()
         {
-            if(gameplay.Hearts<=0) return;
-            var heart=hearts[gameplay.Hearts-1];
-            heart.CrossFadeAlpha(.5f,0,true);
-            heart.CrossFadeAlpha(1,.25f,true);
+            float left = gameplay.ReviveSecondsLeft;
+            reviveRing.fillAmount = left / gameplay.ReviveSeconds;
+            reviveSeconds.text = Mathf.CeilToInt(left).ToString();
         }
 
-        private void OnFreed(ArrowUnit unit)
+        private void OnReviveOffered()
         {
-            hint.gameObject.SetActive(false);
-            marker.gameObject.SetActive(false);
+            int count = gameplay.ReviveHearts;
+            reviveLabel.text = "REVIVE +" + count + (count == 1 ? " HEART" : " HEARTS");
+            ShowCountdown();
+            ShowPopup(revivePopup);
         }
 
         private void OnWon()
         {
-            bool last=levelService.IsCampaignComplete;
-            ShowResult(last ? "CAMPAIGN COMPLETE" : "LEVEL COMPLETE", last ? "PLAY AGAIN" : "NEXT LEVEL");
+            bool last = levelService.IsCampaignComplete;
+            if (last) campaignSubtitle.text = "ALL " + config.LevelCount + " LEVELS CLEARED";
+            ShowPopup(last ? campaignPopup : winPopup);
         }
 
-        private void OnLost() => ShowResult("OUT OF HEARTS","REPLAY");
+        private void OnLost() => ShowPopup(losePopup);
 
-        private void ShowResult(string title,string label)
+        private void HidePopups() => ShowPopup(null);
+
+        // One popup at a time. Settings closes too, so it can never cover a result.
+        private void ShowPopup(GameObject popup)
         {
-            heading.text=title;
-            actionLabel.text=label;
-            result.SetActive(true);
+            settingsPopup.SetActive(false);
+            foreach (var other in new[] { revivePopup, losePopup, winPopup, campaignPopup }) other.SetActive(other == popup);
         }
 
-        private void Continue()
+        // Called by the buttons in Gameplay.unity.
+        public void Restart()
         {
-            if(transitioning || !result.activeSelf)return;
-            if(gameplay.State==GameplayState.Lost) gameplay.Replay();
-            else if(levelService.IsCampaignComplete)
+            if (!transitioning) gameplay.Replay();
+        }
+
+        public void Revive()
+        {
+            if (!transitioning) gameplay.Revive();
+        }
+
+        public void Continue()
+        {
+            // Loading the next board leaves Won at once, so a double click cannot skip a level.
+            if (transitioning || gameplay.State != GameplayState.Won) return;
+            if (levelService.IsCampaignComplete)
             {
                 // Clear first: loading level 1 writes its new board save.
                 Progress.RestartCampaign();
                 levelService.LoadLevel(0);
             }
-            else if(levelService.IsLevelComplete) levelService.NextLevel();
+            else levelService.NextLevel();
         }
+
         private IEnumerator Start()
         {
             if (!status || !config || config.LevelCount == 0)
@@ -145,22 +203,61 @@ namespace ArrowMaze.Foundation
             {
                 Application.targetFrameRate = 60; // Android defaults to 30
                 booted = true;
-                yield return SceneLoader.LoadRoutine("Home", onProgress: p =>
-                {
-                    status.text = "Loading  " + Mathf.RoundToInt(p * 100) + "%";
-                    if (loadingFill) loadingFill.fillAmount = p;
-                });
+                yield return LoadHome();
             }
             else if (screen == ScreenKind.Home)
             {
-                status.text = Progress.IsCampaignComplete ? "CAMPAIGN COMPLETE" : "LEVEL  " + (index + 1) + " / " + config.LevelCount;
+                bool complete = Progress.IsCampaignComplete;
+                status.text = complete ? "PLAY AGAIN" : "LEVEL " + (index + 1);
                 var level = config.GetLevelByIndex(index).levelDefinition;
-                bool started = !Progress.IsCampaignComplete && level && Progress.LoadBoard(level) is { HasMoves: true };
-                if (actionLabel) actionLabel.text = started ? "CONTINUE" : "PLAY";
+                bool started = !complete && level && Progress.LoadBoard(level) is { HasMoves: true };
+                if (actionLabel) actionLabel.text = complete ? "CAMPAIGN COMPLETE" : started ? "CONTINUE" : "PLAY";
             }
             // The board is built here, once every listener subscribed in OnEnable.
             else if (!levelService || !levelService.LoadLevel(Progress.IsCampaignComplete ? 0 : index) || gameplay.State == GameplayState.Loading)
                 status.text = "Unable to load level";
+        }
+
+        private IEnumerator LoadHome()
+        {
+            float actual = 0;
+            ShowProgress(0);
+            var routine = SceneLoader.LoadRoutine("Home", onProgress: p => actual = p);
+            while (routine.MoveNext())
+            {
+                // The routine yields the operation once Home is ready. Hold activation until the bar catches up.
+                if (routine.Current is AsyncOperation ready)
+                {
+                    ready.allowSceneActivation = false;
+                    while (shownProgress < 1)
+                    {
+                        ShowProgress(1);
+                        yield return null;
+                    }
+                    ready.allowSceneActivation = true;
+                    yield return ready;
+                }
+                else
+                {
+                    ShowProgress(actual);
+                    yield return null;
+                }
+            }
+        }
+
+        private void ShowProgress(float actual)
+        {
+            // Capped so a startup hitch cannot jump the bar.
+            float step = Mathf.Min(Time.unscaledDeltaTime, 1 / 30f) / fillSeconds;
+            shownProgress = Mathf.MoveTowards(shownProgress, Mathf.Max(shownProgress, actual), step);
+            status.text = "LOADING  " + Mathf.FloorToInt(shownProgress * 100) + "%";
+            if (!loadingFill || !loadingHead) return;
+            // Inset by half the head, so the head stays on the track at both ends.
+            float inset = loadingHead.rect.width / 2 / loadingFill.rectTransform.rect.width;
+            float edge = Mathf.Lerp(inset, 1 - inset, shownProgress);
+            loadingFill.fillAmount = edge;
+            loadingHead.anchorMin = new Vector2(edge, .5f);
+            loadingHead.anchorMax = new Vector2(edge, .5f);
         }
 
         public void Play()

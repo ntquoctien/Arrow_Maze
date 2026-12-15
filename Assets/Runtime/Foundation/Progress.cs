@@ -4,28 +4,36 @@ using ArrowMaze.Levels;
 using UnityEngine;
 namespace ArrowMaze.Foundation
 {
-    public enum BoardStatus { Playing, Lost }
+    public enum BoardStatus { Playing, Lost, ReviveOffer }
 
     [Serializable]
     public sealed class BoardSave
     {
-        public const int CurrentVersion = 1;
+        public const int CurrentVersion = 2;
+        public const int MaxHearts = 3;
         public int version, hash, hearts;
         public string levelId;
         public BoardStatus status;
         public bool tutorialDone;
+        public int reviveUsedCount;
+        public long reviveDeadlineUtc; // unix milliseconds, set only while status is ReviveOffer
         // Indices into LevelData.arrows, valid only while hash matches the level.
+        // A penalized arrow that is not removed is waiting for its path to clear, oldest first.
         public List<int> removed = new(), penalized = new();
         public bool HasMoves => removed.Count + penalized.Count > 0;
 
         public static BoardSave New(LevelData level) =>
-            new() { version = CurrentVersion, levelId = level.id, hash = level.ContentHash(), hearts = 3 };
+            new() { version = CurrentVersion, levelId = level.id, hash = level.ContentHash(), hearts = MaxHearts };
+
+        // Version 1 has no revive fields, and their defaults mean "not used yet".
+        public void Upgrade() { if (version == 1) version = CurrentVersion; }
 
         public bool Fits(LevelData level)
         {
             int count = level.arrows.Count;
             return version == CurrentVersion && levelId == level.id && hash == level.ContentHash()
-                && hearts is >= 0 and <= 3 && (status == BoardStatus.Lost) == (hearts == 0)
+                && hearts is >= 0 and <= MaxHearts && (status == BoardStatus.Playing) == (hearts > 0)
+                && status is >= BoardStatus.Playing and <= BoardStatus.ReviveOffer && reviveUsedCount >= 0
                 && removed.Count < count && removed.TrueForAll(i => i >= 0 && i < count)
                 && penalized.TrueForAll(i => i >= 0 && i < count);
         }
@@ -77,6 +85,7 @@ namespace ArrowMaze.Foundation
             try
             {
                 var board = JsonUtility.FromJson<BoardSave>(PlayerPrefs.GetString(BoardKey, ""));
+                board?.Upgrade();
                 return board != null && board.Fits(level) ? board : null;
             }
             catch (ArgumentException) { return null; }

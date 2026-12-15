@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using DG.Tweening;
 using UnityEngine;
 using ArrowMaze.Levels;
 
@@ -9,9 +10,15 @@ namespace ArrowMaze.Gameplay
     public sealed class ArrowUnit : MonoBehaviour
     {
         [SerializeField] private LineRenderer body;
-        [SerializeField] private LineRenderer head;
+        [SerializeField] private SpriteRenderer head;
+        [SerializeField] private SpriteRenderer burst;
+        [SerializeField] private ArrowPaletteSO palette;
         [SerializeField] private float speed=8f;
-        [SerializeField] private float bodyWidth=.19f;
+        [SerializeField] private float bodyWidth=.26f;
+        [SerializeField, Min(0)] private float burstDuration=.3f;
+        [SerializeField, Min(0)] private float colorRestoreDuration=.2f;
+        [Tooltip("Distance from the end of the line to the visible tip, in cells.")]
+        [SerializeField] private float tipOffset=.45f;
         private readonly List<Vector2Int> cells=new();
         private readonly List<Vector3> track=new();
         private readonly List<float> distances=new();
@@ -19,7 +26,10 @@ namespace ArrowMaze.Gameplay
         private GridSystem grid;
         private float pathLength, travel;
         private Vector2Int direction;
+        private Color baseColor, currentColor;
         private const float TailLag=.25f; // cells the tail clears before its dot shows
+        private const float CornerRadius=.3f;
+        private const int CornerSteps=8; // even, so the middle step is the cell center
         public bool IsMoving { get; private set; }
         public int Index { get; private set; } // position in LevelData.arrows
         public bool WasBlocked { get; private set; }
@@ -27,25 +37,50 @@ namespace ArrowMaze.Gameplay
         public Vector2Int Direction => direction;
         public event Action<ArrowUnit,bool> MotionFinished;
         public event Action<Vector2Int,Vector2Int> TailLeftCell;
+        public event Action<bool> Hit; // at the moment of contact, true when it costs a heart
 
         public bool Initialize(ArrowDefinition definition, GridSystem board, int index, bool wasBlocked)
         {
             Index=index;WasBlocked=wasBlocked;
-            if(!body||!head||definition==null||definition.occupiedPositions==null||definition.occupiedPositions.Count<2)return false;
+            if(!body||!head||!burst||!palette||palette.arrowColors.Length==0||definition==null||definition.occupiedPositions==null||definition.occupiedPositions.Count<2)return false;
             cells.Clear(); cells.AddRange(definition.occupiedPositions);
             for (int i = 1; i < cells.Count; i++)
                 if ((cells[i] - cells[i - 1]).sqrMagnitude != 1) return false;
             direction=cells[0]-cells[1]; grid=board;
             if(Mathf.Abs(direction.x)+Mathf.Abs(direction.y)!=1 || !grid.Register(cells,this))return false;
-            Color.RGBToHSV(definition.arrowColor, out float hue, out float saturation, out float brightness);
-            if (hue > .55f && hue < .75f) saturation = Mathf.Min(saturation, .6f);
-            var visibleColor=Color.HSVToRGB(hue,saturation,Mathf.Max(brightness,.8f));
-            visibleColor.a=definition.arrowColor.a;
-            body.startColor=body.endColor=visibleColor;
-            head.startColor=head.endColor=visibleColor;
-            body.startWidth=body.endWidth=bodyWidth;head.startWidth=head.endWidth=bodyWidth;
+            // Index comes from LevelData, so a restored board keeps its colors.
+            baseColor=palette.arrowColors[index%palette.arrowColors.Length];
+            SetColor(wasBlocked ? palette.blockedColor : baseColor);
+            burst.gameObject.SetActive(false);
+            body.startWidth=body.endWidth=bodyWidth;
             BuildTrack(); Render(0);return true;
         }
+
+        private void SetColor(Color color)
+        {
+            currentColor=color;
+            body.startColor=body.endColor=head.color=color;
+        }
+
+        // The arrow turns red where it hits and stays red until its path is clear. The blocking arrow keeps its color.
+        private void ShowHit()
+        {
+            SetColor(palette.blockedColor);
+            var mark=burst.transform;
+            mark.DOKill();
+            mark.localPosition=head.transform.localPosition+new Vector3(direction.x,direction.y)*tipOffset;
+            mark.localScale=Vector3.one*.5f;
+            burst.color=Color.white;
+            burst.gameObject.SetActive(true);
+            DOTween.Sequence()
+                .Append(mark.DOScale(1,burstDuration).SetEase(Ease.OutQuad))
+                .Join(DOVirtual.Float(1,0,burstDuration,a=>burst.color=new Color(1,1,1,a)).SetEase(Ease.InQuad))
+                .OnComplete(()=>burst.gameObject.SetActive(false))
+                .SetTarget(mark).SetLink(gameObject);
+        }
+
+        private void RestoreColor() =>
+            DOVirtual.Color(currentColor,baseColor,colorRestoreDuration,SetColor).SetTarget(this).SetLink(gameObject);
 
         private void BuildTrack()
         {
@@ -57,9 +92,9 @@ namespace ArrowMaze.Gameplay
             {
                 var prev=vertices[i-1];var corner=vertices[i];var next=vertices[i+1];
                 if(Vector3.Cross(corner-prev,next-corner).sqrMagnitude<.001f){Add(corner);cellArcs.Add(distances[distances.Count-1]);continue;}
-                var a=corner-(corner-prev).normalized*.2f;var b=corner+(next-corner).normalized*.2f;
+                var a=corner-(corner-prev).normalized*CornerRadius;var b=corner+(next-corner).normalized*CornerRadius;
                 Add(a);
-                for(int j=1;j<=4;j++){float t=j/4f;Add((1-t)*(1-t)*a+2*(1-t)*t*corner+t*t*b);if(j==2)cellArcs.Add(distances[distances.Count-1]);}
+                for(int j=1;j<=CornerSteps;j++){float t=j/(float)CornerSteps;Add((1-t)*(1-t)*a+2*(1-t)*t*corner+t*t*b);if(j==CornerSteps/2)cellArcs.Add(distances[distances.Count-1]);}
             }
             Add(vertices[vertices.Count-1]);
             pathLength=distances[distances.Count-1];cellArcs.Add(pathLength);
@@ -86,8 +121,8 @@ namespace ArrowMaze.Gameplay
             points.Add(Sample(end));body.positionCount=points.Count;body.SetPositions(points.ToArray());
             var tip=Sample(end);var forward=(tip-Sample(Mathf.Max(0,end-.12f))).normalized;
             if(forward.sqrMagnitude<.001f)forward=new Vector3(direction.x,direction.y);
-            var side=new Vector3(-forward.y,forward.x,0);
-            head.positionCount=3;head.SetPositions(new[]{tip-forward*.34f+side*.26f,tip,tip-forward*.34f-side*.26f});
+            head.transform.localPosition=tip;
+            head.transform.localRotation=Quaternion.Euler(0,0,Mathf.Atan2(forward.y,forward.x)*Mathf.Rad2Deg);
         }
 
         public bool TryMove()
@@ -95,13 +130,14 @@ namespace ArrowMaze.Gameplay
             if(IsMoving||grid==null)return false;
             bool clear=grid.Scan(cells[0],direction,out _,out int free);
             bool firstBlocked=!clear&&!WasBlocked;
+            if(clear&&WasBlocked)RestoreColor();
             if(!clear)WasBlocked=true;
             IsMoving=true;
             if(clear)grid.Remove(cells,this);
-            StartCoroutine(Animate(clear,free));
+            StartCoroutine(Animate(clear,free,firstBlocked));
             return firstBlocked;
         }
-        private IEnumerator Animate(bool clear,int free)
+        private IEnumerator Animate(bool clear,int free,bool costsHeart)
         {
             if(clear)
             {
@@ -120,6 +156,7 @@ namespace ArrowMaze.Gameplay
                 float target=Mathf.Max(.12f,free+.42f);
                 float t=0;float duration=Mathf.Clamp(target/speed,.08f,.24f);
                 while(t<duration){t+=Time.deltaTime;Render(target*Mathf.Clamp01(t/duration));yield return null;}
+                ShowHit();Hit?.Invoke(costsHeart);
                 t=0;duration*=1.4f;
                 while(t<duration){t+=Time.deltaTime;Render(target*(1-Mathf.Clamp01(t/duration)));yield return null;}
                 Render(0);

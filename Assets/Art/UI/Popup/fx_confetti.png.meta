@@ -1,0 +1,625 @@
+fileFormatVersion: 2
+guid: f20692126649f6a4a8fb632e953cccdf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 459922991497500972
+    second: fx_confetti_0
+  - first:
+      213: 4507639480486802708
+    second: fx_confetti_1
+  - first:
+      213: 5846004274938300062
+    second: fx_confetti_2
+  - first:
+      213: 6274669966708321202
+    second: fx_confetti_3
+  - first:
+      213: 7956883832089834822
+    second: fx_confetti_4
+  - first:
+      213: 1349216290440593225
+    second: fx_confetti_5
+  - first:
+      213: 647996269220741187
+    second: fx_confetti_6
+  - first:
+      213: -1152292045060699659
+    second: fx_confetti_7
+  - first:
+      213: 8781272499909662181
+    second: fx_confetti_8
+  - first:
+      213: 4206352365039536158
+    second: fx_confetti_9
+  - first:
+      213: -1284689431359034928
+    second: fx_confetti_10
+  - first:
+      213: -5543843819963193260
+    second: fx_confetti_11
+  - first:
+      213: 1703086920912244826
+    second: fx_confetti_12
+  - first:
+      213: 5671092956181647203
+    second: fx_confetti_13
+  - first:
+      213: 5956630661360961867
+    second: fx_confetti_14
+  - first:
+      213: 8109711325604076639
+    second: fx_confetti_15
+  - first:
+      213: 4482316567980109798
+    second: fx_confetti_all
+  - first:
+      213: 2414129910454533715
+    second: fx_confetti_00
+  - first:
+      213: -1919523021551811717
+    second: fx_confetti_01
+  - first:
+      213: 8355045293658094157
+    second: fx_confetti_02
+  - first:
+      213: 8566017907803175690
+    second: fx_confetti_03
+  - first:
+      213: -1585061328122049073
+    second: fx_confetti_04
+  - first:
+      213: 7866509999313326465
+    second: fx_confetti_05
+  - first:
+      213: 6662046196325903393
+    second: fx_confetti_06
+  - first:
+      213: -9043930887485406071
+    second: fx_confetti_07
+  - first:
+      213: 2719188143352544887
+    second: fx_confetti_08
+  - first:
+      213: -3927080233783794128
+    second: fx_confetti_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_confetti_all
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1028
+        height: 356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef6d459b23643e30800000000000000
+      internalID: 4482316567980109798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_00
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35eb94aec56b08120800000000000000
+      internalID: 2414129910454533715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_01
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 36
+        width: 105
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7348326bfb7c55e0800000000000000
+      internalID: -1919523021551811717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_02
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 174
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a3aca7d6513f370800000000000000
+      internalID: 8355045293658094157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_03
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 77
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b3e3607eb90e670800000000000000
+      internalID: 8566017907803175690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_04
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 158
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd831ebe1bb00ae0800000000000000
+      internalID: -1585061328122049073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_05
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 243
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18111237a257b2d60800000000000000
+      internalID: 7866509999313326465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_06
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 183
+        width: 102
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c6f31f7b7547c50800000000000000
+      internalID: 6662046196325903393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_07
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 269
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984cf3e46c08d7280800000000000000
+      internalID: -9043930887485406071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_08
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 217
+        width: 113
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e7bf1a53f7cb520800000000000000
+      internalID: 2719188143352544887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_09
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 207
+        width: 49
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036ebdc75553089c0800000000000000
+      internalID: -3927080233783794128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_10
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 137
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9652dc4cddb2ee0800000000000000
+      internalID: -1284689431359034928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_11
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 220
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45869d41b6f4013b0800000000000000
+      internalID: -5543843819963193260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_12
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 88
+        width: 103
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50969ef78492a710800000000000000
+      internalID: 1703086920912244826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_13
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 19
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f4d653ff4c3be40800000000000000
+      internalID: 5671092956181647203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_14
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 94
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49ce94e6043aa250800000000000000
+      internalID: 5956630661360961867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_confetti_15
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 1
+        width: 46
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cd799cb7b7b8070800000000000000
+      internalID: 8109711325604076639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_confetti_0: 459922991497500972
+      fx_confetti_00: 2414129910454533715
+      fx_confetti_01: -1919523021551811717
+      fx_confetti_02: 8355045293658094157
+      fx_confetti_03: 8566017907803175690
+      fx_confetti_04: -1585061328122049073
+      fx_confetti_05: 7866509999313326465
+      fx_confetti_06: 6662046196325903393
+      fx_confetti_07: -9043930887485406071
+      fx_confetti_08: 2719188143352544887
+      fx_confetti_09: -3927080233783794128
+      fx_confetti_1: 4507639480486802708
+      fx_confetti_10: -1284689431359034928
+      fx_confetti_11: -5543843819963193260
+      fx_confetti_12: 1703086920912244826
+      fx_confetti_13: 5671092956181647203
+      fx_confetti_14: 5956630661360961867
+      fx_confetti_15: 8109711325604076639
+      fx_confetti_2: 5846004274938300062
+      fx_confetti_3: 6274669966708321202
+      fx_confetti_4: 7956883832089834822
+      fx_confetti_5: 1349216290440593225
+      fx_confetti_6: 647996269220741187
+      fx_confetti_7: -1152292045060699659
+      fx_confetti_8: 8781272499909662181
+      fx_confetti_9: 4206352365039536158
+      fx_confetti_all: 4482316567980109798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
