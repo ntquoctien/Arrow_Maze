@@ -22,6 +22,7 @@ namespace ArrowMaze.Foundation
         [SerializeField, Min(.1f), Tooltip("Fastest time the bar may take from 0 to 100%.")] private float fillSeconds = .8f;
         private float shownProgress;
         [SerializeField] private LevelManager gameplay;
+        [SerializeField] private HomeSpiral homeSpiral;
         private static bool booted;
         private bool transitioning;
         [SerializeField] private Text actionLabel;
@@ -262,8 +263,15 @@ namespace ArrowMaze.Foundation
 
         public void Play()
         {
+            if (transitioning) return;
             if(Progress.IsCampaignComplete) Progress.RestartCampaign();
-            Navigate("Gameplay");
+            if (!homeSpiral)
+            {
+                Navigate("Gameplay");
+                return;
+            }
+            transitioning = true;
+            homeSpiral.Launch(() => SceneLoader.Load("Gameplay"));
         }
         public void GoHome() => Navigate("Home");
 
