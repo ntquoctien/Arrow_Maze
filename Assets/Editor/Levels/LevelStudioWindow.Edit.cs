@@ -189,6 +189,7 @@ namespace ArrowMaze.Levels.Editor
             }
             using (new EditorGUI.DisabledScope(simulation != null || moving || draft.Count > 0))
             {
+                DrawManualShape();
                 DrawIdAndGrid();
                 DrawBoardTools();
             }
@@ -216,6 +217,7 @@ namespace ArrowMaze.Levels.Editor
         {
             var id = EditorGUILayout.DelayedTextField(new GUIContent("Tên (ID)", "Mỗi level trong campaign cần một ID riêng"), level.id);
             var old = level.gridDimensions;
+            using var fixedShape = new EditorGUI.DisabledScope(level.editorShape != ShapePreset.Rectangle);
             int width = EditorGUILayout.DelayedIntField(new GUIContent("Chiều rộng lưới", $"Từ 1 đến {LevelGenerationSettings.MaxWidth}"), old.x);
             int height = EditorGUILayout.DelayedIntField(new GUIContent("Chiều cao lưới", $"Từ 1 đến {LevelGenerationSettings.MaxHeight}"), old.y);
             // Unity commits half-typed text right after focus is lost. Ignore it when another level has been opened meanwhile.
@@ -374,6 +376,7 @@ namespace ArrowMaze.Levels.Editor
         {
             var size = data.gridDimensions;
             EditorGUI.DrawRect(rect, new Color(0.94f, 0.96f, 0.99f));
+            if (data.UsesShape()) PaintMask(rect, data, cell);
             var old = Handles.color;
             Handles.color = new Color(0.75f, 0.81f, 0.88f);
             for (int x = 1; x < size.x; x++)
@@ -472,7 +475,7 @@ namespace ArrowMaze.Levels.Editor
                 else if (e.button == 0)
                 {
                     SelectOnly(owner);
-                    if (owner < 0 && tool == EditTool.Draw) draft.Add(p);
+                    if (owner < 0 && tool == EditTool.Draw && level.editorShape.Active(p)) draft.Add(p);
                 }
             }
             else if (draft.Count > 0 && e.button == 0)
@@ -485,7 +488,7 @@ namespace ArrowMaze.Levels.Editor
                 while (draft[^1] != p)
                 {
                     var next = draft[^1] + delta;
-                    if (draft.Contains(next) || level.arrows.Exists(a => a.occupiedPositions.Contains(next))) break;
+                    if (!level.editorShape.Active(next) || draft.Contains(next) || level.arrows.Exists(a => a.occupiedPositions.Contains(next))) break;
                     draft.Add(next);
                 }
             }

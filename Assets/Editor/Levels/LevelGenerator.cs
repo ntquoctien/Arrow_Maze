@@ -19,6 +19,7 @@ namespace ArrowMaze.Levels.Editor
                 ? random.Next(settings.ArrowCount, settings.ArrowCountMax + 1) : settings.ArrowCount;
             var board = new Board(settings, random, arrowCount);
             if (!board.PlaceArrows(shouldStop) || !board.ExtendTails(shouldStop)) return null;
+            if (settings.Full && !board.PackRemainder(shouldStop)) return null;
             return board.Paths.ConvertAll(path => path.ConvertAll(c => new Vector2Int(c % settings.Width, c / settings.Width)));
         }
 
@@ -51,8 +52,8 @@ namespace ArrowMaze.Levels.Editor
                 maxLength = s.MaxArrowLength;
                 candidates = s.CandidatesPerArrow;
                 int total = width * height, allowedCells = s.CountAllowedCells();
-                stageACells = Budget(profile.StageADensity, allowedCells);
-                finalCells = Budget(profile.TargetDensity, allowedCells);
+                stageACells = s.Full ? Math.Max(2 * arrowCount, Budget(.45, allowedCells)) : Budget(profile.StageADensity, allowedCells);
+                finalCells = s.Full ? allowedCells : Budget(profile.TargetDensity, allowedCells);
                 allowed = new bool[total];
                 occupancy = new int[total];
                 neighbors = new List<int>[total];
@@ -76,6 +77,67 @@ namespace ArrowMaze.Levels.Editor
             }
 
             private bool IsOpen(int cell) => allowed[cell] && occupancy[cell] < 0;
+
+            // One bounded repack if safe extension stalls. Each pair of rows in the
+            // presets has identical runs. Split runs into N strips without losing cells.
+            public bool PackRemainder(Func<bool> shouldStop)
+            {
+                if (filled == finalCells && Paths.Count == arrowCount) return true;
+                bool transpose = random.Next(2) == 0;
+                int w = transpose ? height : width, h = transpose ? width : height;
+                bool flip = random.Next(2) == 0;
+                int Cell(int x, int y)
+                {
+                    if (flip) x = w - 1 - x;
+                    return transpose ? x * width + y : y * width + x;
+                }
+                var strips = new List<(int x, int y, int length, int rows)>();
+                for (int y = 0; y < h; y += 2)
+                {
+                    int rows = Math.Min(2, h - y);
+                    for (int x = 0; x < w;)
+                    {
+                        if (!allowed[Cell(x, y)]) { x++; continue; }
+                        int start = x;
+                        while (x < w && allowed[Cell(x, y)]) x++;
+                        strips.Add((start, y, x - start, rows));
+                    }
+                }
+                if (strips.Count > arrowCount) return true;
+                while (strips.Count < arrowCount)
+                {
+                    if (shouldStop?.Invoke() == true) return false;
+                    var options = strips.FindAll(s => s.length * s.rows >= 4);
+                    if (options.Count == 0) return true;
+                    var s = options[random.Next(options.Count)];
+                    int min = 3 - s.rows;
+                    int cut = random.Next(min, s.length - min + 1);
+                    strips.Remove(s);
+                    strips.Add((s.x, s.y, cut, s.rows));
+                    strips.Add((s.x + cut, s.y, s.length - cut, s.rows));
+                }
+                var packed = new List<List<int>>();
+                foreach (var s in strips)
+                {
+                    if (s.length * s.rows > maxLength) return true;
+                    var path = new List<int>();
+                    // Row snake exits left, column snake exits up. Flips apply to the whole board.
+                    if (s.rows == 2 && (s.length == 1 || random.NextDouble() < (challenge ? .85 : profile.TurnProbability)))
+                        for (int i = 0; i < s.length; i++)
+                        {
+                            path.Add(Cell(s.x + i, s.y + 1 - i % 2));
+                            path.Add(Cell(s.x + i, s.y + i % 2));
+                        }
+                    else
+                        for (int j = 0; j < s.rows; j++)
+                            for (int i = 0; i < s.length; i++)
+                                path.Add(Cell(s.x + (j == 0 ? i : s.length - 1 - i), s.y + j));
+                    packed.Add(path);
+                }
+                Paths.Clear();
+                Paths.AddRange(packed);
+                return true;
+            }
 
             // Cells from the head to the board edge. step is head minus second cell.
             private IEnumerable<int> Ray(int head, int step)

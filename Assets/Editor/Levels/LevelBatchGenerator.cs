@@ -25,6 +25,7 @@ namespace ArrowMaze.Levels.Editor
         public BatchStopReason StopReason;
         public string Error; // only for InvalidSettings
         public int RequestedCount, AttemptCount;
+        public int CoverageMismatchCount, BestOccupied;
         public int IncompleteCount, InvalidGeometryCount, UnsolvableCount, DensityMismatchCount, DifficultyMismatchCount, DuplicateCount;
         public TimeSpan ElapsedTime;
         public readonly List<GeneratedLevel> AcceptedLevels = new();
@@ -64,7 +65,7 @@ namespace ArrowMaze.Levels.Editor
                     var paths = LevelGenerator.Generate(settings, seed, out int arrowCount, TimeIsUp);
                     if (paths == null) { result.StopReason = BatchStopReason.TimeLimit; break; }
                     result.AttemptCount++;
-                    if (paths.Count < arrowCount) { result.IncompleteCount++; continue; }
+                    if (paths.Count != arrowCount) { result.IncompleteCount++; continue; }
 
                     // One scratch object, replaced only after it is accepted.
                     if (!data)
@@ -72,14 +73,21 @@ namespace ArrowMaze.Levels.Editor
                         data = ScriptableObject.CreateInstance<LevelData>();
                         data.hideFlags = HideFlags.HideAndDontSave;
                         data.gridDimensions = new Vector2Int(settings.Width, settings.Height);
+                        data.editorShape = settings.Shape;
+                        data.editorFullShape = settings.Full;
                     }
                     data.id = $"Generated_{settings.Tier}_{settings.Width}x{settings.Height}_{seed}";
+                    if (settings.Full) data.id += "_" + settings.Shape;
                     data.arrows = paths.ConvertAll(p => new ArrowDefinition { occupiedPositions = p });
                     var analysis = LevelAnalyzer.Analyze(data);
                     double density = analysis.OccupiedCellCount / (double)allowedCells;
+                    if (analysis.IsGeometryValid) result.BestOccupied = Math.Max(result.BestOccupied, analysis.OccupiedCellCount);
                     if (!analysis.IsGeometryValid) result.InvalidGeometryCount++;
                     else if (!analysis.IsSolvable) result.UnsolvableCount++;
-                    else if (density < settings.Profile.MinDensity || density > settings.Profile.MaxDensity) result.DensityMismatchCount++;
+                    else if (settings.Full && (analysis.OccupiedCellCount != allowedCells ||
+                        paths.Exists(path => path.Exists(p => !settings.Shape.Active(p) || settings.IsCellAllowed?.Invoke(p) == false))))
+                        result.CoverageMismatchCount++;
+                    else if (!settings.Full && (density < settings.Profile.MinDensity || density > settings.Profile.MaxDensity)) result.DensityMismatchCount++;
                     else if (analysis.DifficultyTier != settings.Tier) result.DifficultyMismatchCount++;
                     else if (!keys.TryAdd(LevelDuplicates.CanonicalKey(data), data.id)) result.DuplicateCount++;
                     else

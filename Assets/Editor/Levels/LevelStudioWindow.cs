@@ -267,6 +267,7 @@ namespace ArrowMaze.Levels.Editor
             Row("Độ khó", TierName(a));
             Row("Điểm độ khó", a.DifficultyScore is { } score ? $"{score:F2} / 100" : "-", "Điểm càng cao level càng khó");
             Row("Trạng thái", StatusOf(a));
+            if (data.UsesShape()) ShapeStatus(data);
             showDetails = EditorGUILayout.Foldout(showDetails, "Chi tiết phân tích", true);
             if (!showDetails) return;
             foreach (var error in a.ValidationErrors.Take(8)) EditorGUILayout.HelpBox(error, MessageType.Error);

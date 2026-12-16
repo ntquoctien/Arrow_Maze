@@ -83,6 +83,7 @@ namespace ArrowMaze.Levels.Editor
 
         private void Edge(string label, Vector2Int side)
         {
+            using var fixedShape = new EditorGUI.DisabledScope(level.editorShape != ShapePreset.Rectangle);
             int length = side.x == 0 ? level.gridDimensions.y : level.gridDimensions.x;
             int limit = side.x == 0 ? LevelGenerationSettings.MaxHeight : LevelGenerationSettings.MaxWidth;
             GUILayout.Label(label, GUILayout.Width(54));
@@ -124,7 +125,7 @@ namespace ArrowMaze.Levels.Editor
                 if (!selection.Contains(i)) occupied.UnionWith(level.arrows[i].occupiedPositions);
             foreach (int i in selection)
                 foreach (var p in level.arrows[i].occupiedPositions)
-                    if (!Inside(p + delta, level.gridDimensions) || !occupied.Add(p + delta)) return false;
+                    if (!Inside(p + delta, level.gridDimensions) || !level.editorShape.Active(p + delta) || !occupied.Add(p + delta)) return false;
             return true;
         }
 

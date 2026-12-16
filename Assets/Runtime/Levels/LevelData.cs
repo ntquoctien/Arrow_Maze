@@ -4,6 +4,9 @@ using UnityEngine;
 
 namespace ArrowMaze.Levels
 {
+#if UNITY_EDITOR
+    public enum ShapePreset { Rectangle, Heart, Diamond, Cat, Duck }
+#endif
     [Serializable]
     public sealed class ArrowDefinition
     {
@@ -18,6 +21,11 @@ namespace ArrowMaze.Levels
         public string id;
         public Vector2Int gridDimensions = new(5, 5);
         public List<ArrowDefinition> arrows = new();
+#if UNITY_EDITOR
+        // Stored with drafts and exports. Neither field exists in player builds or affects ContentHash.
+        [HideInInspector] public ShapePreset editorShape;
+        [HideInInspector] public bool editorFullShape;
+#endif
 
         // FNV-1a over everything that affects play. Colors are left out, so recoloring keeps a saved board.
         public int ContentHash()

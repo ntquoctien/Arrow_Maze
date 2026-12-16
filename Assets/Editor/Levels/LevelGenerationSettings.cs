@@ -62,6 +62,20 @@ namespace ArrowMaze.Levels.Editor
         public bool ChallengeActive => ChallengeMode && (Tier == DifficultyTier.Hard || Tier == DifficultyTier.SuperHard);
         // Cells that arrows may use. Null allows all. Exit rays still cross the other cells, up to the board edge.
         public Func<Vector2Int, bool> IsCellAllowed;
+        public ShapePreset Shape;
+        public bool FullShape;
+        public bool Full => FullShape || Shape != ShapePreset.Rectangle;
+
+        public void SetShape(ShapePreset shape)
+        {
+            Shape = shape;
+            FullShape = shape != ShapePreset.Rectangle;
+            if (FullShape) Width = Height = 16;
+            BindMask();
+        }
+
+        // Delegates do not survive a Unity domain reload.
+        public void BindMask() => IsCellAllowed = Shape == ShapePreset.Rectangle ? null : p => Shape.Active(p);
 
         public LevelGenerationSettings(LevelGenerationProfile profile)
         {
@@ -108,6 +122,24 @@ namespace ArrowMaze.Levels.Editor
                 return "Độ sâu, tỷ lệ mở đầu hoặc xác suất rẽ của mẫu không hợp lệ.";
 
             int cells = CountAllowedCells();
+            if (Full)
+            {
+                if (Shape != ShapePreset.Rectangle && (Width != 16 || Height != 16))
+                    return "Hình đặc biệt cần đúng mask 16×16.";
+                // The strip fallback assumes complete pairs of identical rows or columns.
+                if (cells != Shape.Cells(new Vector2Int(Width, Height))) return "Số ô không đúng với hình đã chọn.";
+                if (IsCellAllowed != null)
+                    for (int y = 0; y < Height; y++)
+                        for (int x = 0; x < Width; x++)
+                        {
+                            var point = new Vector2Int(x, y);
+                            if (IsCellAllowed(point) != Shape.Active(point)) return "Mask không khớp với hình đã chọn.";
+                        }
+                if (HighestArrowCount != ArrowCount) return "Full Shape cần số mũi tên cố định.";
+                if (2 * ArrowCount > cells || ArrowCount * MaxArrowLength < cells)
+                    return $"Với {cells} ô, cần từ {(cells + MaxArrowLength - 1) / MaxArrowLength} đến {cells / 2} mũi tên.";
+                return null;
+            }
             int stageA = LevelGenerator.Budget(p.StageADensity, cells), final = LevelGenerator.Budget(p.TargetDensity, cells);
             if (MinLength * HighestArrowCount > stageA)
                 return $"Quá nhiều mũi tên cho lưới này. Tối đa {stageA / MinLength} mũi tên, hoặc hãy tăng kích thước lưới.";

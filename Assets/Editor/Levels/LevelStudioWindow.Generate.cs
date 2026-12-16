@@ -22,6 +22,7 @@ namespace ArrowMaze.Levels.Editor
             presets = LevelGenerationProfile.CreatePresets();
             // After a domain reload Unity restores the fields, so keep them.
             if (settings == null || string.IsNullOrEmpty(settings.Profile?.Name)) UsePreset(0);
+            settings.BindMask();
             levels.RemoveAll(l => !l.Data);
         }
 
@@ -36,9 +37,13 @@ namespace ArrowMaze.Levels.Editor
 
         private void UsePreset(int index)
         {
+            var shape = settings?.Shape ?? ShapePreset.Rectangle;
+            bool full = settings?.Full ?? false;
             preset = index;
             settings = new LevelGenerationSettings(presets[index])
                 { LevelCount = settings?.LevelCount > 0 ? settings.LevelCount : 5, Seed = settings?.LevelCount > 0 ? settings.Seed : 1 };
+            settings.SetShape(shape);
+            settings.FullShape = full;
         }
 
         // The saved asset takes over once it exists, so later edits show up here and in the play test.
@@ -47,7 +52,16 @@ namespace ArrowMaze.Levels.Editor
         private void DrawGenerateTab()
         {
             var picked = selected < levels.Count ? levels[selected] : null;
-            DrawBrowser(() => { DrawSettings(); DrawGeneratedList(); }, picked == null ? null : Current(picked),
+            DrawBrowser(() =>
+            {
+                float available = Mathf.Max(position.height, FullMinSize.y) - 210;
+                using (var scroll = new EditorGUILayout.ScrollViewScope(settingsScroll, GUILayout.MaxHeight(Mathf.Min(available, showAdvanced ? 535 : 430))))
+                {
+                    settingsScroll = scroll.scrollPosition;
+                    DrawSettings();
+                }
+                DrawGeneratedList();
+            }, picked == null ? null : Current(picked),
                 "Chưa có level nào.\n\n1. Chọn độ khó ở cột bên trái.\n2. Bấm \"Sinh level\".\n3. Bấm vào một level trong danh sách để xem ở đây.",
                 () => DrawGeneratedActions(picked));
         }
@@ -61,6 +75,7 @@ namespace ArrowMaze.Levels.Editor
             int next = EditorGUILayout.Popup(new GUIContent("Mẫu có sẵn", "Bộ thông số đã cân chỉnh. Mẫu thử nghiệm là lưới lớn, chưa dùng cho campaign."),
                 preset, presets.Select(p => new GUIContent(p.Name)).ToArray());
             if (next != preset) UsePreset(next);
+            DrawShapeSettings();
             if (settings.Tier == DifficultyTier.Hard || settings.Tier == DifficultyTier.SuperHard)
             {
                 settings.ChallengeMode = EditorGUILayout.Toggle("Challenge Mode", settings.ChallengeMode);
@@ -69,10 +84,13 @@ namespace ArrowMaze.Levels.Editor
                         ? "Mục tiêu mềm: 7–9 lớp, 15–25% đi ngay."
                         : "Mục tiêu mềm: 10–12 lớp, 10–20% đi ngay.", MessageType.None);
             }
-            settings.Width = EditorGUILayout.IntField(new GUIContent("Chiều rộng lưới",
-                $"Số cột, từ {LevelGenerationSettings.MinSide} đến {LevelGenerationSettings.MaxWidth}"), settings.Width);
-            settings.Height = EditorGUILayout.IntField(new GUIContent("Chiều cao lưới",
-                $"Số hàng, từ {LevelGenerationSettings.MinSide} đến {LevelGenerationSettings.MaxHeight}"), settings.Height);
+            using (new EditorGUI.DisabledScope(settings.Shape != ShapePreset.Rectangle))
+            {
+                settings.Width = EditorGUILayout.IntField(new GUIContent("Chiều rộng lưới",
+                    $"Số cột, từ {LevelGenerationSettings.MinSide} đến {LevelGenerationSettings.MaxWidth}"), settings.Width);
+                settings.Height = EditorGUILayout.IntField(new GUIContent("Chiều cao lưới",
+                    $"Số hàng, từ {LevelGenerationSettings.MinSide} đến {LevelGenerationSettings.MaxHeight}"), settings.Height);
+            }
             settings.ArrowCount = EditorGUILayout.IntField(new GUIContent("Số mũi tên",
                 $"Số mũi tên trong mỗi level, tối đa {LevelGenerationSettings.MaxArrows}"), settings.ArrowCount);
             settings.LevelCount = EditorGUILayout.IntField(new GUIContent("Số level cần sinh", "Số level muốn có trong lần sinh này"), settings.LevelCount);
@@ -119,7 +137,7 @@ namespace ArrowMaze.Levels.Editor
                     r.AcceptedCount / (float)r.RequestedCount));
                 levels.AddRange(r.AcceptedLevels);
                 complete = r.AcceptedCount == r.RequestedCount;
-                summary = $"Đã sinh {r.AcceptedCount}/{r.RequestedCount} level trong {r.ElapsedTime.TotalSeconds:F1} giây.";
+                summary = $"Đã sinh {r.AcceptedCount}/{r.RequestedCount} level sau {r.AttemptCount} lần thử ({r.ElapsedTime.TotalSeconds:F1} giây).";
                 if (complete) return;
                 summary += r.StopReason switch
                 {
@@ -128,6 +146,7 @@ namespace ArrowMaze.Levels.Editor
                     BatchStopReason.Cancelled => " Bạn đã hủy.",
                     _ => "",
                 };
+                if (settings.Full) summary += $"\nSai mask hoặc thiếu ô: {r.CoverageMismatchCount}. Tốt nhất: {r.BestOccupied}/{settings.CountAllowedCells()} ô.";
                 summary += $"\nBị loại: thiếu mũi tên {r.IncompleteCount}, sai hình học {r.InvalidGeometryCount}, không giải được {r.UnsolvableCount},"
                     + $" lệch mật độ {r.DensityMismatchCount}, lệch độ khó {r.DifficultyMismatchCount}, trùng {r.DuplicateCount}."
                     + "\nThử đổi seed, hoặc chọn lại mẫu có sẵn.";
