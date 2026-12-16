@@ -49,7 +49,7 @@ namespace ArrowMaze.Gameplay
             direction=cells[0]-cells[1]; grid=board;
             if(Mathf.Abs(direction.x)+Mathf.Abs(direction.y)!=1 || !grid.Register(cells,this))return false;
             // Index comes from LevelData, so a restored board keeps its colors.
-            baseColor=palette.arrowColors[index%palette.arrowColors.Length];
+            baseColor=palette.Resolve(index, definition.arrowColor);
             SetColor(wasBlocked ? palette.blockedColor : baseColor);
             burst.gameObject.SetActive(false);
             body.startWidth=body.endWidth=bodyWidth;

@@ -10,7 +10,9 @@ namespace ArrowMaze.Levels
         public int CurrentLevelIndex { get; private set; } = -1;
         public LevelData CurrentLevel { get; private set; }
         public bool IsLevelComplete { get; private set; }
-        public bool IsCampaignComplete => IsLevelComplete && CurrentLevelIndex == levelConfig.LevelCount - 1;
+        // False for a level loaded directly. Such a level has no next one, and its result is never saved.
+        public bool IsCampaignLevel => CurrentLevelIndex >= 0;
+        public bool IsCampaignComplete => IsLevelComplete && IsCampaignLevel && CurrentLevelIndex == levelConfig.LevelCount - 1;
         public LevelData NextLevelData => levelConfig.GetLevelByIndex(CurrentLevelIndex + 1)?.levelDefinition;
         public event Action<int, LevelData> LevelLoaded;
 
@@ -18,8 +20,14 @@ namespace ArrowMaze.Levels
         {
             if (!levelConfig) return false;
             var data = levelConfig.GetLevelByIndex(index)?.levelDefinition;
-            if (!data) return false;
+            return data && Load(index, data);
+        }
 
+        // Plays a level outside the campaign.
+        public bool LoadLevel(LevelData data) => data && Load(-1, data);
+
+        private bool Load(int index, LevelData data)
+        {
             CurrentLevelIndex = index;
             CurrentLevel = data;
             IsLevelComplete = false;
@@ -32,7 +40,7 @@ namespace ArrowMaze.Levels
             if (CurrentLevel) IsLevelComplete = true;
         }
 
-        public bool ReloadCurrentLevel() => LoadLevel(CurrentLevelIndex);
-        public bool NextLevel() => IsLevelComplete && LoadLevel(CurrentLevelIndex + 1);
+        public bool ReloadCurrentLevel() => IsCampaignLevel ? LoadLevel(CurrentLevelIndex) : LoadLevel(CurrentLevel);
+        public bool NextLevel() => IsLevelComplete && IsCampaignLevel && LoadLevel(CurrentLevelIndex + 1);
     }
 }

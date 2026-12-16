@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using ArrowMaze.Foundation;
 using ArrowMaze.Levels;
 using UnityEngine;
-using UnityEngine.EventSystems;
 
 namespace ArrowMaze.Gameplay
 {
@@ -13,38 +12,30 @@ namespace ArrowMaze.Gameplay
         [SerializeField] private LevelService levelService;
         [SerializeField] private ArrowUnit arrowPrefab;
         [SerializeField] private Transform arrowRoot;
-        [SerializeField] private Camera boardCamera;
+        [SerializeField] private BoardCameraController boardView;
         [SerializeField] private GridVisualizer gridVisualizer;
-        [SerializeField] private float dragThresholdPixels=12f;
-        [Tooltip("UI area left free for the board. The camera fits any board size inside it.")]
-        [SerializeField] private RectTransform boardArea;
-        [SerializeField, Min(0)] private float boardMargin=1f;
         [Header("Revive")]
         [SerializeField, Min(1)] private float reviveSeconds=10;
         [SerializeField, Range(1,BoardSave.MaxHearts)] private int reviveHearts=1;
         [SerializeField, Min(0)] private int maxRevives=1;
-        private Rect fittedArea;
-        private readonly Vector3[] corners=new Vector3[4];
-        private int pointerId;
         private float acceptTapAt;
-        private readonly List<RaycastResult> hits=new();
         private readonly List<ArrowUnit> arrows=new();
         private GridSystem grid;
-        private Vector2 downPosition;
-        private bool pointerDown;
         private ArrowUnit pendingTap;
         private int moving, active;
+        private LevelData shown; // board the camera last framed
         private BoardSave session; // live state of this attempt, changed only when a move is confirmed
         public GameplayState State { get; private set; } = GameplayState.Loading;
         public int Hearts => session?.hearts ?? 0;
         public bool TutorialDone => session is { tutorialDone: true };
         public int Remaining => active;
-        public bool Restoring { get; private set; } // true while a saved attempt is being reopened
         public float ReviveSeconds => reviveSeconds;
         public int ReviveHearts => reviveHearts;
         // Real time, so leaving the app or changing Time.timeScale cannot stretch the offer.
         public float ReviveSecondsLeft => session==null ? 0 :
             Mathf.Clamp((session.reviveDeadlineUtc-UtcNow)/1000f,0,reviveSeconds);
+        // A level tested from the editor never reads or writes progress. No Unity null check: OnDisable needs this while the scene unloads.
+        private bool Persists => levelService?.IsCampaignLevel == true;
         private static long UtcNow => DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
         public event Action<int,LevelData> BoardReady;
         public event Action<int> HeartsChanged;
@@ -70,16 +61,16 @@ namespace ArrowMaze.Gameplay
         // Moves already save themselves. Won boards are never written back.
         private void SaveSession()
         {
-            if(State is GameplayState.Playing or GameplayState.ReviveOffer or GameplayState.Lost)Progress.SaveBoard(session);
+            if(Persists && State is GameplayState.Playing or GameplayState.ReviveOffer or GameplayState.Lost)Progress.SaveBoard(session);
         }
         private void OnLevelLoaded(int index,LevelData data)
         {
             ClearBoard();State=GameplayState.Loading;
             // Ignore a second press where a popup button just disappeared.
             acceptTapAt=Time.unscaledTime+.3f;
-            if(!data||!arrowPrefab||!arrowRoot||!boardCamera||!boardArea){Debug.LogError("Gameplay references missing",this);return;}
+            if(!data||!arrowPrefab||!arrowRoot||!boardView||!boardView.IsReady){Debug.LogError("Gameplay references missing",this);return;}
             grid=new GridSystem(data.gridDimensions.x,data.gridDimensions.y);
-            var saved=Progress.LoadBoard(data);
+            var saved=Persists ? Progress.LoadBoard(data) : null;
             session=saved ?? BoardSave.New(data);
             for(int i=0;i<data.arrows.Count;i++)
             {
@@ -91,48 +82,23 @@ namespace ArrowMaze.Gameplay
             active=arrows.Count;
             if(active==0){ClearBoard();Debug.LogError("Empty board",this);return;}
             if(gridVisualizer)gridVisualizer.Build(data.gridDimensions,grid);
-            if(saved==null)Progress.SaveBoard(session);
-            Fit(data.gridDimensions);
+            if(Persists && saved==null)Progress.SaveBoard(session);
+            boardView.Show(data.gridDimensions,data==shown);
+            shown=data;
             BoardReady?.Invoke(index,data);
-            // Input opens last. A lost attempt stays lost until Replay, and an offer keeps its old deadline.
-            Restoring=true;
-            if(session.status==BoardStatus.Lost)Lose();
-            else if(session.status==BoardStatus.ReviveOffer)
-            {
-                if(ReviveSecondsLeft>0){State=GameplayState.ReviveOffer;ReviveOffered?.Invoke();}
-                else Lose();
-            }
-            else State=GameplayState.Playing;
-            Restoring=false;
+            State=GameplayState.Playing; // input opens last
             ReleaseWaiting(); // the app may have closed before a freed arrow left
-        }
-        // The canvas is an overlay, so its world corners are screen pixels.
-        private Rect AreaOnScreen()
-        {
-            boardArea.GetWorldCorners(corners);
-            return Rect.MinMaxRect(corners[0].x,corners[0].y,corners[2].x,corners[2].y);
-        }
-        private void Fit(Vector2Int dimensions)
-        {
-            fittedArea=AreaOnScreen();
-            boardCamera.orthographic=true;
-            boardCamera.orthographicSize=Screen.height*.5f*Mathf.Max(
-                (dimensions.x+boardMargin)/Mathf.Max(1,fittedArea.width),(dimensions.y+boardMargin)/Mathf.Max(1,fittedArea.height));
-            var size=boardCamera.orthographicSize;
-            var center=fittedArea.center-new Vector2(Screen.width,Screen.height)*.5f;
-            boardCamera.transform.position=new Vector3((dimensions.x-1)*.5f-center.x*2*size/Screen.height,
-                (dimensions.y-1)*.5f-center.y*2*size/Screen.height,-10);
         }
         private void ClearBoard()
         {
-            pointerDown=false;pendingTap=null;moving=0;active=0;grid=null;
+            pendingTap=null;moving=0;active=0;grid=null;
             foreach(var arrow in arrows) if(arrow){arrow.MotionFinished-=OnMotionFinished;arrow.Hit-=OnHit;Destroy(arrow.gameObject);}
             arrows.Clear();
             if(gridVisualizer)gridVisualizer.Clear();
         }
         public void Replay()
         {
-            Progress.ClearBoard();
+            if(Persists)Progress.ClearBoard();
             if(levelService)levelService.ReloadCurrentLevel();
         }
         public bool Revive()
@@ -213,7 +179,7 @@ namespace ArrowMaze.Gameplay
             else pendingTap=null;
             if(active==0)
             {
-                State=GameplayState.Won;levelService.CompleteLevel();Progress.SaveCompletedLevel(levelService);LevelWon?.Invoke();
+                State=GameplayState.Won;levelService.CompleteLevel();if(Persists)Progress.SaveCompletedLevel(levelService);LevelWon?.Invoke();
             }
             else if(moving==0 && Hearts<=0)
             {
@@ -233,31 +199,22 @@ namespace ArrowMaze.Gameplay
         public bool TryHint(out Vector2 screenPoint)
         {
             foreach(var arrow in arrows)
-                if(!arrow.IsMoving && grid.Scan(arrow.Cells[0],arrow.Direction,out _,out _))
-                {
-                    screenPoint=boardCamera.WorldToScreenPoint((Vector2)arrow.Cells[0]);
-                    return true;
-                }
+            {
+                if(arrow.IsMoving || !grid.Scan(arrow.Cells[0],arrow.Direction,out _,out _))continue;
+                screenPoint=boardView.WorldToScreen(arrow.Cells[0]);
+                if(boardView.InView(screenPoint))return true;
+            }
             screenPoint=default;
             return false;
         }
 
-        private bool OverUI(Vector2 position)
+        private ArrowUnit Pick(Vector2 point)
         {
-            var events=EventSystem.current;
-            if(!events)return false;
-            events.RaycastAll(new PointerEventData(events){position=position},hits);
-            return hits.Count>0;
-        }
-
-        private ArrowUnit Pick(Vector2 position)
-        {
-            Vector2 point=boardCamera.ScreenToWorldPoint(position);
             var cell=Vector2Int.RoundToInt(point);
             var closest=grid.At(cell);
             if(closest)return closest;
             float pixels=Screen.dpi>0 ? Screen.dpi*.08f : 28f;
-            float radius=Mathf.Min(1.25f,pixels*2*boardCamera.orthographicSize/Screen.height);
+            float radius=Mathf.Min(1.25f,pixels*boardView.UnitsPerPixel);
             float best=radius*radius;
             for(int x=-2;x<=2;x++)
             for(int y=-2;y<=2;y++)
@@ -275,41 +232,15 @@ namespace ArrowMaze.Gameplay
 
         private void Update()
         {
-            if(grid!=null && AreaOnScreen()!=fittedArea)
-                Fit(levelService.CurrentLevel.gridDimensions);
             if(State==GameplayState.ReviveOffer && ReviveSecondsLeft<=0)Lose();
-            if(State!=GameplayState.Playing || (moving!=0 && levelService.CurrentLevelIndex!=0) || Input.touchCount>1)
-            {
-                pointerDown=false;
-                return;
-            }
-
-            if(Input.touchCount==1)
-            {
-                var touch=Input.GetTouch(0);
-                if(touch.phase==TouchPhase.Canceled){pointerDown=false;return;}
-                Pointer(touch.position,touch.fingerId,touch.phase==TouchPhase.Began,touch.phase==TouchPhase.Ended);
-            }
-            else if(!Application.isMobilePlatform)
-                Pointer(Input.mousePosition,-1,Input.GetMouseButtonDown(0),Input.GetMouseButtonUp(0));
-            else pointerDown=false;
+            // The camera stays free while an arrow moves. Taps do not, except for the buffered tutorial tap.
+            bool tapsOpen=(moving==0 || levelService.CurrentLevelIndex==0) && Time.unscaledTime>=acceptTapAt;
+            if(boardView && boardView.ReadTap(State==GameplayState.Playing,tapsOpen,out var point))Tap(point);
         }
 
-        private void Pointer(Vector2 position,int id,bool began,bool ended)
+        private void Tap(Vector2 point)
         {
-            if(began)
-            {
-                pointerId=id;
-                downPosition=position;
-                pointerDown=Time.unscaledTime>=acceptTapAt && !OverUI(position);
-            }
-            if(!pointerDown)return;
-            if(pointerId!=id || (position-downPosition).sqrMagnitude>dragThresholdPixels*dragThresholdPixels)
-                pointerDown=false;
-            if(!ended || !pointerDown)return;
-            pointerDown=false;
-            if(OverUI(position))return;
-            var target=Pick(downPosition);
+            var target=Pick(point);
             if(moving==0) TryArrow(target);
             // Buffer one clear tutorial tap without running two animations together.
             else if(levelService.CurrentLevelIndex==0 && !pendingTap && target && !target.IsMoving &&
@@ -318,4 +249,3 @@ namespace ArrowMaze.Gameplay
         }
     }
 }
-

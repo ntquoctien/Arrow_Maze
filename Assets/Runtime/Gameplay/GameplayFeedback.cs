@@ -69,7 +69,6 @@ namespace ArrowMaze.Gameplay
                 DOVirtual.DelayedCall(heartLostDelay, () => AudioManager.Play(Sfx.HeartLost)).SetTarget(this);
         }
 
-        // A restored offer starts from its current second, so ticks already heard stay silent.
         private void OnReviveOffered() => lastSecond = SecondsLeft;
 
         private int SecondsLeft => Mathf.CeilToInt(gameplay.ReviveSecondsLeft);
@@ -94,8 +93,7 @@ namespace ArrowMaze.Gameplay
         private void OnLost()
         {
             this.DOKill(); // the lose jingle replaces a heart sound still waiting
-            // Reopening an attempt that was already lost shows the popup without the sound.
-            if (!gameplay.Restoring) AudioManager.Play(Sfx.LevelLose);
+            AudioManager.Play(Sfx.LevelLose);
         }
     }
 }

@@ -8,10 +8,14 @@ using UnityEngine.UI;
 
 namespace ArrowMaze.Foundation
 {
-    public enum ScreenKind { Loading, Home, Gameplay }
+    public enum ScreenKind { Loading, Home, Gameplay, Test }
 
     public sealed class SceneScreen : MonoBehaviour
     {
+#if UNITY_EDITOR
+        // LevelTest.unity reads the level to play from this SessionState key. Nothing on that path touches Progress.
+        public const string TestLevelKey = "ArrowMaze.TestLevel";
+#endif
         [SerializeField] private ScreenKind screen;
         [SerializeField] private LevelConfigSO config;
         [SerializeField] private LevelService levelService;
@@ -98,7 +102,7 @@ namespace ArrowMaze.Foundation
         private void OnLoaded(int index, LevelData data)
         {
             HidePopups();
-            status.text = "LEVEL " + (index + 1);
+            status.text = index < 0 ? "TEST" : "LEVEL " + (index + 1);
             ShowHearts(gameplay.Hearts);
             ShowTutorial(index == 0 && !gameplay.TutorialDone);
         }
@@ -192,6 +196,14 @@ namespace ArrowMaze.Foundation
                 Debug.LogError("Scene UI or level configuration is missing.", this);
                 yield break;
             }
+#if UNITY_EDITOR
+            if (screen == ScreenKind.Test)
+            {
+                var test = UnityEditor.EditorUtility.InstanceIDToObject(UnityEditor.SessionState.GetInt(TestLevelKey, 0)) as LevelData;
+                if (!levelService.LoadLevel(test)) status.text = "NO TEST LEVEL";
+                yield break;
+            }
+#endif
             if (screen != ScreenKind.Loading && !booted)
             {
                 // Scene opened directly in the Editor: go through Loading and Home first.
@@ -271,6 +283,13 @@ namespace ArrowMaze.Foundation
 
         private void Navigate(string scene)
         {
+#if UNITY_EDITOR
+            if (screen == ScreenKind.Test)
+            {
+                UnityEditor.EditorApplication.ExitPlaymode();
+                return;
+            }
+#endif
             if (transitioning) return;
             transitioning = true;
             SceneLoader.Load(scene);

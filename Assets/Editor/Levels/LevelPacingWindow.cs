@@ -13,7 +13,7 @@ namespace ArrowMaze.Levels.Editor
         [SerializeField, Min(1)] private int cycles = 1;
         [SerializeField, Range(1, 30)] private int maxSideGrowth = 5;
         private readonly List<Entry> preview = new();
-        private string message = "Select a pool folder and level config.";
+        private string message = "Chọn thư mục Pool và LevelConfig.";
         private Vector2 scroll;
 
         private sealed class Entry
@@ -24,22 +24,23 @@ namespace ArrowMaze.Levels.Editor
             public bool tall;
         }
 
-        [MenuItem("Tools/Arrow Maze/Level Pacing")]
-        public static void Open() => GetWindow<LevelPacingWindow>("Level Pacing");
+        [MenuItem("Tools/Arrow Maze/Sắp xếp độ khó (Level Pacing)")]
+        public static void Open() => GetWindow<LevelPacingWindow>("Sắp xếp độ khó");
 
         private void OnGUI()
         {
-            poolFolder = (DefaultAsset)EditorGUILayout.ObjectField("Level pool", poolFolder, typeof(DefaultAsset), false);
-            config = (LevelConfigSO)EditorGUILayout.ObjectField("Level config", config, typeof(LevelConfigSO), false);
-            cycles = Mathf.Max(1, EditorGUILayout.IntField("Cycles (5 levels each)", cycles));
-            maxSideGrowth = Mathf.Max(1, EditorGUILayout.IntField("Max side increase", maxSideGrowth));
-            if (GUILayout.Button("Analyze Difficulty / Preview Level Order")) Analyze();
+            poolFolder = (DefaultAsset)EditorGUILayout.ObjectField("Thư mục Pool", poolFolder, typeof(DefaultAsset), false);
+            config = (LevelConfigSO)EditorGUILayout.ObjectField("LevelConfig", config, typeof(LevelConfigSO), false);
+            cycles = Mathf.Max(1, EditorGUILayout.IntField("Số chu kỳ (5 level)", cycles));
+            maxSideGrowth = Mathf.Max(1, EditorGUILayout.IntField("Mức tăng cạnh tối đa", maxSideGrowth));
+            if (GUILayout.Button("Phân tích độ khó và xem trước thứ tự")) Analyze();
             using (new EditorGUI.DisabledScope(preview.Count != cycles * 5 || !config))
-                if (GUILayout.Button("Generate Level Config")) Apply();
-            if (GUILayout.Button("Validate Level Config")) message = LevelValidator.CheckConfig(config);
+                if (GUILayout.Button("Ghi vào LevelConfig") && EditorUtility.DisplayDialog("Ghi đè LevelConfig?",
+                    $"Danh sách {config.LevelCount} mục hiện tại sẽ được thay bằng {preview.Count} level trong bản xem trước.", "Ghi đè", "Hủy")) Apply();
+            if (GUILayout.Button("Kiểm tra LevelConfig")) message = LevelValidator.CheckConfig(config);
             EditorGUILayout.HelpBox(message, MessageType.Info);
             scroll = EditorGUILayout.BeginScrollView(scroll);
-            foreach (var e in preview) EditorGUILayout.LabelField(e.level.id, $"score {e.score:F1} | waves {e.waves} | {e.count} arrows | {e.side} max side");
+            foreach (var e in preview) EditorGUILayout.LabelField(e.level.id, $"{e.score:F1} điểm | {e.waves} lớp | {e.count} mũi tên | cạnh dài {e.side}");
             EditorGUILayout.EndScrollView();
         }
 
@@ -47,16 +48,16 @@ namespace ArrowMaze.Levels.Editor
         {
             preview.Clear();
             var path = AssetDatabase.GetAssetPath(poolFolder);
-            if (!AssetDatabase.IsValidFolder(path)) { message = "Choose a level pool folder."; return; }
+            if (!AssetDatabase.IsValidFolder(path)) { message = "Hãy chọn thư mục Pool."; return; }
             var pool = AssetDatabase.FindAssets("t:LevelData", new[] { path })
                 .Select(AssetDatabase.GUIDToAssetPath).Select(AssetDatabase.LoadAssetAtPath<LevelData>)
                 .Where(x => x && LevelValidator.Validate(x, out _) == null).Select(Measure).ToList();
-            if (pool.Count < cycles * 5) { message = "Not enough valid, solvable levels."; return; }
+            if (pool.Count < cycles * 5) { message = "Không đủ level hợp lệ và giải được."; return; }
             ScoreAll(pool);
             var unused = pool.OrderBy(e => e.score).ThenBy(e => e.level.id, StringComparer.Ordinal).ToList();
             // The first level must be readable on a phone and have at least one opening.
             var first = unused.FirstOrDefault(e => e.side <= 6 && e.count <= 5);
-            if (first == null) { message = "No suitable tutorial level (max 6 cells per side and 5 arrows)."; return; }
+            if (first == null) { message = "Không có level phù hợp làm màn đầu (cạnh tối đa 6 ô, tối đa 5 mũi tên)."; return; }
             preview.Add(first); unused.Remove(first);
             for (int rank = 1; rank < cycles * 5; rank++)
             {
@@ -64,7 +65,7 @@ namespace ArrowMaze.Levels.Editor
                 float previous = preview[preview.Count - 1].score;
                 float floor = role == 0 ? preview[(cycle - 1) * 5].score : previous;
                 var candidates = unused.Where(e => e.score > floor && e.side <= preview[preview.Count-1].side + maxSideGrowth).ToList();
-                if (candidates.Count == 0) { preview.Clear(); message = "No strictly increasing order fits the current pool and size limit."; return; }
+                if (candidates.Count == 0) { preview.Clear(); message = "Không xếp được thứ tự tăng dần với Pool và giới hạn kích thước hiện tại."; return; }
                 // A rest starts just above the previous cycle baseline; other roles climb toward the pool maximum.
                 float target = role == 0 ? floor : Mathf.Lerp(floor, unused[unused.Count - 1].score, 1f / (5 - role));
                 var chosen = candidates.OrderBy(e => Mathf.Abs(e.score - target) +
@@ -72,35 +73,15 @@ namespace ArrowMaze.Levels.Editor
                     .ThenBy(e => e.level.id, StringComparer.Ordinal).First();
                 preview.Add(chosen); unused.Remove(chosen);
             }
-            message = "Preview only. Validate the result before replacing the catalog.";
+            message = "Đây mới là bản xem trước. Hãy kiểm tra trước khi ghi vào LevelConfig.";
         }
 
         private static Entry Measure(LevelData data)
         {
-            int w=data.gridDimensions.x, h=data.gridDimensions.y;
-            var owners=new Dictionary<Vector2Int,int>();
-            for(int i=0;i<data.arrows.Count;i++) foreach(var p in data.arrows[i].occupiedPositions) owners[p]=i;
-            var alive=Enumerable.Range(0,data.arrows.Count).ToList();
-            int waves=0, removed=0, bends=0; float wrong=0;
-            bool IsFree(int i)
-            {
-                var cells=data.arrows[i].occupiedPositions; var step=cells[0]-cells[1];
-                for(var p=cells[0]+step;p.x>=0&&p.x<w&&p.y>=0&&p.y<h;p+=step)
-                    if(owners.ContainsKey(p)) return false;
-                return true;
-            }
-            while(alive.Count>0)
-            {
-                var free=alive.Where(IsFree).ToList();
-                if(free.Count==0) throw new InvalidOperationException("Unsolvable level.");
-                wrong+=(1f-(float)free.Count/alive.Count)*free.Count;
-                removed+=free.Count; waves++;
-                foreach(var i in free){foreach(var p in data.arrows[i].occupiedPositions)owners.Remove(p);alive.Remove(i);}
-            }
-            foreach(var arrow in data.arrows) for(int i=2;i<arrow.occupiedPositions.Count;i++)
-                if(arrow.occupiedPositions[i-2]-arrow.occupiedPositions[i-1] != arrow.occupiedPositions[i-1]-arrow.occupiedPositions[i]) bends++;
-            return new Entry {level=data,waves=waves,side=Mathf.Max(w,h),count=data.arrows.Count,
-                pressure=wrong/Mathf.Max(removed,1),tangle=(float)bends/Mathf.Max(data.arrows.Count,1),tall=h>w};
+            var result = LevelAnalyzer.Analyze(data);
+            int w = data.gridDimensions.x, h = data.gridDimensions.y;
+            return new Entry { level = data, waves = result.DependencyDepth, side = Mathf.Max(w, h), count = result.ArrowCount,
+                pressure = (float)result.WavePressure, tangle = (float)result.MeanBends, tall = h > w };
         }
 
         private static void ScoreAll(List<Entry> pool)
@@ -121,10 +102,10 @@ namespace ArrowMaze.Levels.Editor
             var ids = new HashSet<string>();
             foreach(var e in preview)
                 if (!e.level || !ids.Add(e.level.id) || LevelValidator.Validate(e.level, out _) != null)
-                { message = "Preview contains invalid or duplicate levels."; return; }
-            Undo.RecordObject(config, "Generate level config");
+                { message = "Bản xem trước có level lỗi hoặc bị lặp."; return; }
+            Undo.RecordObject(config, "Ghi LevelConfig");
             config.levels = preview.Select((e,i)=>new LevelConfig { levelDefinition=e.level, type=(LevelType)(i%5) }).ToList();
-            EditorUtility.SetDirty(config); AssetDatabase.SaveAssets();
+            EditorUtility.SetDirty(config); AssetDatabase.SaveAssetIfDirty(config);
             message = LevelValidator.CheckConfig(config);
         }
     }

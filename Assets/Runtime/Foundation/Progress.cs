@@ -28,12 +28,12 @@ namespace ArrowMaze.Foundation
         // Version 1 has no revive fields, and their defaults mean "not used yet".
         public void Upgrade() { if (version == 1) version = CurrentVersion; }
 
+        // Only a live attempt can be reopened. Leaving a revive offer or a loss gives it up.
         public bool Fits(LevelData level)
         {
             int count = level.arrows.Count;
             return version == CurrentVersion && levelId == level.id && hash == level.ContentHash()
-                && hearts is >= 0 and <= MaxHearts && (status == BoardStatus.Playing) == (hearts > 0)
-                && status is >= BoardStatus.Playing and <= BoardStatus.ReviveOffer && reviveUsedCount >= 0
+                && status == BoardStatus.Playing && hearts is > 0 and <= MaxHearts && reviveUsedCount >= 0
                 && removed.Count < count && removed.TrueForAll(i => i >= 0 && i < count)
                 && penalized.TrueForAll(i => i >= 0 && i < count);
         }
