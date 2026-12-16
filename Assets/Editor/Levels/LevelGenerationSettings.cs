@@ -33,17 +33,22 @@ namespace ArrowMaze.Levels.Editor
             Large("Lớn vuông 24x24", 24, 24, 80),
             Large("Lớn dọc 20x28", 20, 28, 80),
             Large("Lớn nhất 24x32", 24, 32, 100),
+            Large("Large Square 32x32", 32, 32, 120),
+            Large("Extra Large Portrait 32x48", 32, 48, 160),
+            Large("Giant Square 40x40", 40, 40, 180),
+            // Leave more free cells for the last heads. Tail extension still targets 87%.
+            Large("Giant Portrait 40x60", 40, 60, 250, .35),
         };
 
-        private static LevelGenerationProfile Large(string name, int width, int height, int arrows) =>
-            new(name + " (thử nghiệm)", DifficultyTier.SuperHard, width, height, arrows, .45, .87, .83, .92, 12, .20, .70);
+        private static LevelGenerationProfile Large(string name, int width, int height, int arrows, double stageA = .45) =>
+            new(name + " (thử nghiệm)", DifficultyTier.SuperHard, width, height, arrows, stageA, .87, .83, .92, 12, .20, .70);
     }
 
     [Serializable]
     public sealed class LevelGenerationSettings
     {
         // Limits of this tool only. Runtime and LevelValidator accept other sizes.
-        public const int MinSide = 4, MaxWidth = 24, MaxHeight = 32, MaxCells = 768, MaxArrows = 100, MinLength = 2, MaxLength = 64;
+        public const int MinSide = 4, MaxWidth = 40, MaxHeight = 60, MaxCells = 2400, MaxArrows = 300, MinLength = 2, MaxLength = 128;
 
         public LevelGenerationProfile Profile;
         public DifficultyTier Tier;
@@ -59,6 +64,7 @@ namespace ArrowMaze.Levels.Editor
         public int MaxArrowLength = MaxLength;
         public int CandidatesPerArrow = 48;
         public bool ChallengeMode;
+        public bool VisualDiversity;
         public bool ChallengeActive => ChallengeMode && (Tier == DifficultyTier.Hard || Tier == DifficultyTier.SuperHard);
         // Cells that arrows may use. Null allows all. Exit rays still cross the other cells, up to the board edge.
         public Func<Vector2Int, bool> IsCellAllowed;
@@ -70,12 +76,12 @@ namespace ArrowMaze.Levels.Editor
         {
             Shape = shape;
             FullShape = shape != ShapePreset.Rectangle;
-            if (FullShape) Width = Height = 16;
+            if (FullShape && !LevelShape.Supported(Width, Height)) Width = Height = 16;
             BindMask();
         }
 
         // Delegates do not survive a Unity domain reload.
-        public void BindMask() => IsCellAllowed = Shape == ShapePreset.Rectangle ? null : p => Shape.Active(p);
+        public void BindMask() => IsCellAllowed = Shape == ShapePreset.Rectangle ? null : p => Shape.Active(p, Width);
 
         public LevelGenerationSettings(LevelGenerationProfile profile)
         {
@@ -124,16 +130,15 @@ namespace ArrowMaze.Levels.Editor
             int cells = CountAllowedCells();
             if (Full)
             {
-                if (Shape != ShapePreset.Rectangle && (Width != 16 || Height != 16))
-                    return "Hình đặc biệt cần đúng mask 16×16.";
-                // The strip fallback assumes complete pairs of identical rows or columns.
+                if (Shape != ShapePreset.Rectangle && !LevelShape.Supported(Width, Height))
+                    return "Hình đặc biệt cần lưới 16×16, 24×24 hoặc 32×32.";
                 if (cells != Shape.Cells(new Vector2Int(Width, Height))) return "Số ô không đúng với hình đã chọn.";
                 if (IsCellAllowed != null)
                     for (int y = 0; y < Height; y++)
                         for (int x = 0; x < Width; x++)
                         {
                             var point = new Vector2Int(x, y);
-                            if (IsCellAllowed(point) != Shape.Active(point)) return "Mask không khớp với hình đã chọn.";
+                            if (IsCellAllowed(point) != Shape.Active(point, Width)) return "Mask không khớp với hình đã chọn.";
                         }
                 if (HighestArrowCount != ArrowCount) return "Full Shape cần số mũi tên cố định.";
                 if (2 * ArrowCount > cells || ArrowCount * MaxArrowLength < cells)

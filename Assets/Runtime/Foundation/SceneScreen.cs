@@ -33,6 +33,9 @@ namespace ArrowMaze.Foundation
         [SerializeField] private Image[] hearts;
         [SerializeField] private Sprite heartFull, heartEmpty, heartBroken;
         private int shownHearts;
+        [Header("Counters"), Tooltip("To hide a counter, turn off its pill in the HUD.")]
+        [SerializeField] private Text remainingText;
+        [SerializeField] private Text availableText;
         [Header("Tutorial")]
         [SerializeField] private GameObject hint;
         [SerializeField] private RectTransform marker;
@@ -53,6 +56,7 @@ namespace ArrowMaze.Foundation
             if (!gameplay) return;
             gameplay.HeartsChanged += UpdateHearts;
             gameplay.ArrowFreed += OnFreed;
+            gameplay.ArrowEscaped += ShowCounters;
             gameplay.BoardReady += OnLoaded;
             gameplay.ReviveOffered += OnReviveOffered;
             gameplay.Revived += HidePopups;
@@ -65,6 +69,7 @@ namespace ArrowMaze.Foundation
             if (!gameplay) return;
             gameplay.HeartsChanged -= UpdateHearts;
             gameplay.ArrowFreed -= OnFreed;
+            gameplay.ArrowEscaped -= ShowCounters;
             gameplay.BoardReady -= OnLoaded;
             gameplay.ReviveOffered -= OnReviveOffered;
             gameplay.Revived -= HidePopups;
@@ -104,6 +109,7 @@ namespace ArrowMaze.Foundation
             HidePopups();
             status.text = index < 0 ? "TEST" : "LEVEL " + (index + 1);
             ShowHearts(gameplay.Hearts);
+            ShowCounters();
             ShowTutorial(index == 0 && !gameplay.TutorialDone);
         }
 
@@ -113,7 +119,18 @@ namespace ArrowMaze.Foundation
             marker.gameObject.SetActive(on);
         }
 
-        private void OnFreed(ArrowUnit unit) => ShowTutorial(false);
+        // A freed arrow opens paths at the tap, but stays in the remaining count until it is gone.
+        private void OnFreed(ArrowUnit unit)
+        {
+            ShowTutorial(false);
+            ShowCounters();
+        }
+
+        private void ShowCounters()
+        {
+            remainingText.text = gameplay.Remaining.ToString();
+            availableText.text = gameplay.AvailableMoves.ToString();
+        }
 
         private void Update()
         {

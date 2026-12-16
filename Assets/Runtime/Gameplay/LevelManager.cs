@@ -28,7 +28,18 @@ namespace ArrowMaze.Gameplay
         public GameplayState State { get; private set; } = GameplayState.Loading;
         public int Hearts => session?.hearts ?? 0;
         public bool TutorialDone => session is { tutorialDone: true };
-        public int Remaining => active;
+        public int Remaining => active; // an arrow counts until it has left the board
+        // Arrows a tap would free right now. Waiting arrows are left out: they leave on their own.
+        public int AvailableMoves
+        {
+            get
+            {
+                int count=0;
+                foreach(var arrow in arrows)
+                    if(!arrow.IsMoving && !session.penalized.Contains(arrow.Index) && grid.Scan(arrow.Cells[0],arrow.Direction,out _,out _))count++;
+                return count;
+            }
+        }
         public float ReviveSeconds => reviveSeconds;
         public int ReviveHearts => reviveHearts;
         // Real time, so leaving the app or changing Time.timeScale cannot stretch the offer.
@@ -42,6 +53,7 @@ namespace ArrowMaze.Gameplay
         public event Action<ArrowUnit> ArrowBlocked;
         public event Action<bool> ArrowHit; // at contact, true when a heart is lost. ArrowBlocked fires at the tap.
         public event Action<ArrowUnit> ArrowFreed;
+        public event Action ArrowEscaped; // off the board, Remaining is already lower
         public event Action ReviveOffered;
         public event Action Revived;
         public event Action LevelWon;
@@ -175,7 +187,7 @@ namespace ArrowMaze.Gameplay
         private void OnMotionFinished(ArrowUnit unit,bool escaped)
         {
             moving=Mathf.Max(0,moving-1);
-            if(escaped){active--;arrows.Remove(unit);Destroy(unit.gameObject);}
+            if(escaped){active--;arrows.Remove(unit);Destroy(unit.gameObject);ArrowEscaped?.Invoke();}
             else pendingTap=null;
             if(active==0)
             {

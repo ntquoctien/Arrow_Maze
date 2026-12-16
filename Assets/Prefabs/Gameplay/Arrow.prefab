@@ -168,7 +168,7 @@ MonoBehaviour:
   burst: {fileID: 118476646363805337}
   palette: {fileID: 11400000, guid: 03f1638af0d88d74188e9e4ca9b945dc, type: 2}
   speed: 45
-  bodyWidth: 0.26
+  bodyWidth: 0.2
   burstDuration: 0.3
   colorRestoreDuration: 0.2
   tipOffset: 0.45

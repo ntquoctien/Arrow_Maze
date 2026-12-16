@@ -47,7 +47,7 @@ namespace ArrowMaze.Levels.Editor
             using (new EditorGUILayout.HorizontalScope())
             {
                 GUILayout.Label($"Zoom {zoom:P0}", GUILayout.Width(80));
-                zoom = GUILayout.HorizontalSlider(zoom, .2f, 3f);
+                zoom = GUILayout.HorizontalSlider(zoom, .2f, 5f);
                 if (GUILayout.Button("Vừa lưới", GUILayout.Width(75)))
                 {
                     zoom = 1;
@@ -125,7 +125,7 @@ namespace ArrowMaze.Levels.Editor
                 if (!selection.Contains(i)) occupied.UnionWith(level.arrows[i].occupiedPositions);
             foreach (int i in selection)
                 foreach (var p in level.arrows[i].occupiedPositions)
-                    if (!Inside(p + delta, level.gridDimensions) || !level.editorShape.Active(p + delta) || !occupied.Add(p + delta)) return false;
+                    if (!Inside(p + delta, level.gridDimensions) || !level.editorShape.Active(p + delta, level.gridDimensions.x) || !occupied.Add(p + delta)) return false;
             return true;
         }
 

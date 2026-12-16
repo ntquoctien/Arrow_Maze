@@ -272,6 +272,7 @@ namespace ArrowMaze.Levels.Editor
             if (!showDetails) return;
             foreach (var error in a.ValidationErrors.Take(8)) EditorGUILayout.HelpBox(error, MessageType.Error);
             if (a.IsGeometryValid) DrawMetrics(a);
+            if (tab == Tab.Generate) DrawDiversity(data, a);
         }
 
         private static void DrawMetrics(LevelAnalysisResult a)

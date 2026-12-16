@@ -16,6 +16,9 @@ namespace ArrowMaze.Levels.Editor
         [SerializeField] private bool complete, showAdvanced;
         private LevelGenerationProfile[] presets;
         private Vector2 generatedScroll;
+        [System.NonSerialized] private LevelAnalysisResult diversitySource;
+        [System.NonSerialized] private LevelDiversity diversity;
+        private string batchSimilarity;
 
         private void EnableGenerate()
         {
@@ -28,6 +31,7 @@ namespace ArrowMaze.Levels.Editor
 
         private void ClearLevels()
         {
+            diversitySource = null;
             foreach (var l in levels) DestroyImmediate(l.Data);
             levels.Clear();
             analyses.Clear();
@@ -39,11 +43,13 @@ namespace ArrowMaze.Levels.Editor
         {
             var shape = settings?.Shape ?? ShapePreset.Rectangle;
             bool full = settings?.Full ?? false;
+            bool diverse = settings?.VisualDiversity ?? false;
             preset = index;
             settings = new LevelGenerationSettings(presets[index])
                 { LevelCount = settings?.LevelCount > 0 ? settings.LevelCount : 5, Seed = settings?.LevelCount > 0 ? settings.Seed : 1 };
             settings.SetShape(shape);
             settings.FullShape = full;
+            settings.VisualDiversity = diverse;
         }
 
         // The saved asset takes over once it exists, so later edits show up here and in the play test.
@@ -76,6 +82,8 @@ namespace ArrowMaze.Levels.Editor
                 preset, presets.Select(p => new GUIContent(p.Name)).ToArray());
             if (next != preset) UsePreset(next);
             DrawShapeSettings();
+            settings.VisualDiversity = EditorGUILayout.Toggle(new GUIContent("Visual Diversity Mode",
+                "Đa dạng nét vẽ và giảm mẫu lặp. Có thể thử thêm một ứng viên trong ngân sách."), settings.VisualDiversity);
             if (settings.Tier == DifficultyTier.Hard || settings.Tier == DifficultyTier.SuperHard)
             {
                 settings.ChallengeMode = EditorGUILayout.Toggle("Challenge Mode", settings.ChallengeMode);
@@ -171,6 +179,28 @@ namespace ArrowMaze.Levels.Editor
                 if (ColorButton("Lưu tất cả vào Pool", "Lưu mọi level chưa lưu trong danh sách", SaveColor, 24))
                     foreach (var l in levels)
                         if (!l.Exported) SaveToPool(l);
+        }
+
+        private void DrawDiversity(LevelData data, LevelAnalysisResult analysis)
+        {
+            if (selected < 0 || selected >= levels.Count || !analysis.IsGeometryValid) return;
+            var picked = levels[selected];
+            if (!settings.VisualDiversity && !picked.Diverse) return;
+            if (diversitySource != analysis)
+            {
+                diversitySource = analysis;
+                diversity = new LevelDiversity(data);
+                var others = levels.Select(Current).Where(l => l && l != data && AnalysisOf(l).IsGeometryValid)
+                    .Select(l => diversity.Similarity(new LevelDiversity(l))).ToList();
+                batchSimilarity = others.Count == 0 ? "—" : others.Average().ToString("P1");
+            }
+            Row("Shape Diversity", $"{diversity.ShapeDiversity:P1}", "Trung bình tỷ lệ hình riêng ở các nhóm 2–3, 4–6, 7–10 và 11+ ô");
+            Row("Length Diversity", $"{diversity.LengthDiversity:P1}", "Xác suất hai lượt chọn ngẫu nhiên có độ dài khác nhau");
+            Row("Dominant Shape Ratio", $"{diversity.Dominant:P1}");
+            Row("Repetitive Pattern Ratio", $"{diversity.Zigzag:P1}", "Tỷ lệ mũi tên có đoạn zigzag đều");
+            Row("Parallel Ratio", $"{diversity.Parallel:P1}", "Tỷ lệ ô nằm trên hai nét chạy thẳng sát nhau từ bốn ô trở lên");
+            Row("Batch Similarity", batchSimilarity, "Độ giống trung bình với các level còn lại trong đợt");
+            Row("Fallback (chia dải)", $"{(picked.Repacked ? "Có" : "Không")} · {picked.Mutations} lần sửa");
         }
 
         private void DrawGeneratedActions(GeneratedLevel picked)

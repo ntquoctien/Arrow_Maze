@@ -251,7 +251,10 @@ namespace ArrowMaze.Gameplay
             boardCamera.orthographic=true;
             baseSize=screen.y*.5f*Mathf.Max((board.x+boardMargin)/Mathf.Max(1,area.width),(board.y+boardMargin)/Mathf.Max(1,area.height));
             float cellsAcross=area.width*2*baseSize/screen.y; // at 1x
-            zoomLimit=Mathf.Clamp(Mathf.Max(cellsAcross/minCellsAcross,smallBoardMaxZoom),minZoom,maxZoom);
+            // Keep the configured cap through 16 cells. Larger boards can show about eight cells across.
+            float cap=Mathf.Min(5f,Mathf.Max(maxZoom,cellsAcross/8f));
+            if(Mathf.Max(board.x,board.y)<=16)cap=Mathf.Min(5f,maxZoom);
+            zoomLimit=Mathf.Clamp(Mathf.Max(cellsAcross/minCellsAcross,smallBoardMaxZoom),minZoom,cap);
             targetZoom=ClampZoom(targetZoom);
             Place(center,ClampZoom(zoom));
         }

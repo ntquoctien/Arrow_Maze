@@ -284,11 +284,11 @@ namespace ArrowMaze.Levels.Editor
             var e = Event.current;
             if (e.type == EventType.ScrollWheel && e.control && area.Contains(e.mousePosition) && !moving && draft.Count == 0)
             {
-                zoom = Mathf.Clamp(zoom - e.delta.y * .05f, .2f, 3f);
+                zoom = Mathf.Clamp(zoom - e.delta.y * .05f, .2f, 5f);
                 e.Use();
                 Repaint();
             }
-            float cell = Mathf.Max(8, zoom * Mathf.Min(100, (area.width - 2 * margin) / size.x, (area.height - 2 * margin) / size.y));
+            float cell = Mathf.Max(1, zoom * Mathf.Min(100, (area.width - 2 * margin) / size.x, (area.height - 2 * margin) / size.y));
             var content = new Rect(0, 0, Mathf.Max(cell * size.x + 2 * margin, area.width - 16), Mathf.Max(cell * size.y + 2 * margin, area.height - 16));
             boardScroll = GUI.BeginScrollView(area, boardScroll, content);
             var board = new Rect(0, 0, cell * size.x, cell * size.y) { center = content.center };
@@ -475,7 +475,7 @@ namespace ArrowMaze.Levels.Editor
                 else if (e.button == 0)
                 {
                     SelectOnly(owner);
-                    if (owner < 0 && tool == EditTool.Draw && level.editorShape.Active(p)) draft.Add(p);
+                    if (owner < 0 && tool == EditTool.Draw && level.editorShape.Active(p, level.gridDimensions.x)) draft.Add(p);
                 }
             }
             else if (draft.Count > 0 && e.button == 0)
@@ -488,7 +488,7 @@ namespace ArrowMaze.Levels.Editor
                 while (draft[^1] != p)
                 {
                     var next = draft[^1] + delta;
-                    if (!level.editorShape.Active(next) || draft.Contains(next) || level.arrows.Exists(a => a.occupiedPositions.Contains(next))) break;
+                    if (!level.editorShape.Active(next, level.gridDimensions.x) || draft.Contains(next) || level.arrows.Exists(a => a.occupiedPositions.Contains(next))) break;
                     draft.Add(next);
                 }
             }
