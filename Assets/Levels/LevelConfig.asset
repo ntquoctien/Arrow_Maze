@@ -14,26 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levels:
   - levelDefinition: {fileID: 11400000, guid: 9bc37ccde7eb58c409960b175af89095, type: 2}
-    type: 0
-  - levelDefinition: {fileID: 11400000, guid: 81efce5d862200d4484b6a088fc318a6, type: 2}
     type: 1
-  - levelDefinition: {fileID: 11400000, guid: d38bbdc0faba466469a3c172a87dca6e, type: 2}
+  - levelDefinition: {fileID: 11400000, guid: a801eab981ca61545a50f1273438f220, type: 2}
     type: 2
-  - levelDefinition: {fileID: 11400000, guid: 47fb9709c60d2a54691a53e3fea75d20, type: 2}
-    type: 3
-  - levelDefinition: {fileID: 11400000, guid: 91e30088842274e41811212b8b3d6b6a, type: 2}
-    type: 4
+  - levelDefinition: {fileID: 11400000, guid: a365401a5e3aab24296c4ba351e36b87, type: 2}
+    type: 2
   - levelDefinition: {fileID: 11400000, guid: b5be94390907f054b952ef5e8a1ea07a, type: 2}
-    type: 4
-  - levelDefinition: {fileID: 11400000, guid: 2168ef9294c2bbf49a2b42c2c63ffe4a, type: 2}
-    type: 4
-  - levelDefinition: {fileID: 11400000, guid: c7ffdad463ce20841b6eed7a6a17f23f, type: 2}
-    type: 4
-  - levelDefinition: {fileID: 11400000, guid: 3b33911e1cb90374789671eb6764f9db, type: 2}
-    type: 4
+    type: 3
   - levelDefinition: {fileID: 11400000, guid: ef6fdd8b38d2afd41beeef8e7ffa09a9, type: 2}
-    type: 4
-  - levelDefinition: {fileID: 11400000, guid: 66902b5fd97775b4abf01df3a2f5f270, type: 2}
-    type: 4
-  - levelDefinition: {fileID: 11400000, guid: 66902b5fd97775b4abf01df3a2f5f270, type: 2}
     type: 4

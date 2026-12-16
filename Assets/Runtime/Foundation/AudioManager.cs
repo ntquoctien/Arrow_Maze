@@ -7,7 +7,8 @@ namespace ArrowMaze.Foundation
     public enum Sfx
     {
         UiClick, PopupOpen, ArrowEscape, ArrowBlocked, HeartLost, HeartRestore,
-        CountdownTick, LevelWin, LevelLose, CampaignComplete
+        CountdownTick, LevelWin, LevelLose, CampaignComplete,
+        ToggleOn, ToggleOff
     }
 
     // Lives in Loading, which every run passes through, and survives scene changes.
@@ -93,7 +94,7 @@ namespace ArrowMaze.Foundation
         public static void Play(Sfx id)
         {
             if (!instance || !GameSettings.IsOn(SettingKind.Sfx)) return;
-            var source = id is Sfx.UiClick or Sfx.PopupOpen ? instance.uiSource : instance.gameSource;
+            var source = id is Sfx.UiClick or Sfx.PopupOpen or Sfx.ToggleOn or Sfx.ToggleOff ? instance.uiSource : instance.gameSource;
             foreach (var sound in instance.sounds)
                 if (sound.id == id && sound.clip) source.PlayOneShot(sound.clip, sound.volume);
         }

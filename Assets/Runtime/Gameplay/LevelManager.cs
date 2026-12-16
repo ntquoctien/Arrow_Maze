@@ -27,7 +27,7 @@ namespace ArrowMaze.Gameplay
         private BoardSave session; // live state of this attempt, changed only when a move is confirmed
         public GameplayState State { get; private set; } = GameplayState.Loading;
         public int Hearts => session?.hearts ?? 0;
-        public bool TutorialDone => session is { tutorialDone: true };
+        private bool TutorialDone => session is { tutorialDone: true };
         public int Remaining => active; // an arrow counts until it has left the board
         // Arrows a tap would free right now. Waiting arrows are left out: they leave on their own.
         public int AvailableMoves
@@ -93,7 +93,7 @@ namespace ArrowMaze.Gameplay
             }
             active=arrows.Count;
             if(active==0){ClearBoard();Debug.LogError("Empty board",this);return;}
-            if(gridVisualizer)gridVisualizer.Build(data.gridDimensions,grid);
+            if(gridVisualizer)gridVisualizer.Build(data,grid);
             if(Persists && saved==null)Progress.SaveBoard(session);
             boardView.Show(data.gridDimensions,data==shown);
             shown=data;
@@ -208,16 +208,19 @@ namespace ArrowMaze.Gameplay
                 TryArrow(next);
             }
         }
-        public bool TryHint(out Vector2 screenPoint)
+        // The tutorial shows until the first arrow is freed.
+        public bool InTutorial => levelService.CurrentLevelIndex==0 && !TutorialDone;
+        public bool TryHint(out Vector2 screenPoint) => HintArrow(out screenPoint);
+        private ArrowUnit HintArrow(out Vector2 screenPoint)
         {
             foreach(var arrow in arrows)
             {
                 if(arrow.IsMoving || !grid.Scan(arrow.Cells[0],arrow.Direction,out _,out _))continue;
                 screenPoint=boardView.WorldToScreen(arrow.Cells[0]);
-                if(boardView.InView(screenPoint))return true;
+                if(boardView.InView(screenPoint))return arrow;
             }
             screenPoint=default;
-            return false;
+            return null;
         }
 
         private ArrowUnit Pick(Vector2 point)
@@ -253,6 +256,7 @@ namespace ArrowMaze.Gameplay
         private void Tap(Vector2 point)
         {
             var target=Pick(point);
+            if(InTutorial && target!=HintArrow(out _))return; // only the arrow under the hand
             if(moving==0) TryArrow(target);
             // Buffer one clear tutorial tap without running two animations together.
             else if(levelService.CurrentLevelIndex==0 && !pendingTap && target && !target.IsMoving &&

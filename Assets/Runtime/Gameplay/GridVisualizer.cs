@@ -1,25 +1,22 @@
 using System.Collections.Generic;
+using ArrowMaze.Levels;
 using DG.Tweening;
 using UnityEngine;
 
 namespace ArrowMaze.Gameplay
 {
-    // Draws one dot per cell. GridSystem owns occupancy, this only reads it when a board is built.
+    // Draws the dots arrows leave behind. GridSystem owns occupancy, this only reads it when a board is built.
     public sealed class GridVisualizer : MonoBehaviour
     {
         [SerializeField] private Transform dotsRoot;
         [SerializeField] private bool showGrid=true;
-        [Header("Board card")]
-        [Tooltip("Sliced sprites resized to the board. The last one is the card, the others show around it as frame and shadow.")]
-        [SerializeField] private Transform cardRoot;
-        [SerializeField] private SpriteRenderer[] cards;
-        [SerializeField, Min(0f)] private float cardPadding=.7f;
-        [SerializeField, Min(0f)] private float frameWidth=.08f;
+        [Tooltip("Off: dots appear only where an arrow has left. On: cells that never had an arrow show one from the start.")]
+        [SerializeField] private bool showEmptyCells=false;
         [Header("Dot")]
         [SerializeField] private Sprite dotSprite;
         [SerializeField] private Material dotMaterial;
         [Tooltip("Diameter in cells.")]
-        [SerializeField, Range(.02f,1f)] private float dotSize=.16f;
+        [SerializeField, Range(.02f,1f)] private float dotSize=.11f;
         [SerializeField] private Color dotColor=new(.42f,.5f,.66f);
         [SerializeField, Range(0f,1f)] private float dotOpacity=.6f;
         [SerializeField] private string sortingLayer="Default";
@@ -34,14 +31,14 @@ namespace ArrowMaze.Gameplay
         private Vector2Int size;
         private Vector3 RestScale => Vector3.one*(dotSize/dotSprite.bounds.size.x);
 
-        public void Build(Vector2Int dimensions,GridSystem grid)
+        public void Build(LevelData data,GridSystem grid)
         {
             Clear();
             if(!dotsRoot||!dotSprite){Debug.LogError("Grid visualizer references missing",this);return;}
-            size=dimensions;
-            for(int i=0;i<cards.Length;i++)
-                cards[i].size=size+Vector2.one*(cardPadding+(i<cards.Length-1 ? frameWidth*2 : 0));
-            if(cardRoot)cardRoot.localPosition=(Vector2)(size-Vector2Int.one)*.5f;
+            size=data.gridDimensions;
+            // From the level, not the grid: a restored board has dots where arrows left earlier.
+            var arrowCells=new HashSet<Vector2Int>();
+            foreach(var arrow in data.arrows)arrowCells.UnionWith(arrow.occupiedPositions);
             for(int i=0;i<size.x*size.y;i++)
             {
                 if(i==dots.Count)
@@ -56,7 +53,7 @@ namespace ArrowMaze.Gameplay
                 dot.transform.localPosition=(Vector2)cell;
                 // A dot under an arrow stays hidden until the tail leaves its cell.
                 dot.transform.localScale=grid.At(cell) ? Vector3.zero : RestScale;
-                dot.gameObject.SetActive(true);
+                dot.gameObject.SetActive(showEmptyCells||arrowCells.Contains(cell));
             }
         }
 
@@ -70,6 +67,7 @@ namespace ArrowMaze.Gameplay
         {
             if(cell.x<0||cell.y<0||cell.x>=size.x||cell.y>=size.y)return;
             var dot=dots[cell.y*size.x+cell.x].transform;
+            if(!dot.gameObject.activeSelf)return; // a cell on the way out that never had an arrow
             Vector3 rest=(Vector2)cell, peak=rest+(Vector3)(Vector2)direction*popOffset;
             dot.DOKill();
             DOTween.Sequence()

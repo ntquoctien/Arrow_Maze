@@ -81,6 +81,12 @@ MonoBehaviour:
   - id: 9
     clip: {fileID: 8300000, guid: 6040d080b3ce13241b6996366ef88b30, type: 3}
     volume: 1
+  - id: 10
+    clip: {fileID: 8300000, guid: f7058a247e4e57e46a26dbe979640c25, type: 3}
+    volume: 0.7
+  - id: 11
+    clip: {fileID: 8300000, guid: 121435ca38844fa46974b13f05213338, type: 3}
+    volume: 0.7
   musicSource: {fileID: 3536280659251650599}
   uiSource: {fileID: 7263648220693926886}
   gameSource: {fileID: 6179360692478733064}

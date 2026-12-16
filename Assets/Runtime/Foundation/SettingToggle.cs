@@ -30,7 +30,9 @@ namespace ArrowMaze.Foundation
         private void OnChanged(bool on)
         {
             GameSettings.Set(kind, on);
-            AudioManager.Play(Sfx.UiClick); // after Set, so turning sound on is heard and turning it off is not
+            // After Set, so turning sound or vibration on is felt at once and turning it off is not.
+            AudioManager.Play(on ? Sfx.ToggleOn : Sfx.ToggleOff);
+            if (kind == SettingKind.Vibration && on) Haptics.Vibrate(30, 90);
             Show(on);
         }
 

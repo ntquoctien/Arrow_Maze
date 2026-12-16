@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace ArrowMaze.Levels.Editor
+namespace ArrowMaze.Levels
 {
     public enum DifficultyTier { Easy, Normal, Hard, SuperHard }
 

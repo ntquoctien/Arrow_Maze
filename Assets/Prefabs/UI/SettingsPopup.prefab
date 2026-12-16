@@ -218,7 +218,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 21fe7c581ad579c43a7c30146bec7285, type: 3}
+    m_Font: {fileID: 12800000, guid: 2d7332af8a8016b488d6929517727109, type: 3}
     m_FontSize: 68
     m_FontStyle: 0
     m_BestFit: 0
@@ -800,7 +800,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 21fe7c581ad579c43a7c30146bec7285, type: 3}
+    m_Font: {fileID: 12800000, guid: 2d7332af8a8016b488d6929517727109, type: 3}
     m_FontSize: 33
     m_FontStyle: 0
     m_BestFit: 0
@@ -879,7 +879,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 21fe7c581ad579c43a7c30146bec7285, type: 3}
+    m_Font: {fileID: 12800000, guid: 2d7332af8a8016b488d6929517727109, type: 3}
     m_FontSize: 33
     m_FontStyle: 0
     m_BestFit: 0
@@ -1182,7 +1182,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 21fe7c581ad579c43a7c30146bec7285, type: 3}
+    m_Font: {fileID: 12800000, guid: 2d7332af8a8016b488d6929517727109, type: 3}
     m_FontSize: 33
     m_FontStyle: 0
     m_BestFit: 0
@@ -1628,7 +1628,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 21fe7c581ad579c43a7c30146bec7285, type: 3}
+    m_Font: {fileID: 12800000, guid: 2d7332af8a8016b488d6929517727109, type: 3}
     m_FontSize: 34
     m_FontStyle: 0
     m_BestFit: 0
@@ -2077,7 +2077,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 21fe7c581ad579c43a7c30146bec7285, type: 3}
+    m_Font: {fileID: 12800000, guid: 2d7332af8a8016b488d6929517727109, type: 3}
     m_FontSize: 34
     m_FontStyle: 0
     m_BestFit: 0
@@ -2233,7 +2233,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 21fe7c581ad579c43a7c30146bec7285, type: 3}
+    m_Font: {fileID: 12800000, guid: 2d7332af8a8016b488d6929517727109, type: 3}
     m_FontSize: 34
     m_FontStyle: 0
     m_BestFit: 0

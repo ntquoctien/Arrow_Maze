@@ -36,6 +36,7 @@ namespace ArrowMaze.Foundation
         [Header("Counters"), Tooltip("To hide a counter, turn off its pill in the HUD.")]
         [SerializeField] private Text remainingText;
         [SerializeField] private Text availableText;
+        [SerializeField] private Text difficultyText;
         [Header("Tutorial")]
         [SerializeField] private GameObject hint;
         [SerializeField] private RectTransform marker;
@@ -110,7 +111,10 @@ namespace ArrowMaze.Foundation
             status.text = index < 0 ? "TEST" : "LEVEL " + (index + 1);
             ShowHearts(gameplay.Hearts);
             ShowCounters();
-            ShowTutorial(index == 0 && !gameplay.TutorialDone);
+            var tier = LevelAnalyzer.Analyze(data).DifficultyTier;
+            difficultyText.transform.parent.gameObject.SetActive(tier.HasValue); // null for an unsolvable test level
+            difficultyText.text = tier == DifficultyTier.SuperHard ? "SUPER\u00A0HARD" : tier.ToString().ToUpperInvariant();
+            ShowTutorial(gameplay.InTutorial);
         }
 
         private void ShowTutorial(bool on)

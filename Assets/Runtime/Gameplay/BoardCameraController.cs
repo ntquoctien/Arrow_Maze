@@ -15,6 +15,8 @@ namespace ArrowMaze.Gameplay
         [SerializeField] private Camera boardCamera;
         [Tooltip("UI area left free for the board. At 1x the whole board fits inside it.")]
         [SerializeField] private RectTransform boardArea;
+        [Tooltip("Largest cell at 1x in canvas units, so small boards do not fill Board Area.")]
+        [SerializeField, Min(1)] private float maxCellSize=110f;
         [Tooltip("Free space around the board, in cells. Also how far the view can pan past the board edge, half on each side.")]
         [SerializeField, Min(0)] private float boardMargin=1f;
         [Tooltip("Optional. Shown only while the view is zoomed in.")]
@@ -89,7 +91,7 @@ namespace ArrowMaze.Gameplay
         public Vector2 WorldToScreen(Vector2 world) => area.center+(world-center)/UnitsPerPixel;
         private Vector2 ScreenToWorld(Vector2 point) => center+(point-area.center)*UnitsPerPixel;
 
-        // The board may reach the side edges of the screen, but never the HUD above or below Board Area.
+        // The board may reach the side edges of the screen, but never the HUD above or the space below Board Area.
         public bool InView(Vector2 point) =>
             point.y>=area.yMin && point.y<=area.yMax && point.x>=0 && point.x<=screen.x;
 
@@ -249,8 +251,9 @@ namespace ArrowMaze.Gameplay
             area=AreaOnScreen();
             screen=new Vector2Int(Screen.width,Screen.height);
             boardCamera.orthographic=true;
-            baseSize=screen.y*.5f*Mathf.Max((board.x+boardMargin)/Mathf.Max(1,area.width),(board.y+boardMargin)/Mathf.Max(1,area.height));
-            float cellsAcross=area.width*2*baseSize/screen.y; // at 1x
+            var shown=board+Vector2.one*boardMargin;
+            baseSize=screen.y*.5f*Mathf.Max(shown.x/Mathf.Max(1,area.width),shown.y/Mathf.Max(1,area.height),1/(maxCellSize*boardArea.lossyScale.x));
+            float cellsAcross=shown.x; // at 1x
             // Keep the configured cap through 16 cells. Larger boards can show about eight cells across.
             float cap=Mathf.Min(5f,Mathf.Max(maxZoom,cellsAcross/8f));
             if(Mathf.Max(board.x,board.y)<=16)cap=Mathf.Min(5f,maxZoom);
