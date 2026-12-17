@@ -28,7 +28,7 @@ Hệ thống đánh giá độ khó vẫn chủ yếu dựa trên cấu trúc m�
 
 Màn 1 được thiết kế để giúp người chơi làm quen với cơ chế chính. Board 5×5 có 3 mũi tên, cả ba đều có thể giải được ngay từ đầu. Em cũng gắn thêm tutorial để hướng dẫn người chơi.
 
-Màn 5 khó hơn chủ yếu do cấu trúc phụ thuộc giữa các mũi tên, không chỉ vì kích thước board lớn hơn. Ngay từ đầu chỉ 4 trong tổng số 55 mũi tên có thể thoát, có mũi tên bị tới 10 mũi tên khác chắn trên đường đi. Người chơi phải quan sát hướng mũi tên, xác định vật cản và suy luận thứ tự giải các mũi tên.
+Màn 5 khó hơn chủ yếu do cấu trúc phụ thuộc giữa các mũi tên, không chỉ vì kích thước board lớn hơn. Ngay từ đầu chỉ 6 trong tổng số 162 mũi tên có thể thoát, có mũi tên bị tới 18 mũi tên khác chắn trên đường đi. Người chơi phải quan sát hướng mũi tên, xác định vật cản và suy luận thứ tự giải các mũi tên.
 
 ### So sánh năm màn chơi
 
@@ -37,13 +37,13 @@ Số liệu được đo trực tiếp từ dữ liệu năm màn trong LevelCon
 | Tiêu chí | Màn 1 | Màn 2 | Màn 3 | Màn 4 | Màn 5 |
 |---|---:|---:|---:|---:|---:|
 | Nhãn trên HUD | Easy | Easy | Normal | Hard | Super Hard |
-| Kích thước board | 5×5 | 10×12 | 31×31 | 20×24 | 23×25 |
-| Số mũi tên | 3 | 10 | 23 | 50 | 55 |
-| Số mũi tên giải được sớm | 3/3 (100%) | 3/10 (30%) | 9/23 (39%) | 5/50 (10%) | 4/55 (7%) |
-| Số tầng phụ thuộc | 1 | 7 | 5 | 18 | 14 |
-| Số mũi tên chắn đường nhiều nhất | 0 | 3 | 9 | 9 | 10 |
-| Số lần gấp khúc trung bình | 1,3 | 4,4 | 1,3 | 5,0 | 5,5 |
-| Tỷ lệ ô có mũi tên | 68% | 96% | 28% | 96% | 97% |
+| Kích thước board | 5×5 | 10×12 | 31×31 | 23×25 | 35×49 |
+| Số mũi tên | 3 | 10 | 23 | 55 | 162 |
+| Số mũi tên giải được sớm | 3/3 (100%) | 3/10 (30%) | 9/23 (39%) | 4/55 (7%) | 6/162 (4%) |
+| Số tầng phụ thuộc | 1 | 7 | 5 | 14 | 40 |
+| Số mũi tên chắn đường nhiều nhất | 0 | 3 | 9 | 10 | 18 |
+| Số lần gấp khúc trung bình | 1,3 | 4,4 | 1,3 | 5,5 | 4,5 |
+| Tỷ lệ ô có mũi tên | 68% | 96% | 28% | 97% | 99,8% |
 
 - **Số tầng phụ thuộc:** số lượt cần để gỡ hết board, nếu mỗi lượt gỡ tất cả mũi tên đang thoát được.
 - **Số mũi tên chắn đường nhiều nhất:** số mũi tên khác nằm trên đường thoát của mũi tên bị chặn nhiều nhất lúc bắt đầu.
