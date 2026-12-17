@@ -167,11 +167,16 @@ MonoBehaviour:
   head: {fileID: 9081841375518626844}
   burst: {fileID: 118476646363805337}
   palette: {fileID: 11400000, guid: 03f1638af0d88d74188e9e4ca9b945dc, type: 2}
-  speed: 45
-  bodyWidth: 0.2
+  speed: 35
+  bodyWidth: 0.22
   burstDuration: 0.3
   colorRestoreDuration: 0.2
   tipOffset: 0.45
+  tapFlashSeconds: 0.18
+  hitFlashSeconds: 0.4
+  hitFlashCount: 2
+  flashBrightness: 0.5
+  flashScale: 0.3
 --- !u!1 &6311730537102448451
 GameObject:
   m_ObjectHideFlags: 0

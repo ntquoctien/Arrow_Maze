@@ -184,6 +184,8 @@ namespace ArrowMaze.Gameplay
                 float target=pathLength+Mathf.Max(ahead,2)+1;
                 while(travel<target)
                 {
+                    // The view can be wider than the board, so the whole arrow keeps going until it is off screen.
+                    target=Mathf.Max(target,pathLength+ViewDistance());
                     travel=Mathf.Min(target,travel+speed*Time.deltaTime);Render(travel);
                     for(;left<cells.Count+ahead&&travel>=CellArc(left)+TailLag;left++)
                         TailLeftCell?.Invoke(CellAt(left),CellAt(left+1)-CellAt(left));
@@ -205,6 +207,17 @@ namespace ArrowMaze.Gameplay
         // Index runs from the tail through the head, then along the straight exit path.
         private Vector2Int CellAt(int i) => i<cells.Count ? cells[cells.Count-1-i] : cells[0]+direction*(i-cells.Count+1);
         private float CellArc(int i) => i<cells.Count ? cellArcs[i] : pathLength+i-cells.Count+1;
+        // Distance from the head's cell to just past the camera's visible edge, along the exit direction, in cells.
+        private float ViewDistance()
+        {
+            var cam=Camera.main;
+            if(!cam||!cam.orthographic)return 0;
+            var world=new Vector3(cells[0].x,cells[0].y); // the line is drawn in world space, one unit per cell
+            float halfH=cam.orthographicSize,halfW=halfH*cam.aspect;
+            var c=cam.transform.position;
+            float edge=direction.x>0?c.x+halfW-world.x:direction.x<0?world.x-(c.x-halfW):direction.y>0?c.y+halfH-world.y:world.y-(c.y-halfH);
+            return Mathf.Max(0,edge)+tipOffset+1;
+        }
         private int gridDistance()
         {
             int n=0;for(var p=cells[0]+direction;grid.Inside(p);p+=direction)n++;return n;
