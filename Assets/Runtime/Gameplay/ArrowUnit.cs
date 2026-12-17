@@ -19,6 +19,14 @@ namespace ArrowMaze.Gameplay
         [SerializeField, Min(0)] private float colorRestoreDuration=.2f;
         [Tooltip("Distance from the end of the line to the visible tip, in cells.")]
         [SerializeField] private float tipOffset=.45f;
+        [Header("Flash")]
+        [SerializeField, Min(.01f)] private float tapFlashSeconds=.18f;
+        [SerializeField, Min(.01f)] private float hitFlashSeconds=.4f;
+        [SerializeField, Min(1)] private int hitFlashCount=2;
+        [Tooltip("How far the color moves toward white at the peak.")]
+        [SerializeField, Range(0,1)] private float flashBrightness=.5f;
+        [Tooltip("Extra thickness of the line and head at the peak.")]
+        [SerializeField, Range(0,1)] private float flashScale=.3f;
         private readonly List<Vector2Int> cells=new();
         private readonly List<Vector3> track=new();
         private readonly List<float> distances=new();
@@ -27,6 +35,8 @@ namespace ArrowMaze.Gameplay
         private float pathLength, travel;
         private Vector2Int direction;
         private Color baseColor, currentColor;
+        private Vector3 headScale;
+        private float glow; // 0 at rest, 1 at the peak of a flash
         private const float TailLag=.25f; // cells the tail clears before its dot shows
         private const float CornerRadius=.3f;
         private const int CornerSteps=8; // even, so the middle step is the cell center
@@ -50,6 +60,7 @@ namespace ArrowMaze.Gameplay
             if(Mathf.Abs(direction.x)+Mathf.Abs(direction.y)!=1 || !grid.Register(cells,this))return false;
             // Index comes from LevelData, so a restored board keeps its colors.
             baseColor=palette.Resolve(index, definition.arrowColor);
+            headScale=head.transform.localScale;
             SetColor(wasBlocked ? palette.blockedColor : baseColor);
             burst.gameObject.SetActive(false);
             body.startWidth=body.endWidth=bodyWidth;
@@ -59,13 +70,40 @@ namespace ArrowMaze.Gameplay
         private void SetColor(Color color)
         {
             currentColor=color;
-            body.startColor=body.endColor=head.color=color;
+            body.startColor=body.endColor=head.color=Color.Lerp(color,Color.white,flashBrightness*glow);
+        }
+
+        // Grows from the tail to the head. Hidden until the delay is over.
+        public void Appear(float delay,float seconds,Ease ease)
+        {
+            body.enabled=head.enabled=false;
+            DOVirtual.Float(.15f,pathLength,seconds,end=>
+            {
+                body.enabled=head.enabled=true;
+                Draw(0,end);
+            }).SetDelay(delay).SetEase(ease).SetTarget(body).SetLink(gameObject);
+        }
+
+        public void FlashTap() => Flash(tapFlashSeconds,1);
+
+        // A new flash replaces the one still running.
+        private void Flash(float seconds,int count)
+        {
+            DOTween.Kill(head);
+            DOVirtual.Float(0,count,seconds,t=>
+            {
+                glow=Mathf.Abs(Mathf.Sin(t*Mathf.PI));
+                body.startWidth=body.endWidth=bodyWidth*(1+flashScale*glow);
+                head.transform.localScale=headScale*(1+flashScale*glow);
+                SetColor(currentColor);
+            }).SetEase(Ease.Linear).SetTarget(head).SetLink(gameObject);
         }
 
         // The arrow turns red where it hits and stays red until its path is clear. The blocking arrow keeps its color.
         private void ShowHit()
         {
             SetColor(palette.blockedColor);
+            Flash(hitFlashSeconds,hitFlashCount);
             var mark=burst.transform;
             mark.DOKill();
             mark.localPosition=head.transform.localPosition+new Vector3(direction.x,direction.y)*tipOffset;
@@ -113,9 +151,9 @@ namespace ArrowMaze.Gameplay
                 if(distance<=distances[i])return Vector3.Lerp(track[i-1],track[i],Mathf.InverseLerp(distances[i-1],distances[i],distance));
             return track[track.Count-1];
         }
-        private void Render(float amount)
+        private void Render(float amount) => Draw(amount,pathLength+amount);
+        private void Draw(float start,float end)
         {
-            float start=amount,end=pathLength+amount;
             var points=new List<Vector3>{Sample(start)};
             for(int i=1;i<distances.Count;i++) if(distances[i]>start&&distances[i]<end)points.Add(track[i]);
             points.Add(Sample(end));body.positionCount=points.Count;body.SetPositions(points.ToArray());
@@ -128,6 +166,7 @@ namespace ArrowMaze.Gameplay
         public bool TryMove()
         {
             if(IsMoving||grid==null)return false;
+            DOTween.Complete(body); // a move always starts from the full arrow
             bool clear=grid.Scan(cells[0],direction,out _,out int free);
             bool firstBlocked=!clear&&!WasBlocked;
             if(clear&&WasBlocked)RestoreColor();

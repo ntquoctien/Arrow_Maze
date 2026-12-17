@@ -134,3 +134,5 @@ InitTestScene*.unity*
 *.pem
 google-services.json
 google-services.json.meta
+INTERVIEW_PREP.md
+AI_USAGE_LOG.md

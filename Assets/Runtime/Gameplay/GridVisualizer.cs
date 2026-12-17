@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using ArrowMaze.Levels;
 using DG.Tweening;
@@ -26,6 +27,16 @@ namespace ArrowMaze.Gameplay
         [SerializeField, Min(0f)] private float popOffset=.2f;
         [SerializeField, Min(0f)] private float popUpDuration=.15f;
         [SerializeField, Min(0f)] private float popDownDuration=.25f;
+        [Header("Wave when the board is cleared")]
+        [Tooltip("Time for the wave to run from the center to the farthest dot, on any board size.")]
+        [SerializeField, Min(0f)] private float waveTravelSeconds=.8f;
+        [Tooltip("How long each dot shakes once the wave reaches it.")]
+        [SerializeField, Min(.01f)] private float waveShakeSeconds=.6f;
+        [Tooltip("Swings of each dot, fading out.")]
+        [SerializeField, Min(.5f)] private float waveSwings=2f;
+        [SerializeField, Min(1f)] private float waveScale=3f;
+        [Tooltip("Distance a dot moves away from the center, in cells.")]
+        [SerializeField, Range(0f,.5f)] private float waveOffset=.25f;
 
         private readonly List<SpriteRenderer> dots=new();
         private Vector2Int size;
@@ -59,6 +70,7 @@ namespace ArrowMaze.Gameplay
 
         public void Clear()
         {
+            this.DOKill(); // a wave cut short never reports that it finished
             size=Vector2Int.zero;
             foreach(var dot in dots) if(dot){dot.transform.DOKill();dot.gameObject.SetActive(false);}
         }
@@ -76,6 +88,28 @@ namespace ArrowMaze.Gameplay
                 .Append(dot.DOScale(RestScale,popDownDuration).SetEase(Ease.InOutSine))
                 .Join(dot.DOLocalMove(rest,popDownDuration).SetEase(Ease.InOutSine))
                 .SetTarget(dot).SetLink(dot.gameObject);
+        }
+
+        public void PlayWave(Action finished)
+        {
+            this.DOKill();
+            var middle=(Vector2)(size-Vector2Int.one)*.5f;
+            float farthest=Mathf.Max(.5f,middle.magnitude);
+            for(int i=0;i<size.x*size.y;i++)dots[i].transform.DOKill();
+            float total=waveTravelSeconds+waveShakeSeconds;
+            DOVirtual.Float(0,total,total,time=>
+            {
+                for(int i=0;i<size.x*size.y;i++)
+                {
+                    if(!dots[i].gameObject.activeSelf)continue;
+                    var cell=new Vector2(i%size.x,i/size.x);
+                    var away=cell-middle;
+                    float age=Mathf.Clamp01((time-waveTravelSeconds*away.magnitude/farthest)/waveShakeSeconds);
+                    float swing=Mathf.Sin(age*waveSwings*2*Mathf.PI)*(1-age);
+                    dots[i].transform.localPosition=cell+away.normalized*(waveOffset*swing);
+                    dots[i].transform.localScale=RestScale*Mathf.Max(0,1+(waveScale-1)*swing);
+                }
+            }).SetEase(Ease.Linear).SetTarget(this).SetLink(gameObject).OnComplete(()=>finished());
         }
 
         private void Style(SpriteRenderer dot)

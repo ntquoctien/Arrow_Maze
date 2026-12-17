@@ -21,6 +21,8 @@ namespace ArrowMaze.Levels
         // Set once the geometry is valid.
         public int ArrowCount, OccupiedCellCount, InitialFreeCount;
         public double MeanBends, BoardDensity;
+        // Mean share of each arrow cell's four sides touching another arrow cell or the board edge. Ignores empty space outside a shape.
+        public double Compactness;
 
         // For an unsolvable level these two stop where the solver got stuck.
         public readonly List<int> WaveSizes = new();
@@ -49,30 +51,32 @@ namespace ArrowMaze.Levels
             result.OccupiedCellCount = owners.Count;
             result.BoardDensity = owners.Count / ((double)data.gridDimensions.x * data.gridDimensions.y);
             result.MeanBends = (double)data.arrows.Sum(a => Bends(a.occupiedPositions)) / data.arrows.Count;
+            result.Compactness = Compactness(owners, data.gridDimensions);
             Solve(data, owners, result);
             if (!result.IsSolvable) return result;
 
             result.DependencyDepth = result.WaveSizes.Count;
             result.MinimumSuccessfulMoves = result.ArrowCount;
-            var score = Score(result.DependencyDepth, result.WavePressure, result.MeanBends, result.BoardDensity, result.ArrowCount);
+            var score = Score(result.DependencyDepth, result.WavePressure, result.MeanBends, result.Compactness, result.ArrowCount);
             result.DifficultyScore = score;
             result.DifficultyTier = TierOf(score);
             return result;
         }
 
-        // Difficulty Score v0.1. Formula and limits are fixed in document 52.
-        public static double Score(int depth, double pressure, double meanBends, double density, int arrowCount)
+        // Difficulty Score v0.2, see document 64. Depth and arrow count use a log scale so large boards keep apart.
+        public static double Score(int depth, double pressure, double meanBends, double compactness, int arrowCount)
         {
             static double Clamp01(double x) => Math.Min(1, Math.Max(0, x));
-            return 100 * (.25 * Clamp01((depth - 1) / 9d)
-                + .30 * pressure
-                + .25 * (.60 * Clamp01(meanBends / 5) + .40 * Clamp01((density - .35) / .60))
-                + .20 * Clamp01((arrowCount - 3) / 32d));
+            return 100 * (.30 * Clamp01(Math.Log(Math.Max(1, depth)) / Math.Log(60))
+                + .15 * pressure
+                + .35 * Clamp01(Math.Log(Math.Max(3, arrowCount) / 3d) / Math.Log(200 / 3d))
+                + .10 * Clamp01(meanBends / 5)
+                + .10 * Clamp01((compactness - .50) / .45));
         }
 
         public static DifficultyTier TierOf(double score) =>
-            score < 25 ? DifficultyTier.Easy : score < 45 ? DifficultyTier.Normal
-            : score < 65 ? DifficultyTier.Hard : DifficultyTier.SuperHard;
+            score < 22 ? DifficultyTier.Easy : score < 41 ? DifficultyTier.Normal
+            : score < 54 ? DifficultyTier.Hard : DifficultyTier.SuperHard;
 
         private static void CheckGeometry(LevelData data, Dictionary<Vector2Int, int> owners, LevelAnalysisResult result)
         {
@@ -158,6 +162,17 @@ namespace ArrowMaze.Levels
         }
 
         private static bool Inside(Vector2Int p, Vector2Int size) => p.x >= 0 && p.y >= 0 && p.x < size.x && p.y < size.y;
+
+        private static double Compactness(Dictionary<Vector2Int, int> owners, Vector2Int size)
+        {
+            int sides = 0;
+            foreach (var p in owners.Keys)
+                foreach (var d in Sides)
+                    if (!Inside(p + d, size) || owners.ContainsKey(p + d)) sides++;
+            return sides / (4d * owners.Count);
+        }
+
+        private static readonly Vector2Int[] Sides = { Vector2Int.right, Vector2Int.left, Vector2Int.up, Vector2Int.down };
 
         private static int Bends(List<Vector2Int> path)
         {

@@ -13,6 +13,8 @@ namespace ArrowMaze.Levels
         // False for a level loaded directly. Such a level has no next one, and its result is never saved.
         public bool IsCampaignLevel => CurrentLevelIndex >= 0;
         public bool IsCampaignComplete => IsLevelComplete && IsCampaignLevel && CurrentLevelIndex == levelConfig.LevelCount - 1;
+        // Difficulty set in LevelConfig. Null for a level loaded outside the campaign.
+        public LevelType? CurrentLevelType => IsCampaignLevel ? levelConfig.GetLevelByIndex(CurrentLevelIndex)?.type : null;
         public LevelData NextLevelData => levelConfig.GetLevelByIndex(CurrentLevelIndex + 1)?.levelDefinition;
         public event Action<int, LevelData> LevelLoaded;
 

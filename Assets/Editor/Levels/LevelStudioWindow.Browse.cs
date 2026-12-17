@@ -14,13 +14,15 @@ namespace ArrowMaze.Levels.Editor
 
         [SerializeField] private string search = "";
         [SerializeField] private int tierFilter, sort, campaignIndex;
+        [SerializeField] private int poolPage;
+        private const int PoolPageSize = 50;
         [SerializeField] private LevelData poolLevel;
         [NonSerialized] private List<LevelData> pool; // null until read, and after any project change
         private Vector2 poolScroll, campaignScroll;
 
         private void DrawPoolTab()
         {
-            pool ??= AssetDatabase.FindAssets("t:LevelData", new[] { LevelDuplicates.PoolFolder })
+            pool ??= AssetDatabase.FindAssets("t:LevelData", new[] { "Assets/Levels" })
                 .Select(AssetDatabase.GUIDToAssetPath).Select(AssetDatabase.LoadAssetAtPath<LevelData>).ToList();
             var picked = poolLevel;
             DrawBrowser(DrawPoolList, picked, "Chọn một level trong danh sách để xem trước.", () => DrawAssetActions(picked));
@@ -37,10 +39,18 @@ namespace ArrowMaze.Levels.Editor
             var shown = (sort == 0 ? found.OrderBy(l => l.name, StringComparer.Ordinal)
                 : sort == 1 ? found.OrderBy(Score) : found.OrderByDescending(Score)).ToList();
             EditorGUILayout.LabelField($"{shown.Count}/{pool.Count} level. Dấu * là có thay đổi chưa lưu.", EditorStyles.miniLabel);
+            int pageCount = Math.Max(1, (shown.Count + PoolPageSize - 1) / PoolPageSize);
+            poolPage = Mathf.Clamp(poolPage, 0, pageCount - 1);
+            EditorGUILayout.BeginHorizontal();
+            if (GUILayout.Button("Trang trước")) poolPage = Mathf.Max(0, poolPage - 1);
+            EditorGUILayout.LabelField($"{poolPage + 1}/{pageCount}", GUILayout.Width(70));
+            if (GUILayout.Button("Trang sau")) poolPage = Mathf.Min(pageCount - 1, poolPage + 1);
+            EditorGUILayout.EndHorizontal();
+            var page = shown.Skip(poolPage * PoolPageSize).Take(PoolPageSize).ToList();
             poolScroll = EditorGUILayout.BeginScrollView(poolScroll);
-            int index = shown.IndexOf(poolLevel);
-            int next = GUILayout.SelectionGrid(index, shown.Select(l => RowText(l)).ToArray(), 1, rowStyle, GUILayout.Width(SideWidth - 20));
-            if (next != index) poolLevel = shown[next];
+            int index = page.IndexOf(poolLevel);
+            int next = GUILayout.SelectionGrid(index, page.Select(l => RowText(l)).ToArray(), 1, rowStyle, GUILayout.Width(SideWidth - 20));
+            if (next != index && next >= 0 && next < page.Count) poolLevel = page[next];
             EditorGUILayout.EndScrollView();
         }
 

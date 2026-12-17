@@ -19,7 +19,7 @@ namespace ArrowMaze.Levels.Editor
         {
             new("1. Tự sinh level", "Chọn độ khó và để công cụ tự tạo level"),
             new("2. Chỉnh sửa thủ công", "Vẽ, sửa, kiểm tra và lưu một level"),
-            new("3. Kho level (Pool)", "Các level đã lưu trong " + LevelDuplicates.PoolFolder),
+            new("3. Kho level", "Các level trong Assets/Levels và các thư mục con"),
             new("4. Campaign", "Thứ tự level trong game, chỉ xem"),
         };
         // In DifficultyTier order.
@@ -282,6 +282,7 @@ namespace ArrowMaze.Levels.Editor
             Row("Áp lực lựa chọn", a.IsSolvable ? $"{a.WavePressure:F3}" : "-", "Càng gần 1 thì mỗi lượt càng ít nước đi đúng (Wave Pressure)");
             Row("Số khúc cua TB", $"{a.MeanBends:F2}", "Số lần đổi hướng trung bình của một mũi tên (Mean Bends)");
             Row("Mật độ lưới", $"{a.BoardDensity:P1}", "Tỷ lệ ô có mũi tên (Board Density)");
+            Row("Độ kín", $"{a.Compactness:P1}", "Tỷ lệ cạnh của ô có mũi tên giáp mũi tên khác hoặc biên, không tính vùng trống ngoài hình (Compactness)");
         }
 
         // The preview keeps its own set of removed indices. Original paths, indices and colors stay intact.

@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 118379c8358a1ab4aa0d5347283e214d, type: 3}
-  m_Name: Level_14_Hard_10x12_10arrows
+  m_Name: Level_002_Easy_10x12
   m_EditorClassIdentifier: 
-  id: Level_14_Hard_10x12_10arrows
+  id: Level_002_Easy_10x12
   gridDimensions: {x: 10, y: 12}
   arrows:
   - occupiedPositions:
@@ -150,3 +150,5 @@ MonoBehaviour:
     - {x: 7, y: 5}
     - {x: 7, y: 4}
     arrowColor: {r: 0.45490196, g: 0.5019608, b: 0.07058824, a: 1}
+  editorShape: 0
+  editorFullShape: 0

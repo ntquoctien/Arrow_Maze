@@ -37,6 +37,10 @@ namespace ArrowMaze.Foundation
         [SerializeField] private Text remainingText;
         [SerializeField] private Text availableText;
         [SerializeField] private Text difficultyText;
+        [Header("Super Hard warning"), Tooltip("Red edge of the screen. Its color is the peak of each pulse.")]
+        [SerializeField] private Image warningBorder;
+        [SerializeField, Min(.1f)] private float warningSeconds = 2.5f;
+        [SerializeField, Min(1)] private int warningPulses = 3;
         [Header("Tutorial")]
         [SerializeField] private GameObject hint;
         [SerializeField] private RectTransform marker;
@@ -111,10 +115,37 @@ namespace ArrowMaze.Foundation
             status.text = index < 0 ? "TEST" : "LEVEL " + (index + 1);
             ShowHearts(gameplay.Hearts);
             ShowCounters();
-            var tier = LevelAnalyzer.Analyze(data).DifficultyTier;
-            difficultyText.transform.parent.gameObject.SetActive(tier.HasValue); // null for an unsolvable test level
-            difficultyText.text = tier == DifficultyTier.SuperHard ? "SUPER\u00A0HARD" : tier.ToString().ToUpperInvariant();
+            // Campaign levels use the type set in LevelConfig. A test level has none, so the analyzer decides.
+            var type = levelService.CurrentLevelType ?? LevelTypeOf(LevelAnalyzer.Analyze(data).DifficultyTier);
+            difficultyText.transform.parent.gameObject.SetActive(type.HasValue); // null for an unsolvable test level
+            difficultyText.text = type switch
+            {
+                LevelType.VeryEasy => "VERY\u00A0EASY",
+                LevelType.SuperHard => "SUPER\u00A0HARD",
+                _ => type.ToString().ToUpperInvariant(),
+            };
             ShowTutorial(gameplay.InTutorial);
+            ShowWarning(type == LevelType.SuperHard);
+        }
+
+        private static LevelType? LevelTypeOf(DifficultyTier? tier) => tier switch
+        {
+            DifficultyTier.Easy => LevelType.Easy,
+            DifficultyTier.Normal => LevelType.Normal,
+            DifficultyTier.Hard => LevelType.Hard,
+            DifficultyTier.SuperHard => LevelType.SuperHard,
+            _ => null,
+        };
+
+        private void ShowWarning(bool on)
+        {
+            warningBorder.DOKill();
+            warningBorder.gameObject.SetActive(on);
+            if (!on) return;
+            DOVirtual.Float(0, warningPulses, warningSeconds,
+                    t => warningBorder.canvasRenderer.SetAlpha(.5f - .5f * Mathf.Cos(t * 2 * Mathf.PI)))
+                .SetEase(Ease.Linear).SetTarget(warningBorder).SetLink(warningBorder.gameObject)
+                .OnComplete(() => warningBorder.gameObject.SetActive(false));
         }
 
         private void ShowTutorial(bool on)
@@ -162,8 +193,7 @@ namespace ArrowMaze.Foundation
 
         private void OnReviveOffered()
         {
-            int count = gameplay.ReviveHearts;
-            reviveLabel.text = "REVIVE +" + count + (count == 1 ? " HEART" : " HEARTS");
+            reviveLabel.text = "REVIVE +" + gameplay.ReviveHearts; // a heart icon follows the label
             ShowCountdown();
             ShowPopup(revivePopup);
         }
@@ -172,7 +202,7 @@ namespace ArrowMaze.Foundation
         {
             bool last = levelService.IsCampaignComplete;
             if (last) campaignSubtitle.text = "ALL " + config.LevelCount + " LEVELS CLEARED";
-            ShowPopup(last ? campaignPopup : winPopup);
+            gameplay.PlayWinWave(() => ShowPopup(last ? campaignPopup : winPopup));
         }
 
         private void OnLost() => ShowPopup(losePopup);

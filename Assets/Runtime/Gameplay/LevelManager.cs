@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using ArrowMaze.Foundation;
 using ArrowMaze.Levels;
+using DG.Tweening;
 using UnityEngine;
 
 namespace ArrowMaze.Gameplay
@@ -18,6 +19,14 @@ namespace ArrowMaze.Gameplay
         [SerializeField, Min(1)] private float reviveSeconds=10;
         [SerializeField, Range(1,BoardSave.MaxHearts)] private int reviveHearts=1;
         [SerializeField, Min(0)] private int maxRevives=1;
+        [Header("Arrows appear when a level starts")]
+        [Tooltip("Wait between one arrow and the next.")]
+        [SerializeField, Min(0)] private float introStagger=.06f;
+        [Tooltip("The wait shrinks on big boards so that the last arrow starts by this time.")]
+        [SerializeField, Min(0)] private float introMaxStagger=.9f;
+        [SerializeField, Min(.01f)] private float introArrowSeconds=.4f;
+        [SerializeField] private Ease introEase=Ease.OutCubic;
+        private bool introPlaying;
         private float acceptTapAt;
         private readonly List<ArrowUnit> arrows=new();
         private GridSystem grid;
@@ -50,6 +59,7 @@ namespace ArrowMaze.Gameplay
         private static long UtcNow => DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
         public event Action<int,LevelData> BoardReady;
         public event Action<int> HeartsChanged;
+        public event Action<ArrowUnit> ArrowTapped; // the player's own tap, never an arrow leaving the queue
         public event Action<ArrowUnit> ArrowBlocked;
         public event Action<bool> ArrowHit; // at contact, true when a heart is lost. ArrowBlocked fires at the tap.
         public event Action<ArrowUnit> ArrowFreed;
@@ -99,10 +109,22 @@ namespace ArrowMaze.Gameplay
             shown=data;
             BoardReady?.Invoke(index,data);
             State=GameplayState.Playing; // input opens last
-            ReleaseWaiting(); // the app may have closed before a freed arrow left
+            PlayIntro();
+        }
+        private void PlayIntro()
+        {
+            introPlaying=true;
+            float step=Mathf.Min(introStagger,introMaxStagger/Mathf.Max(1,arrows.Count-1));
+            for(int i=0;i<arrows.Count;i++)arrows[i].Appear(step*i,introArrowSeconds,introEase);
+            DOVirtual.DelayedCall(step*(arrows.Count-1)+introArrowSeconds,()=>
+            {
+                introPlaying=false;
+                ReleaseWaiting(); // the app may have closed before a freed arrow left
+            },false).SetTarget(this).SetLink(gameObject);
         }
         private void ClearBoard()
         {
+            this.DOKill();introPlaying=false;
             pendingTap=null;moving=0;active=0;grid=null;
             foreach(var arrow in arrows) if(arrow){arrow.MotionFinished-=OnMotionFinished;arrow.Hit-=OnHit;Destroy(arrow.gameObject);}
             arrows.Clear();
@@ -208,9 +230,20 @@ namespace ArrowMaze.Gameplay
                 TryArrow(next);
             }
         }
+        // Runs after the win is saved. Loading a board or leaving the scene cancels it, and finished is never called.
+        public void PlayWinWave(Action finished)
+        {
+            boardView.ResetView(); // the whole wave is visible even if the player had zoomed in
+            if(gridVisualizer)gridVisualizer.PlayWave(finished);
+            else finished();
+        }
         // The tutorial shows until the first arrow is freed.
         public bool InTutorial => levelService.CurrentLevelIndex==0 && !TutorialDone;
-        public bool TryHint(out Vector2 screenPoint) => HintArrow(out screenPoint);
+        public bool TryHint(out Vector2 screenPoint)
+        {
+            screenPoint=default;
+            return !introPlaying && HintArrow(out screenPoint);
+        }
         private ArrowUnit HintArrow(out Vector2 screenPoint)
         {
             foreach(var arrow in arrows)
@@ -249,7 +282,7 @@ namespace ArrowMaze.Gameplay
         {
             if(State==GameplayState.ReviveOffer && ReviveSecondsLeft<=0)Lose();
             // The camera stays free while an arrow moves. Taps do not, except for the buffered tutorial tap.
-            bool tapsOpen=(moving==0 || levelService.CurrentLevelIndex==0) && Time.unscaledTime>=acceptTapAt;
+            bool tapsOpen=!introPlaying && (moving==0 || levelService.CurrentLevelIndex==0) && Time.unscaledTime>=acceptTapAt;
             if(boardView && boardView.ReadTap(State==GameplayState.Playing,tapsOpen,out var point))Tap(point);
         }
 
@@ -257,11 +290,17 @@ namespace ArrowMaze.Gameplay
         {
             var target=Pick(point);
             if(InTutorial && target!=HintArrow(out _))return; // only the arrow under the hand
-            if(moving==0) TryArrow(target);
+            if(moving==0)
+            {
+                if(TryArrow(target))ArrowTapped?.Invoke(target);
+            }
             // Buffer one clear tutorial tap without running two animations together.
             else if(levelService.CurrentLevelIndex==0 && !pendingTap && target && !target.IsMoving &&
                     grid.Scan(target.Cells[0],target.Direction,out _,out _))
+            {
                 pendingTap=target;
+                ArrowTapped?.Invoke(target);
+            }
         }
     }
 }

@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace ArrowMaze.Gameplay
 {
-    // Turns gameplay events into sound and vibration. Removing it changes no rule.
+    // Turns gameplay events into sound, vibration and the tap flash. Removing it changes no rule.
     public sealed class GameplayFeedback : MonoBehaviour
     {
         [Serializable]
@@ -23,14 +23,16 @@ namespace ArrowMaze.Gameplay
         [SerializeField, Min(0)] private float heartLostDelay = .12f;
         [SerializeField, Min(0)] private int tickLastSeconds = 3;
         [Header("Vibration")]
-        [SerializeField] private Pulse blocked = new() { milliseconds = 20, amplitude = 70 };
-        [SerializeField] private Pulse heartLost = new() { milliseconds = 40, amplitude = 140 };
+        [SerializeField] private Pulse tap = new() { milliseconds = 20, amplitude = 60 };
+        [SerializeField] private Pulse blocked = new() { milliseconds = 45, amplitude = 160 };
+        [SerializeField] private Pulse heartLost = new() { milliseconds = 70, amplitude = 230 };
         [SerializeField] private Pulse win = new() { milliseconds = 30, amplitude = 90 };
         private int lastSecond;
 
         private void OnEnable()
         {
             gameplay.BoardReady += OnBoardReady;
+            gameplay.ArrowTapped += OnTapped;
             gameplay.ArrowFreed += OnFreed;
             gameplay.ArrowHit += OnHit;
             gameplay.ReviveOffered += OnReviveOffered;
@@ -42,6 +44,7 @@ namespace ArrowMaze.Gameplay
         private void OnDisable()
         {
             gameplay.BoardReady -= OnBoardReady;
+            gameplay.ArrowTapped -= OnTapped;
             gameplay.ArrowFreed -= OnFreed;
             gameplay.ArrowHit -= OnHit;
             gameplay.ReviveOffered -= OnReviveOffered;
@@ -58,6 +61,12 @@ namespace ArrowMaze.Gameplay
         }
 
         private void OnBoardReady(int index, LevelData data) => Silence();
+
+        private void OnTapped(ArrowUnit unit)
+        {
+            tap.Play();
+            unit.FlashTap();
+        }
 
         private void OnFreed(ArrowUnit unit) => AudioManager.Play(Sfx.ArrowEscape);
 

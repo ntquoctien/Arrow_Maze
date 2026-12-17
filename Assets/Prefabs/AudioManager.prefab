@@ -48,7 +48,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   music: {fileID: 8300000, guid: 6ec642ea8e2c1c0489473cca3b1fa41b, type: 3}
-  musicVolume: 0.45
+  musicVolume: 0.8
   sfxVolume: 1
   sounds:
   - id: 0
@@ -59,7 +59,7 @@ MonoBehaviour:
     volume: 0.6
   - id: 2
     clip: {fileID: 8300000, guid: 425b14a98a782b74697b92f6d2deb976, type: 3}
-    volume: 0.8
+    volume: 0.85
   - id: 3
     clip: {fileID: 8300000, guid: 40e1859e68e0063409b8c4dbc362d856, type: 3}
     volume: 0.8
@@ -103,7 +103,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 0.45
+  m_Volume: 0.8
   m_Pitch: 1
   Loop: 1
   Mute: 0

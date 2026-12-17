@@ -13,13 +13,13 @@ MonoBehaviour:
   m_Name: LevelConfig
   m_EditorClassIdentifier: 
   levels:
-  - levelDefinition: {fileID: 11400000, guid: 9bc37ccde7eb58c409960b175af89095, type: 2}
-    type: 1
-  - levelDefinition: {fileID: 11400000, guid: a801eab981ca61545a50f1273438f220, type: 2}
-    type: 2
-  - levelDefinition: {fileID: 11400000, guid: a365401a5e3aab24296c4ba351e36b87, type: 2}
-    type: 2
+  - levelDefinition: {fileID: 11400000, guid: 6f4d0235d46c7394e8bf767cf31df99b, type: 2}
+    type: 0
   - levelDefinition: {fileID: 11400000, guid: b5be94390907f054b952ef5e8a1ea07a, type: 2}
+    type: 1
+  - levelDefinition: {fileID: 11400000, guid: a3fbc8eb20124b348d6f5c7e676c3d4e, type: 2}
+    type: 2
+  - levelDefinition: {fileID: 11400000, guid: 0399255af5685ff43b6584f0ceaa6bd1, type: 2}
     type: 3
-  - levelDefinition: {fileID: 11400000, guid: ef6fdd8b38d2afd41beeef8e7ffa09a9, type: 2}
+  - levelDefinition: {fileID: 11400000, guid: c655ea1f083e402aa9f6f0d9568a4606, type: 2}
     type: 4

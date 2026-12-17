@@ -10,31 +10,33 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 118379c8358a1ab4aa0d5347283e214d, type: 3}
-  m_Name: Level_0003_VeryEasy_5x5_3arrows
+  m_Name: Level_0001_VeryEasy
   m_EditorClassIdentifier: 
-  id: Level_0003_VeryEasy_5x5_3arrows
+  id: Level_0001_VeryEasy
   gridDimensions: {x: 5, y: 5}
   arrows:
   - occupiedPositions:
     - {x: 2, y: 4}
     - {x: 2, y: 3}
-    - {x: 1, y: 3}
-    - {x: 0, y: 3}
-    - {x: 0, y: 2}
-    - {x: 0, y: 1}
-    - {x: 0, y: 0}
-    arrowColor: {r: 1, g: 0, b: 0, a: 1}
-  - occupiedPositions:
-    - {x: 1, y: 1}
-    - {x: 2, y: 1}
-    - {x: 3, y: 1}
-    - {x: 4, y: 1}
-    - {x: 4, y: 2}
-    arrowColor: {r: 1, g: 0, b: 0, a: 1}
-  - occupiedPositions:
-    - {x: 1, y: 2}
     - {x: 2, y: 2}
-    - {x: 3, y: 2}
-    - {x: 3, y: 3}
-    - {x: 3, y: 4}
+    - {x: 2, y: 1}
+    - {x: 2, y: 0}
     arrowColor: {r: 1, g: 0, b: 0, a: 1}
+  - occupiedPositions:
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+    - {x: 1, y: 2}
+    - {x: 0, y: 2}
+    - {x: 0, y: 3}
+    - {x: 0, y: 4}
+    arrowColor: {r: 1, g: 0, b: 0, a: 1}
+  - occupiedPositions:
+    - {x: 3, y: 0}
+    - {x: 3, y: 1}
+    - {x: 3, y: 2}
+    - {x: 4, y: 2}
+    - {x: 4, y: 3}
+    - {x: 4, y: 4}
+    arrowColor: {r: 1, g: 0, b: 0, a: 1}
+  editorShape: 0
+  editorFullShape: 0

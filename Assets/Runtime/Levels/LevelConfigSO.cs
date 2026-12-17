@@ -4,7 +4,8 @@ using UnityEngine;
 
 namespace ArrowMaze.Levels
 {
-    public enum LevelType { VeryEasy, Easy, Normal, Hard, VeryHard }
+    // Saved as a number, so renaming keeps existing configs. Decides the difficulty label on the gameplay HUD.
+    public enum LevelType { VeryEasy, Easy, Normal, Hard, SuperHard }
 
     [Serializable]
     public sealed class LevelConfig

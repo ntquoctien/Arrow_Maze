@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 118379c8358a1ab4aa0d5347283e214d, type: 3}
-  m_Name: Generated_SuperHard_20x24_2050274222
+  m_Name: Level_004_Hard_20x24_GenerateDemo
   m_EditorClassIdentifier: 
-  id: Generated_SuperHard_20x24_2050274222
+  id: Level_004_Hard_20x24_GenerateDemo
   gridDimensions: {x: 20, y: 24}
   arrows:
   - occupiedPositions:
@@ -502,3 +502,81 @@ MonoBehaviour:
     - {x: 0, y: 12}
     - {x: 1, y: 12}
     arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 4, y: 16}
+    - {x: 3, y: 16}
+    - {x: 2, y: 16}
+    - {x: 1, y: 16}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 7, y: 16}
+    - {x: 6, y: 16}
+    - {x: 6, y: 15}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 5, y: 16}
+    - {x: 5, y: 15}
+    - {x: 5, y: 14}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 10, y: 2}
+    - {x: 10, y: 3}
+    - {x: 11, y: 3}
+    - {x: 11, y: 2}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 12, y: 2}
+    - {x: 12, y: 1}
+    - {x: 11, y: 1}
+    - {x: 10, y: 1}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 19, y: 0}
+    - {x: 18, y: 0}
+    - {x: 17, y: 0}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 19, y: 1}
+    - {x: 19, y: 2}
+    - {x: 19, y: 3}
+    - {x: 19, y: 4}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 11, y: 13}
+    - {x: 11, y: 14}
+    - {x: 10, y: 14}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 15, y: 12}
+    - {x: 15, y: 11}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 2, y: 0}
+    - {x: 2, y: 1}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 7, y: 8}
+    - {x: 6, y: 8}
+    - {x: 6, y: 7}
+    - {x: 7, y: 7}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 18, y: 22}
+    - {x: 19, y: 22}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 15, y: 23}
+    - {x: 14, y: 23}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 17, y: 6}
+    - {x: 16, y: 6}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  - occupiedPositions:
+    - {x: 16, y: 10}
+    - {x: 16, y: 9}
+    arrowColor: {r: 0.08, g: 0.35, b: 0.68, a: 1}
+  editorShape: 0
+  editorFullShape: 0
