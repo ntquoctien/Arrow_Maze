@@ -19,7 +19,7 @@ MonoBehaviour:
     type: 1
   - levelDefinition: {fileID: 11400000, guid: a3fbc8eb20124b348d6f5c7e676c3d4e, type: 2}
     type: 2
-  - levelDefinition: {fileID: 11400000, guid: 0399255af5685ff43b6584f0ceaa6bd1, type: 2}
-    type: 3
   - levelDefinition: {fileID: 11400000, guid: c655ea1f083e402aa9f6f0d9568a4606, type: 2}
+    type: 3
+  - levelDefinition: {fileID: 11400000, guid: abe498bee3535ea4a94904a9e1a31143, type: 2}
     type: 4

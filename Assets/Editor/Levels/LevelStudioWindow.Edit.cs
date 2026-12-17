@@ -27,7 +27,8 @@ namespace ArrowMaze.Levels.Editor
         }
         [System.NonSerialized] private LevelData shownLevel;
         private Vector2 boardScroll, editScroll;
-        [System.NonSerialized] private GUIStyle tagStyle, guideStyle;
+        [System.NonSerialized] private GUIStyle tagStyle, guideStyle, rulerStyle, rowRulerStyle;
+        private static readonly Color RulerLine = new(.52f, .60f, .70f);
 
         private void Open(LevelData data)
         {
@@ -280,7 +281,7 @@ namespace ArrowMaze.Levels.Editor
         private void DrawCanvas(Rect area)
         {
             var size = level.gridDimensions;
-            const float margin = 14;
+            const float margin = 14, ruler = 24;
             var e = Event.current;
             if (e.type == EventType.ScrollWheel && e.control && area.Contains(e.mousePosition) && !moving && draft.Count == 0)
             {
@@ -288,13 +289,15 @@ namespace ArrowMaze.Levels.Editor
                 e.Use();
                 Repaint();
             }
-            float cell = Mathf.Max(1, zoom * Mathf.Min(100, (area.width - 2 * margin) / size.x, (area.height - 2 * margin) / size.y));
-            var content = new Rect(0, 0, Mathf.Max(cell * size.x + 2 * margin, area.width - 16), Mathf.Max(cell * size.y + 2 * margin, area.height - 16));
-            boardScroll = GUI.BeginScrollView(area, boardScroll, content);
+            // Keep a strip on the top and left so the rulers stay in view when scrolled and never cover a cell.
+            var view = new Rect(area.x + ruler, area.y + ruler, area.width - ruler, area.height - ruler);
+            float cell = Mathf.Max(1, zoom * Mathf.Min(100, (view.width - 2 * margin) / size.x, (view.height - 2 * margin) / size.y));
+            var content = new Rect(0, 0, Mathf.Max(cell * size.x + 2 * margin, view.width - 16), Mathf.Max(cell * size.y + 2 * margin, view.height - 16));
+            boardScroll = GUI.BeginScrollView(view, boardScroll, content);
             var board = new Rect(0, 0, cell * size.x, cell * size.y) { center = content.center };
             if (simulation != null && simulation == AnalysisOf(level))
             {
-                if (Event.current.type == EventType.Repaint) DrawBoard(board, level, cell, true);
+                if (Event.current.type == EventType.Repaint) DrawBoard(board, level, cell, true, true);
             }
             else
             {
@@ -302,11 +305,41 @@ namespace ArrowMaze.Levels.Editor
                 HandlePointer(board, cell, Event.current);
             }
             GUI.EndScrollView();
+            if (Event.current.type == EventType.Repaint) DrawRulers(area, view, view.position + board.position - boardScroll, size, cell);
+        }
+
+        // Numbers every 5 cells, counted from 1 at the top left, plus the last column and row. Repaint only.
+        // origin is the board's top left corner in window space. The numbers hug the board and stop at the view's edge when scrolled.
+        private void DrawRulers(Rect area, Rect view, Vector2 origin, Vector2Int size, float cell)
+        {
+            if (rulerStyle == null)
+            {
+                var text = EditorGUIUtility.isProSkin ? new Color(.86f, .90f, .96f) : new Color(.20f, .25f, .32f);
+                rulerStyle = new GUIStyle(EditorStyles.miniBoldLabel) { fontSize = 11, padding = new RectOffset(), alignment = TextAnchor.LowerCenter, normal = { textColor = text } };
+                rowRulerStyle = new GUIStyle(rulerStyle) { alignment = TextAnchor.MiddleRight };
+            }
+            float top = Mathf.Max(view.y, origin.y) - area.y, left = Mathf.Max(view.x, origin.x) - area.x;
+            GUI.BeginClip(new Rect(view.x, area.y, view.width, area.height));
+            foreach (int n in RulerMarks(size.x, cell, 16))
+                GUI.Label(new Rect(origin.x - view.x + (n - .5f) * cell - 15, top - 17, 30, 15), n.ToString(), rulerStyle);
+            GUI.EndClip();
+            GUI.BeginClip(new Rect(area.x, view.y, area.width, view.height));
+            foreach (int n in RulerMarks(size.y, cell, 12))
+                GUI.Label(new Rect(left - 25, origin.y - view.y + (n - .5f) * cell - 7, 22, 14), n.ToString(), rowRulerStyle);
+            GUI.EndClip();
+        }
+
+        // 5, 10, 15... and the last cell. A multiple of 5 too close to the last label gives way to it.
+        private static IEnumerable<int> RulerMarks(int count, float cell, float labelSize)
+        {
+            for (int n = 5; n < count; n += 5)
+                if ((count - n) * cell >= labelSize) yield return n;
+            if (count > 0) yield return count;
         }
 
         private void DrawEditBoard(Rect board, float cell)
         {
-            DrawBoard(board, level, cell);
+            DrawBoard(board, level, cell, marks: true);
             bool hasSelection = selectedArrow >= 0 && selectedArrow < level.arrows.Count;
             foreach (int i in selection) Highlight(i, SelectedColor);
             if (showReport) // Red wins over the selection. The head and tail tags still mark the selected arrow.
@@ -372,7 +405,7 @@ namespace ArrowMaze.Levels.Editor
         }
 
         // Repaint only.
-        private void DrawBoard(Rect rect, LevelData data, float cell, bool simulate = false)
+        private void DrawBoard(Rect rect, LevelData data, float cell, bool simulate = false, bool marks = false)
         {
             var size = data.gridDimensions;
             EditorGUI.DrawRect(rect, new Color(0.94f, 0.96f, 0.99f));
@@ -383,6 +416,14 @@ namespace ArrowMaze.Levels.Editor
                 Handles.DrawLine(new Vector2(rect.x + x*cell, rect.y), new Vector2(rect.x + x*cell, rect.yMax));
             for (int y = 1; y < size.y; y++)
                 Handles.DrawLine(new Vector2(rect.x, rect.y + y*cell), new Vector2(rect.xMax, rect.y + y*cell));
+            if (marks) // Darker line after every 5 cells, matching the rulers.
+            {
+                Handles.color = RulerLine;
+                for (int x = 5; x < size.x; x += 5)
+                    Handles.DrawLine(new Vector2(rect.x + x*cell, rect.y), new Vector2(rect.x + x*cell, rect.yMax));
+                for (int y = 5; y < size.y; y += 5)
+                    Handles.DrawLine(new Vector2(rect.x, rect.y + y*cell), new Vector2(rect.xMax, rect.y + y*cell));
+            }
             Handles.color = old;
             for (int i = 0; i < data.arrows.Count; i++)
             {
