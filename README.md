@@ -2,11 +2,9 @@
 
 ## 1. Bạn chọn game nào, và vì sao?
 
-Em chọn **Maze Out! – Tap Puzzle** vì game có cơ chế tương tác đơn giản, dễ tiếp cận nhưng có chiều sâu trong thiết kế màn chơi. Chỉ với một thao tác chạm, người chơi phải quan sát hướng di chuyển, xác định vật cản và suy luận thứ tự giải phóng các mũi tên.
+Em chọn Maze Out! – Tap Puzzle vì game có cơ chế tương tác đơn giản, dễ tiếp cận nhưng có chiều sâu trong thiết kế màn chơi. Chỉ với một thao tác chạm, người chơi phải quan sát hướng di chuyển, xác định vật cản và suy luận thứ tự giải phóng các mũi tên.
 
-Trong giới hạn 72 giờ, em nhận thấy đây là lựa chọn phù hợp với kinh nghiệm phát triển Puzzle Game bằng Unity và những kiến thức em đã tích lũy từ các dự án trước đó.
-
-Bên cạnh việc hoàn thiện một prototype chơi được, em muốn nghiên cứu sâu hơn về khả năng sản xuất nội dung, đặc biệt là thiết kế màn chơi, đánh giá độ khó và tự động sinh level. Đây cũng là những lĩnh vực em quan tâm trong quá trình phát triển game puzzle.
+Trong giới hạn 72 giờ, đây là lựa chọn phù hợp với kinh nghiệm phát triển game bằng Unity của em, đồng thời cho phép em tập trung nghiên cứu sâu hơn về thiết kế màn chơi, đánh giá độ khó và tự động sinh level.
 
 Em đặt tên cho prototype của mình là **Arrow Maze**.
 
@@ -16,12 +14,12 @@ Em đặt tên cho prototype của mình là **Arrow Maze**.
 
 Em đã hoàn thiện một prototype có thể chơi từ đầu đến cuối với năm màn chơi được lựa chọn và sắp xếp theo độ khó tăng dần dự kiến.
 
-Những nội dung em tập trung phát triển và cải tiến gồm:
+- **Core Gameplay**: Tutorial, tương tác với mũi tên, xử lý di chuyển và va chạm, thắng, thua, chơi lại, hồi sinh, chuyển màn và lưu tiến độ từng lượt chơi.
+- **Game Architecture**: Quản lý trạng thái gameplay bằng FSM, tổ chức dữ liệu màn chơi độc lập thông qua LevelData và LevelConfig, cho phép thêm màn mới mà không cần sửa code gameplay.
+- **Level Design Tools**: Phát triển Level Studio hỗ trợ thiết kế thủ công, kiểm tra nghiệm, đánh giá độ khó, tự động sinh và chơi thử màn chơi.
+- **Player Experience**: Thiết kế UI, Zoom & Pan, animation, âm thanh, rung và các hiệu ứng phản hồi khi người chơi tương tác.
 
-- **Gameplay & Architecture:** Hoàn thiện luồng chơi, quản lý trạng thái bằng FSM, lưu tiến độ và tổ chức dữ liệu màn chơi độc lập với code.
-- **Level Design Tools:** Phát triển Level Studio hỗ trợ thiết kế thủ công, kiểm tra nghiệm, đánh giá độ khó, tự động sinh và chơi thử màn chơi.
-- **Player Experience:** Thiết kế UI, bổ sung Zoom & Pan, animation, âm thanh, rung và các hiệu ứng phản hồi khi người chơi tương tác.
-- **AI-assisted Development:** Sử dụng AI hỗ trợ nghiên cứu, triển khai, kiểm thử và tạo asset, đồng thời trực tiếp xác định yêu cầu, lựa chọn giải pháp và đánh giá kết quả.
+Trong quá trình phát triển, em có kế thừa một phần mã nguồn xử lý gameplay từ dự án trước mà em từng tham gia. Dựa trên hiểu biết về cơ chế vận hành của bàn chơi và các mũi tên, em tích hợp, điều chỉnh và phát triển thêm các tính năng phù hợp với Arrow Maze. Em cũng sử dụng AI để hỗ trợ nghiên cứu, triển khai, kiểm thử và tạo asset. Chi tiết về phạm vi kế thừa và quá trình sử dụng AI được trình bày trong AI-Log.
 
 ### Chưa hoàn thành
 
@@ -44,11 +42,14 @@ Số liệu được đo trực tiếp từ dữ liệu năm màn trong LevelCon
 | Nhãn trên HUD | Easy | Easy | Normal | Hard | Super Hard |
 | Kích thước board | 5×5 | 10×12 | 31×31 | 48×48 | 35×49 |
 | Số mũi tên | 3 | 10 | 23 | 95 | 162 |
-| Số mũi tên giải được sớm | 3/3 (100%) | 3/10 (30%) | 9/23 (39%) | 20/95 (21%) | 6/162 (4%) |
+| Mũi tên có thể thoát ngay từ đầu | 3/3 (100%) | 3/10 (30%) | 9/23 (39%) | 20/95 (21%) | 6/162 (4%) |
 | Số tầng phụ thuộc | 1 | 7 | 5 | 36 | 40 |
-| Số mũi tên chắn đường nhiều nhất | 0 | 3 | 9 | 13 | 18 |
+| Số vật cản tối đa trên một đường thoát | 0 | 3 | 9 | 13 | 18 |
 | Số lần gấp khúc trung bình | 1,3 | 4,4 | 1,3 | 2,4 | 4,5 |
 | Tỷ lệ ô có mũi tên | 68% | 96% | 28% | 32% | 99,8% |
+
+
+Trong quá trình sắp xếp màn chơi, em kết hợp nhiều tiêu chí thay vì yêu cầu từng chỉ số phải tăng dần qua mỗi màn. Ví dụ, màn 3 có ít tầng phụ thuộc hơn màn 2 nhưng số lượng mũi tên tăng từ 10 lên 23, phạm vi quan sát lớn hơn và bố cục chuyển sang hình dạng đặc biệt. Qua đó, em muốn tạo sự thay đổi trong cách người chơi tiếp cận và giải quyết thử thách.
 
 - **Số tầng phụ thuộc:** số lượt cần để gỡ hết board, nếu mỗi lượt gỡ tất cả mũi tên đang thoát được.
 - **Số mũi tên chắn đường nhiều nhất:** số mũi tên khác nằm trên đường thoát của mũi tên bị chặn nhiều nhất lúc bắt đầu.
@@ -67,17 +68,16 @@ Em tăng độ khó bằng các yếu tố sau:
 - Đa dạng hóa hình dạng bàn chơi và cách bố trí mũi tên. Màn 3 và màn 4 sử dụng các hình dạng đặc biệt, trong khi màn 5 tập trung vào cấu trúc đan xen, mật độ cao và nhiều tầng phụ thuộc.
 
 
-Bên cạnh đó, giới hạn ba tim khiến các thao tác sai có ảnh hưởng lớn hơn đến khả năng hoàn thành những màn chơi phức tạp. Màn Super Hard hiển thị thêm viền cảnh báo để tạo tâm lý cho người chơi.
+Bên cạnh đó, giới hạn ba tim khiến các thao tác sai có ảnh hưởng lớn hơn đến khả năng hoàn thành những màn chơi phức tạp. 
 
 ## 4. Nếu có thêm 1 tuần, bạn làm gì trước tiên?
 
-Nếu có thêm một tuần, ưu tiên hàng đầu của em là nghiên cứu và nâng cao chất lượng cho hệ thống Level Design và Level Generator.
+Nếu có thêm một tuần, ưu tiên đầu tiên của em là kiểm chứng trải nghiệm của năm màn chơi hiện tại và cải thiện chất lượng màn chơi được tạo ra từ Level Generator.
 
-Hiện tại, công cụ đã có thể tự động sinh ra các màn chơi hợp lệ, có nghiệm và đúng độ khó yêu cầu. Tuy nhiên, sự đa dạng và ý đồ thiết kế trong từng màn chơi vẫn còn hạn chế.
+Trong quá trình phát triển, em nhận thấy một số màn được thuật toán đánh giá có độ khó cao nhưng khi chơi thử lại tương đối đơn giản. Một số màn được sinh tự động tuy có nghiệm nhưng cách bố trí mũi tên còn lặp lại và thiếu ý đồ thiết kế.
 
-Do đó, em dự định nghiên cứu cách thiết kế màn chơi từ các tựa game puzzle khác để mở rộng khả năng sinh level theo Shape (hình dáng) và Pattern (quy luật). Đồng thời, em muốn thử nghiệm phương pháp Kishōtenketsu để xây dựng tiến trình dẫn dắt người chơi từ lúc làm quen, phát triển kỹ năng cho đến khi gặp thử thách.
+Em sẽ tổ chức playtest với một nhóm người chơi, thu thập tỷ lệ vượt màn, thời gian hoàn thành, số lần thao tác sai và tỷ lệ bỏ cuộc để đối chiếu với kết quả đánh giá của thuật toán.
 
-Bên cạnh đó, em sẽ tổ chức playtest và đo lường các chỉ số như tỷ lệ vượt màn, thời gian hoàn thành, số lần thao tác sai và tỷ lệ bỏ cuộc. Dữ liệu này sẽ giúp em hiệu chỉnh lại thuật toán đánh giá độ khó và tối ưu Level Generator.
+Dựa trên những kết quả đó, em sẽ điều chỉnh các tiêu chí đánh giá độ khó, cải thiện khả năng sinh màn theo Shape và Pattern, đồng thời thử nghiệm phương pháp Kishōtenketsu trong việc xây dựng tiến trình thử thách giữa các màn chơi.
 
-Mục tiêu cuối cùng của em không chỉ là tự động hóa việc tạo màn chơi, mà còn giúp công cụ sinh ra những màn chơi có ý đồ rõ ràng, đa dạng và mang lại trải nghiệm cuốn hút hơn cho người chơi.
-như vậy ổn hơn không
+Mục tiêu của em là xây dựng một quy trình sản xuất nội dung có thể mở rộng về số lượng mà vẫn duy trì được sự đa dạng và chất lượng trải nghiệm.

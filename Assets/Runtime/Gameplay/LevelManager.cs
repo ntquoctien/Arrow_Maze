@@ -30,7 +30,6 @@ namespace ArrowMaze.Gameplay
         private float acceptTapAt;
         private readonly List<ArrowUnit> arrows=new();
         private GridSystem grid;
-        private ArrowUnit pendingTap;
         private int moving, active;
         private LevelData shown; // board the camera last framed
         private BoardSave session; // live state of this attempt, changed only when a move is confirmed
@@ -125,7 +124,7 @@ namespace ArrowMaze.Gameplay
         private void ClearBoard()
         {
             this.DOKill();introPlaying=false;
-            pendingTap=null;moving=0;active=0;grid=null;
+            moving=0;active=0;grid=null;
             foreach(var arrow in arrows) if(arrow){arrow.MotionFinished-=OnMotionFinished;arrow.Hit-=OnHit;Destroy(arrow.gameObject);}
             arrows.Clear();
             if(gridVisualizer)gridVisualizer.Clear();
@@ -151,13 +150,13 @@ namespace ArrowMaze.Gameplay
             return true;
         }
         // Blocked arrows wait in red, in the order they were tapped. The first one with a clear path leaves,
-        // and the end of its motion calls this again, so a chain runs one arrow at a time.
+        // and every escape calls this again, so the queue drains one arrow per escape.
         private bool ReleaseWaiting()
         {
             foreach(var index in session.penalized)
             {
                 var unit=arrows.Find(a=>a.Index==index);
-                if(unit && grid.Scan(unit.Cells[0],unit.Direction,out _,out _))return TryArrow(unit);
+                if(unit && !unit.IsMoving && grid.Scan(unit.Cells[0],unit.Direction,out _,out _))return TryArrow(unit);
             }
             return false;
         }
@@ -176,7 +175,7 @@ namespace ArrowMaze.Gameplay
         }
         public bool TryArrow(ArrowUnit unit)
         {
-            if(State!=GameplayState.Playing||moving!=0||!unit||unit.IsMoving||!arrows.Contains(unit)||Hearts<=0)return false;
+            if(State!=GameplayState.Playing||!unit||unit.IsMoving||!arrows.Contains(unit)||Hearts<=0)return false;
             bool blocked= !grid.Scan(unit.Cells[0],unit.Direction,out _,out _);
             bool firstBlocked=unit.TryMove();
             moving++;
@@ -192,8 +191,9 @@ namespace ArrowMaze.Gameplay
             else if(!blocked)
             {
                 session.tutorialDone=true;
-                // The last arrow stays in the save until the win itself is recorded.
-                if(active>1)session.removed.Add(unit.Index);
+                // The last arrow stays in the save until the win itself is recorded. Counted from the save,
+                // because arrows still flying off are in active.
+                if(session.removed.Count<shown.arrows.Count-1)session.removed.Add(unit.Index);
             }
             // Saved before the animation, so a killed app loses nothing.
             if(firstBlocked||!blocked)SaveSession();
@@ -210,7 +210,6 @@ namespace ArrowMaze.Gameplay
         {
             moving=Mathf.Max(0,moving-1);
             if(escaped){active--;arrows.Remove(unit);Destroy(unit.gameObject);ArrowEscaped?.Invoke();}
-            else pendingTap=null;
             if(active==0)
             {
                 State=GameplayState.Won;levelService.CompleteLevel();if(Persists)Progress.SaveCompletedLevel(levelService);LevelWon?.Invoke();
@@ -223,12 +222,7 @@ namespace ArrowMaze.Gameplay
                 SaveSession();
                 ReviveOffered?.Invoke();
             }
-            else if(escaped && !ReleaseWaiting()) // a buffered tap goes after the queue
-            {
-                var next=pendingTap;
-                pendingTap=null;
-                TryArrow(next);
-            }
+            else if(escaped)ReleaseWaiting();
         }
         // Runs after the win is saved. Loading a board or leaving the scene cancels it, and finished is never called.
         public void PlayWinWave(Action finished)
@@ -281,8 +275,8 @@ namespace ArrowMaze.Gameplay
         private void Update()
         {
             if(State==GameplayState.ReviveOffer && ReviveSecondsLeft<=0)Lose();
-            // The camera stays free while an arrow moves. Taps do not, except for the buffered tutorial tap.
-            bool tapsOpen=!introPlaying && (moving==0 || levelService.CurrentLevelIndex==0) && Time.unscaledTime>=acceptTapAt;
+            // Taps stay open while arrows move: a freed arrow leaves the grid at the tap, so it blocks nothing.
+            bool tapsOpen=!introPlaying && Time.unscaledTime>=acceptTapAt;
             if(boardView && boardView.ReadTap(State==GameplayState.Playing,tapsOpen,out var point))Tap(point);
         }
 
@@ -290,17 +284,7 @@ namespace ArrowMaze.Gameplay
         {
             var target=Pick(point);
             if(InTutorial && target!=HintArrow(out _))return; // only the arrow under the hand
-            if(moving==0)
-            {
-                if(TryArrow(target))ArrowTapped?.Invoke(target);
-            }
-            // Buffer one clear tutorial tap without running two animations together.
-            else if(levelService.CurrentLevelIndex==0 && !pendingTap && target && !target.IsMoving &&
-                    grid.Scan(target.Cells[0],target.Direction,out _,out _))
-            {
-                pendingTap=target;
-                ArrowTapped?.Invoke(target);
-            }
+            if(TryArrow(target))ArrowTapped?.Invoke(target);
         }
     }
 }
