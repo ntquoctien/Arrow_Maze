@@ -81,3 +81,12 @@ Em sẽ tổ chức playtest với một nhóm người chơi, thu thập tỷ l
 Dựa trên những kết quả đó, em sẽ điều chỉnh các tiêu chí đánh giá độ khó, cải thiện khả năng sinh màn theo Shape và Pattern, đồng thời thử nghiệm phương pháp Kishōtenketsu trong việc xây dựng tiến trình thử thách giữa các màn chơi.
 
 Mục tiêu của em là xây dựng một quy trình sản xuất nội dung có thể mở rộng về số lượng mà vẫn duy trì được sự đa dạng và chất lượng trải nghiệm.
+
+
+## Công nghệ và thư viện sử dụng
+
+- **Game Engine:** Unity 6000.0.71f1
+- **Programming Language:** C#
+- **SDK:** RIPPLE Game Base v0.4.0
+  – Hỗ trợ quản lý và chuyển đổi scene thông qua SceneLoader.
+- **Level Studio:** Tools → Arrow Maze → Level Studio.
